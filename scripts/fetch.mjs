@@ -72,6 +72,22 @@ async function mtnpowder(id) {
   return out;
 }
 
+const clean = v => (v == null || v === '--' || v === '') ? null : v;
+function htmlText(h) {
+  return String(h || '').replace(/<br\s*\/?>/gi, '\n').replace(/<\/(div|p|li)>/gi, '\n').replace(/<li[^>]*>/gi, '• ')
+    .replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"')
+    .split('\n').map(x => x.trim()).filter(Boolean).filter(x => !/download the|ikon pass app/i.test(x)).join('\n\n');
+}
+function report(sn) {
+  if (!sn) return null;
+  return {
+    updated: clean(sn.LastUpdate), text: htmlText(sn.Report).slice(0, 2500) || null,
+    conditions: clean(sn.BaseConditions), base: clean(sn.SnowBaseRangeIn), season: clean(sn.SeasonTotalIn), storm: clean(sn.StormTotalIn),
+    lifts: [sn.TotalOpenLifts, sn.TotalLifts], trails: [sn.TotalOpenTrails, sn.TotalTrails], acres: [clean(sn.OpenTerrainAcres), clean(sn.TotalTerrainAcres)],
+    groomed: sn.GroomedTrails ?? null, alert: clean(sn.Alert)
+  };
+}
+
 // ---- Sierra-at-Tahoe (scrape) ----
 async function sierra() {
   const out = { source: 'sierraattahoe.com/lifts-trails-grooming', fetched: now };
@@ -111,6 +127,8 @@ const [pal, mam, jun, sie, ct] = await Promise.all([
 const ALPINE = /scott|lakeview|sherwood|summit peak|alpine/i;
 const alp = { ...pal, lifts: (pal.lifts || []).filter(l => ALPINE.test(l.area)) };
 pal.lifts = (pal.lifts || []).filter(l => !ALPINE.test(l.area));
+for (const m of [pal, mam, jun]) { m.report = report(m.snow); delete m.snow; }
+delete alp.snow; alp.report = null; alp.sharedReport = 'palisades';
 
 await mkdir('data', { recursive: true });
 await writeFile('data/mountains.json', JSON.stringify({ updated: now, palisades: pal, alpine: alp, mammoth: mam, june: jun, sierra: sie }, null, 1));
