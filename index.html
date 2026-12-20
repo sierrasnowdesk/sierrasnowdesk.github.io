@@ -112,6 +112,14 @@ h1 span{color:var(--ice)}
  <section class="detail" id="detail" aria-live="polite"></section>
 
 <style>
+.liftline{margin-top:10px;font-size:13px;color:var(--dim)}.liftline b{color:var(--ink);font-family:"Barlow Condensed";font-size:16px}
+.lh{margin:14px 0 6px;font:700 18px "Barlow Condensed",sans-serif;color:var(--ice)}
+.lsum{font-size:15px;margin:6px 0}.lsum b{font-family:"Barlow Condensed";font-size:22px}
+.lifts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));column-gap:20px}
+.lifts li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.lifts .dot{margin-top:5px}.lifts .ln{flex:1}.lifts small{display:block;color:var(--dim);font-size:12px}.lifts time{font-size:12px;color:var(--dim);white-space:nowrap}
+.snowrep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px;background:var(--panel2);border-radius:12px;padding:12px;margin:6px 0 10px}
+.snowrep span{display:block;font-size:12px;color:var(--dim)}.snowrep b{font-size:15px;font-weight:600}.snowrep .full{grid-column:1/-1}.snowrep small{grid-column:1/-1;color:var(--dim);font-size:12px}
 .nws p{margin:0 0 12px;font-size:15px}.nws p b{font-family:"Barlow Condensed";font-size:17px;display:block;color:var(--ice)}
 .alertbox{border:1px solid #ff4d5e66;background:#ff4d5e14;border-radius:12px;padding:12px 14px;margin-bottom:12px}
 .alertbox b{color:#ffb3bb}.alertbox div{font-size:14px;color:#d9c3c6;margin-top:4px}
@@ -211,13 +219,16 @@ function prep(d){
  return {...d,fl,sd,hi,di};
 }
 async function loadChains(){
- const out={};const res=await Promise.allSettled(['d3','d9'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cc/ccStatus${x==='d3'?'D03':'D09'}.json`)));
- const all=[];res.forEach(p=>{if(p.status==='fulfilled')(p.value.data||[]).forEach(o=>o.cc&&all.push(o.cc))});
- if(!all.length)throw new Error(res.find(p=>p.status==='rejected')?.reason?.message||'no data');
+ const out={};let all=[];
+ try{const j=await getJSON('data/caltrans.json?t='+Date.now(),10000);if(j&&j.cc&&j.cc.length&&Date.now()-new Date(j.fetched)<45*60e3){all=j.cc;S.chainsAt=j.fetched}}catch(e){}
+ if(!all.length){const res=await Promise.allSettled(['d3','d9'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cc/ccStatus${x==='d3'?'D03':'D09'}.json`)));
+  res.forEach(p=>{if(p.status==='fulfilled')(p.value.data||[]).forEach(o=>o.cc&&all.push(o.cc))});
+  if(!all.length)throw new Error(res.find(p=>p.status==='rejected')?.reason?.message||'no data');S.chainsAt=new Date().toISOString()}
  RESORTS.forEach(r=>{out[r.id]=all.filter(c=>c.inService!=='false'&&r.roads.some(([rt,mx])=>c.location.route===rt&&km(r.lat,r.lon,+c.location.latitude,+c.location.longitude)<=mx))
-  .map(c=>({route:c.location.route,name:clean(c.location.locationName),place:c.location.nearbyPlace,dir:c.location.direction,status:c.statusData?.status||'',desc:c.statusData?.statusDescription||'',when:(c.statusData?.statusTimestamp?.statusDate||'')+' '+(c.statusData?.statusTimestamp?.statusTime||'')}))});
+  .map(c=>({route:c.location.route,name:clean(c.location.locationName),place:c.location.nearbyPlace,dir:c.location.direction,status:c.statusData?.status||'',desc:c.statusData?.statusDescription||'',when:(c.statusData?.statusTimestamp?.statusDate||'')+'T'+(c.statusData?.statusTimestamp?.statusTime||'')}))});
  return out;
 }
+async function loadMountains(){return await getJSON('data/mountains.json?t='+Date.now(),12000)}
 const clean=s=>String(s||'').replace(/[_\s]{3,}.*$/,'').replace(/\s+/g,' ').trim();
 const lvl=s=>{const m=/R-?(\d)/i.exec(s||'');return m?Math.min(3,+m[1]):(/clos/i.test(s)?3:0)};
 async function loadCams(){
@@ -291,7 +302,7 @@ function renderBoard(){
     ${c?`<span class="flag s${windRisk(c.liftMax)[1]}"><span class="dot"></span>Wind hold: ${windRisk(c.liftMax)[0]}</span>`:''}
     ${c&&c.storm&&c.storm.tot>=2?`<span class="flag storm">Storm ${esc(dname(r&&S.wx[r.id].top.daily.time[c.storm.s]))}${c.storm.e>c.storm.s?'–'+esc(dname(S.wx[r.id].top.daily.time[c.storm.e])):''}: ${fmtIn(c.storm.tot)}"</span>`:''}
     ${al.length?`<span class="flag alert">⚠ ${esc(al[0].event)}</span>`:''}
-   </div></button>`}).join('');
+   </div>${liftParts(r).length?`<div class="liftline">${liftParts(r).map(([lab,m])=>{const k=liftCount(m);return `${liftParts(r).length>1?esc(lab)+' ':'Lifts '}<b>${k.open}/${k.total}</b> open`}).join(' · ')} · ${esc(fmtT(S.mtn.updated))}</div>`:''}</button>`}).join('');
 }
 
 /* ---------- render: detail ---------- */
@@ -325,12 +336,13 @@ function renderDetail(){
    <div class="legend"><span><i style="background:var(--ice)"></i>Snow / hr</span><span><i style="background:var(--y)"></i>Freezing level</span><span><i style="background:#8a99ab"></i>Base and summit</span></div></div>
   <div class="card"><h3>Day by day</h3><p class="note">Summit snowfall, base high/low, max gusts. Swipe for all 16 days.</p>
    <div class="days">${t.daily.time.slice(t.di).map((d,k)=>{const i=t.di+k;const s=t.daily.snowfall_sum[i];return `<div class="day${k===0?' today':''}"><div class="dn">${k===0?'Today':esc(dname(d))}</div><div class="t">${esc(new Date(d+'T12:00').toLocaleDateString('en-US',{month:'numeric',day:'numeric'}))}</div>${glyph(t.daily.weather_code[i])}<div class="sn${s<0.5?' z':''}">${fmtIn(s)}"</div><div class="t">${Math.round(b.daily.temperature_2m_max[i])}° / ${Math.round(b.daily.temperature_2m_min[i])}°</div><div class="w">${Math.round(t.daily.wind_gusts_10m_max[i])} mph</div></div>`}).join('')}</div></div>
-  <div class="card c6"><h3>Getting there · chain controls</h3><p class="note">Caltrans, ${esc(r.roads.map(x=>x[0]).join(', '))}</p><div id="chainList"></div>
+  <div class="card" id="lifts"><h3>Lifts and resort report</h3><div id="liftBody"></div></div>
+  <div class="card c6"><h3>Getting there · chain controls</h3><p class="note">Caltrans, ${esc(r.roads.map(x=>x[0]).join(', '))}${S.chainsAt?' · checked '+esc(fmtT(S.chainsAt)):''}</p><div id="chainList"></div>
    <p style="margin:10px 0 0;font-size:14px">${r.cr.map(n=>`<a href="https://roads.dot.ca.gov/roadscell.php?roadnumber=${n}" target="_blank" rel="noopener">Hwy ${n} conditions ↗</a>`).join(' · ')}</p></div>
   <div class="card c6 nws"><h3>NWS forecast</h3><p class="note">National Weather Service, this exact spot</p><div id="nwsBody"><p class="empty">Loading…</p></div></div>
   <div class="card"><h3>Road cams</h3><p class="note">Caltrans cameras nearest the mountain · refresh every 2 min</p><div id="camBody"></div></div>
  </div>`;
- renderChains();renderCams();renderNWS();
+ renderChains();renderCams();renderNWS();renderLifts();
  drawDaily();drawHourly();
 }
 function renderChains(){
@@ -338,7 +350,7 @@ function renderChains(){
  if(!cs){el.innerHTML=S.err.chains?`<p class="err">Caltrans feed didn't load in this browser. Use the highway links below.</p>`:'<p class="empty">Loading…</p>';return}
  const active=cs.filter(c=>lvl(c.status)>0).sort((a,b)=>lvl(b.status)-lvl(a.status));
  if(!active.length){el.innerHTML=`<ul class="chains"><li class="s0"><span class="dot"></span><div><span class="code">No chain controls</span><small>${cs.length} checkpoints on ${esc([...new Set(cs.map(c=>c.route))].join(', '))} report clear</small></div></li></ul>`;return}
- el.innerHTML='<ul class="chains">'+active.map(c=>`<li class="s${lvl(c.status)}"><span class="dot"></span><div><span class="code">${esc(c.route)} · ${esc(c.status)}</span> ${esc(c.name)}${c.dir?' ('+esc(c.dir)+'bound)':''}<small>${esc(c.desc)}</small></div></li>`).join('')+'</ul>';
+ el.innerHTML='<ul class="chains">'+active.map(c=>`<li class="s${lvl(c.status)}"><span class="dot"></span><div><span class="code">${esc(c.route)} · ${esc(c.status)}</span> ${esc(c.name)}${c.dir?' ('+esc(c.dir)+'bound)':''}<small>${esc(c.desc)}${c.when.length>3?' · since '+esc(fmtT(c.when)):''}</small></div></li>`).join('')+'</ul>';
 }
 function renderCams(){
  const el=$('camBody');if(!el)return;const cs=S.cams[S.sel];
@@ -353,6 +365,36 @@ async function renderNWS(){
  const paint=p=>{if($('nwsBody')&&S.sel===id)$('nwsBody').innerHTML=p.slice(0,6).map(x=>`<p><b>${esc(x.name)}</b>${esc(x.detailedForecast)}</p>`).join('')};
  if(cached&&Date.now()-cached.at<REFRESH_MS){paint(cached.p);return}
  try{const p=await loadNWS(r);S.nws[id]={p,at:Date.now()};paint(p)}catch(e){if($('nwsBody')&&S.sel===id)$('nwsBody').innerHTML=`<p class="err">NWS didn't answer (${esc(e.message)}). <a href="https://forecast.weather.gov/MapClick.php?lat=${r.lat}&lon=${r.lon}" target="_blank" rel="noopener">Open it on weather.gov</a></p>`}
+}
+
+
+/* ---------- lifts + resort report ---------- */
+const MTN={palisades:[['Palisades','palisades'],['Alpine','alpine']],sierra:[['Sierra','sierra']],mammoth:[['Mammoth','mammoth']],june:[['June','june']]};
+const pd=v=>{if(!v)return null;const d=new Date(String(v).replace(/([+-]\d\d)(\d\d)$/,'$1:$2').replace(' ','T'));return isNaN(d)?null:d};
+function fmtT(v){const d=pd(v);if(!d)return'';const td=new Date().toDateString()===d.toDateString();return d.toLocaleString('en-US',td?{hour:'numeric',minute:'2-digit'}:{weekday:'short',hour:'numeric',minute:'2-digit'})}
+function liftParts(r){return(MTN[r.id]||[]).map(([lab,k])=>[lab,S.mtn&&S.mtn[k]]).filter(x=>x[1])}
+function liftCount(m){const L=m.lifts||[];return{open:L.filter(l=>l.status==='open').length,hold:L.filter(l=>l.status==='hold').length,total:L.length}}
+const ST={open:['Open','s0'],hold:['On hold','s2'],scheduled:['Scheduled','s1'],closed:['Closed','s3']};
+const SNOWKEYS=[['Report',/^(report|comments?|snowreport|conditions|narrative|description)$/i],['New 24 hr',/24/],['New 48 hr',/48/],['Base',/base/i],['Season',/season|ytd|total/i],['Surface',/surface/i]];
+function snowRows(o){if(!o)return[];const rows=[];const used=new Set();for(const[lab,re]of SNOWKEYS){const k=Object.keys(o).find(k=>re.test(k)&&!used.has(k)&&o[k]!==''&&o[k]!=null&&!/date|time/i.test(k));if(k){used.add(k);rows.push([lab,o[k]])}}return rows}
+function snowStamp(o){if(!o)return null;const k=Object.keys(o).find(k=>/update|date|time/i.test(k)&&pd(o[k]));return k?o[k]:null}
+function renderLifts(){
+ const el=$('liftBody');if(!el)return;const r=RESORTS.find(x=>x.id===S.sel);const parts=liftParts(r);
+ if(!S.mtn){el.innerHTML=S.err.mtn?`<p class="empty">Lift status loads once the site is live on its own web address. Until then: <a href="${r.report}" target="_blank" rel="noopener">resort report ↗</a></p>`:'<p class="empty">Loading…</p>';return}
+ const age=(Date.now()-new Date(S.mtn.updated))/60e3;
+ let h=`<p class="note">Checked ${esc(fmtT(S.mtn.updated))}${age>45?' · <span class="err">updates paused, data may be stale</span>':''} · times shown are when the resort last changed each item</p>`;
+ for(const[lab,m]of parts){
+  const c=liftCount(m);const sn=snowRows(m.snow);const ss=snowStamp(m.snow);
+  if(parts.length>1)h+=`<h4 class="lh">${esc(lab)}</h4>`;
+  if(sn.length)h+=`<div class="snowrep">${sn.map(([k,v])=>`<div${k==='Report'?' class="full"':''}><span>${esc(k)}</span><b>${esc(String(v).slice(0,400))}</b></div>`).join('')}${ss?`<small>Resort report updated ${esc(fmtT(ss))}</small>`:''}</div>`;
+  if(m.liftsError&&!c.total){h+=`<p class="err">Lift feed unavailable (${esc(m.liftsError)}).</p>`;continue}
+  h+=`<div class="lsum"><b>${c.open}</b> of ${c.total} lifts open${c.hold?` · <b>${c.hold}</b> on hold`:''}</div><ul class="lifts">`;
+  const ord={open:0,hold:1,scheduled:2,closed:3};
+  [...m.lifts].sort((a,b)=>ord[a.status]-ord[b.status]).forEach(l=>{const[t,cls]=ST[l.status]||ST.closed;
+   h+=`<li><span class="dot ${cls}"></span><div class="ln">${esc(l.name)}<small>${esc([l.raw&&l.raw.toLowerCase()!==t.toLowerCase()?l.raw:t,l.hours,l.wait].filter(Boolean).join(' · '))}</small></div><time>${esc(fmtT(l.updated)||'')}</time></li>`});
+  h+='</ul>';
+ }
+ el.innerHTML=h;
 }
 
 /* ---------- charts ---------- */
@@ -417,7 +459,8 @@ function stamp(){const u=$('upd');if(!S.at){return}const m=Math.round((Date.now(
 let busy=false;
 async function refresh(){
  if(busy)return;busy=true;document.body.classList.add('loading');
- const [w,c,cam,a]=await Promise.allSettled([loadWeather(),loadChains(),loadCams(),loadAlerts()]);
+ const [w,c,cam,a,mt]=await Promise.allSettled([loadWeather(),loadChains(),loadCams(),loadAlerts(),loadMountains()]);
+ if(mt.status==='fulfilled'){S.mtn=mt.value;S.err.mtn=null}else S.err.mtn=mt.reason?.message||'error';
  if(w.status==='fulfilled'){S.wx=w.value;S.err.wx=null;S.stale=false}else{S.err.wx=w.reason?.message||'error';if(S.wx)S.stale=true}
  if(c.status==='fulfilled'){S.chains=c.value;S.err.chains=null}else S.err.chains=c.reason?.message||'error';
  if(cam.status==='fulfilled')S.cams=cam.value;else if(!Object.keys(S.cams).length)RESORTS.forEach(r=>S.cams[r.id]=(FALLBACK_CAMS[r.id]||[]).map(([name,url])=>({name,url})));
