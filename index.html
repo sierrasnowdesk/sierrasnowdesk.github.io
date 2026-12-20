@@ -302,7 +302,7 @@ function renderBoard(){
     ${c?`<span class="flag s${windRisk(c.liftMax)[1]}"><span class="dot"></span>Wind hold: ${windRisk(c.liftMax)[0]}</span>`:''}
     ${c&&c.storm&&c.storm.tot>=2?`<span class="flag storm">Storm ${esc(dname(r&&S.wx[r.id].top.daily.time[c.storm.s]))}${c.storm.e>c.storm.s?'–'+esc(dname(S.wx[r.id].top.daily.time[c.storm.e])):''}: ${fmtIn(c.storm.tot)}"</span>`:''}
     ${al.length?`<span class="flag alert">⚠ ${esc(al[0].event)}</span>`:''}
-   </div>${liftParts(r).length?`<div class="liftline">${liftParts(r).map(([lab,m])=>{const k=liftCount(m);return `${liftParts(r).length>1?esc(lab)+' ':'Lifts '}<b>${k.open}/${k.total}</b> open`}).join(' · ')} · ${esc(fmtT(S.mtn.updated))}</div>`:''}</button>`}).join('');
+   </div>${liftParts(r).length?`<div class="liftline">${liftParts(r).map(([lab,m])=>{const k=liftCount(m);return `${liftParts(r).length>1?esc(lab)+' ':'Lifts '}<b>${k.open}/${k.total}</b> open${!k.open&&k.sched?` (${k.sched} sched.)`:''}`}).join(' · ')} · ${esc(fmtT(S.mtn.updated))}</div>`:''}</button>`}).join('');
 }
 
 /* ---------- render: detail ---------- */
@@ -373,8 +373,8 @@ const MTN={palisades:[['Palisades','palisades'],['Alpine','alpine']],sierra:[['S
 const pd=v=>{if(!v)return null;const d=new Date(String(v).replace(/([+-]\d\d)(\d\d)$/,'$1:$2').replace(' ','T'));return isNaN(d)?null:d};
 function fmtT(v){const d=pd(v);if(!d)return'';const td=new Date().toDateString()===d.toDateString();return d.toLocaleString('en-US',td?{hour:'numeric',minute:'2-digit'}:{weekday:'short',hour:'numeric',minute:'2-digit'})}
 function liftParts(r){return(MTN[r.id]||[]).map(([lab,k])=>[lab,S.mtn&&S.mtn[k]]).filter(x=>x[1])}
-function liftCount(m){const L=m.lifts||[];return{open:L.filter(l=>l.status==='open').length,hold:L.filter(l=>l.status==='hold').length,total:L.length}}
-const ST={open:['Open','s0'],hold:['On hold','s2'],scheduled:['Scheduled','s1'],closed:['Closed','s3']};
+function liftCount(m){const L=m.lifts||[];const n=s=>L.filter(l=>l.status===s).length;return{open:n('open'),hold:n('hold'),wx:n('weather'),sched:n('scheduled'),total:L.length}}
+const ST={open:['Open','s0'],hold:['On hold','s2'],weather:['Weather impact expected','s2'],scheduled:['Scheduled','s1'],closed:['Closed','s3']};
 function reportHTML(rp){if(!rp)return'';const n=v=>v==null||v===''?'–':esc(String(v));const pair=x=>x&&x[1]?`${n(x[0])}<span>/${n(x[1])}</span>`:'–';
  return `<div class="snowrep">
   <div><span>Base</span><b>${rp.base?n(rp.base)+'"':'–'}</b></div><div><span>Storm total</span><b>${rp.storm!=null?n(rp.storm)+'"':'–'}</b></div><div><span>Season</span><b>${rp.season?n(rp.season)+'"':'–'}</b></div>
@@ -394,8 +394,8 @@ function renderLifts(){
   h+=reportHTML(m.report);
   if(!m.report&&!m.sharedReport&&r.id==='sierra')h+=`<p class="note">Sierra-at-Tahoe doesn't publish a report feed. <a href="${r.report}" target="_blank" rel="noopener">Their snow report ↗</a></p>`;
   if(m.liftsError&&!c.total){h+=`<p class="err">Lift feed unavailable (${esc(m.liftsError)}).</p>`;continue}
-  h+=`<div class="lsum"><b>${c.open}</b> of ${c.total} lifts open${c.hold?` · <b>${c.hold}</b> on hold`:''}</div><ul class="lifts">`;
-  const ord={open:0,hold:1,scheduled:2,closed:3};
+  h+=`<div class="lsum"><b>${c.open}</b> of ${c.total} lifts open${c.hold?` · <b>${c.hold}</b> on hold`:''}${c.sched?` · <b>${c.sched}</b> scheduled`:''}${c.wx?` · <b>${c.wx}</b> weather impact expected`:''}</div><ul class="lifts">`;
+  const ord={open:0,hold:1,weather:2,scheduled:3,closed:4};
   [...m.lifts].sort((a,b)=>ord[a.status]-ord[b.status]).forEach(l=>{const[t,cls]=ST[l.status]||ST.closed;
    h+=`<li><span class="dot ${cls}"></span><div class="ln">${esc(l.name)}<small>${esc([l.raw&&l.raw.toLowerCase()!==t.toLowerCase()?l.raw:t,l.hours,l.wait].filter(Boolean).join(' · '))}</small></div><time>${esc(fmtT(l.updated)||'')}</time></li>`});
   h+='</ul>';

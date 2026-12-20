@@ -18,6 +18,7 @@ async function get(url, type = 'json') {
 const norm = s => {
   const k = String(s || '').replace(/[\s_-]+/g, '').toLowerCase();
   if (/^(open|opened|yes|y|sold ?out|soldout)$/.test(k)) return 'open';
+  if (/anticipated|impact/.test(k)) return 'weather';
   if (/hold|standby|delay|weather|wind|safety/.test(k)) return 'hold';
   if (/expected|scheduled|anticipated|pending|prep/.test(k)) return 'scheduled';
   return 'closed';
