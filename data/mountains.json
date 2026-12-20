@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T15:17:34.872Z",
+ "updated": "2026-12-20T15:18:33.431Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T15:17:34.872Z",
+  "fetched": "2026-12-20T15:18:33.431Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -272,58 +272,33 @@
    "/feed/61/weather ok 0",
    "/feed?resortId=61 ok 45"
   ],
-  "snow": {
-   "LastUpdate": "2026-12-20T07:03:57-0800",
-   "BaseConditions": "Machine Groomed Variable Conditions",
-   "Report": "<div><strong>December 20, 2026 | 7:02 AM<br></strong><br></div><div>A high near 39°F is in the forecast today, with southwest winds around 20 mph and gusts up to 35 mph. These winds may impact Upper Mountain lift and terrain operations, so check the Mountain Report throughout the day for the latest updates.<br><br></div><div>9 lifts are scheduled to operate today, serving 115 open trails across Palisades and Alpine.<br><br></div><div>Today’s Mountain Tip: Now that Snow King Peak is open for the season, head over to Red Dog and Resort Chair for some long groomed runs. With wind potentially impacting the Upper Mountain, this could be a great zone to spend some time in today.<br><br></div><div>Safety Reminder: Early-season conditions still exist, including low snow, hidden obstacles, and open creeks in some areas. Stay alert for marked and unmarked hazards and adjust your speed and terrain choices accordingly.<br><br></div><div>See you out there!&nbsp;<br><br>- Dom</div><div><br></div><ul><li>For real-time information at your fingertips, download the <a href=\"https://www.palisadestahoe.com/palisades-tahoe-app\">Ikon Pass App</a> and favorite Palisades Tahoe for updates on lift status, events, weather, and more.</li></ul>",
-   "AdditionalText": "--",
-   "News": "--",
-   "Alert": "--",
-   "StormRadar": "--",
-   "StormRadarButtonText": "--",
-   "SafetyReport": "--",
-   "SafetyReportFrench": "--",
-   "LiftNotification": "--",
-   "OpenTerrainAcres": "3980",
-   "TotalTerrainAcres": "6000",
-   "StormTotalIn": "0",
-   "StormTotalCM": "0",
-   "AnnualAverageSnowfallIn": "400",
-   "AnnualAverageSnowfallCm": "1016",
-   "SnowBaseRangeIn": "19 - 30",
-   "SnowBaseRangeCM": "0 - 76",
-   "SeasonTotalIn": "88",
-   "SeasonTotalCm": "224",
-   "SecondarySeasonTotalIn": "88",
-   "SecondarySeasonTotalCm": "224",
-   "OpenTerrainHectares": "1611",
-   "TotalTerrainHectares": "2430",
-   "TotalOpenTrails": 115,
-   "TotalTrails": 296,
-   "TotalTrailsMakingSnow": 1,
-   "GroomedTrails": 32,
-   "TotalOpenLifts": 9,
-   "TotalLifts": 39,
-   "TotalOpenActivities": 18,
-   "TotalActivities": 23,
-   "TotalOpenParks": 1,
-   "TotalParks": 5,
-   "OpenNightParks": 0,
-   "TotalNightParks": 0,
-   "TotalParkFeatures": 0,
-   "OpenNightTrails": 0,
-   "TotalNightTrails": 0,
-   "GroomingActive": "true",
-   "SnowMakingActive": "true",
-   "ApiMetrics": "--",
-   "TotalHalfpipes": 0,
-   "OpenHalfpipes": 0
-  },
-  "snowSource": "/feed?resortId=61"
+  "snowSource": "/feed?resortId=61",
+  "report": {
+   "updated": "2026-12-20T07:03:57-0800",
+   "text": "December 20, 2026 | 7:02 AM\n\nA high near 39°F is in the forecast today, with southwest winds around 20 mph and gusts up to 35 mph. These winds may impact Upper Mountain lift and terrain operations, so check the Mountain Report throughout the day for the latest updates.\n\n9 lifts are scheduled to operate today, serving 115 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Now that Snow King Peak is open for the season, head over to Red Dog and Resort Chair for some long groomed runs. With wind potentially impacting the Upper Mountain, this could be a great zone to spend some time in today.\n\nSafety Reminder: Early-season conditions still exist, including low snow, hidden obstacles, and open creeks in some areas. Stay alert for marked and unmarked hazards and adjust your speed and terrain choices accordingly.\n\nSee you out there!\n\n- Dom",
+   "conditions": "Machine Groomed Variable Conditions",
+   "base": "19 - 30",
+   "season": "88",
+   "storm": "0",
+   "lifts": [
+    9,
+    39
+   ],
+   "trails": [
+    115,
+    296
+   ],
+   "acres": [
+    "3980",
+    "6000"
+   ],
+   "groomed": 32,
+   "alert": null
+  }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T15:17:34.872Z",
+  "fetched": "2026-12-20T15:18:33.431Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -463,58 +438,13 @@
    "/feed/61/weather ok 0",
    "/feed?resortId=61 ok 45"
   ],
-  "snow": {
-   "LastUpdate": "2026-12-20T07:03:57-0800",
-   "BaseConditions": "Machine Groomed Variable Conditions",
-   "Report": "<div><strong>December 20, 2026 | 7:02 AM<br></strong><br></div><div>A high near 39°F is in the forecast today, with southwest winds around 20 mph and gusts up to 35 mph. These winds may impact Upper Mountain lift and terrain operations, so check the Mountain Report throughout the day for the latest updates.<br><br></div><div>9 lifts are scheduled to operate today, serving 115 open trails across Palisades and Alpine.<br><br></div><div>Today’s Mountain Tip: Now that Snow King Peak is open for the season, head over to Red Dog and Resort Chair for some long groomed runs. With wind potentially impacting the Upper Mountain, this could be a great zone to spend some time in today.<br><br></div><div>Safety Reminder: Early-season conditions still exist, including low snow, hidden obstacles, and open creeks in some areas. Stay alert for marked and unmarked hazards and adjust your speed and terrain choices accordingly.<br><br></div><div>See you out there!&nbsp;<br><br>- Dom</div><div><br></div><ul><li>For real-time information at your fingertips, download the <a href=\"https://www.palisadestahoe.com/palisades-tahoe-app\">Ikon Pass App</a> and favorite Palisades Tahoe for updates on lift status, events, weather, and more.</li></ul>",
-   "AdditionalText": "--",
-   "News": "--",
-   "Alert": "--",
-   "StormRadar": "--",
-   "StormRadarButtonText": "--",
-   "SafetyReport": "--",
-   "SafetyReportFrench": "--",
-   "LiftNotification": "--",
-   "OpenTerrainAcres": "3980",
-   "TotalTerrainAcres": "6000",
-   "StormTotalIn": "0",
-   "StormTotalCM": "0",
-   "AnnualAverageSnowfallIn": "400",
-   "AnnualAverageSnowfallCm": "1016",
-   "SnowBaseRangeIn": "19 - 30",
-   "SnowBaseRangeCM": "0 - 76",
-   "SeasonTotalIn": "88",
-   "SeasonTotalCm": "224",
-   "SecondarySeasonTotalIn": "88",
-   "SecondarySeasonTotalCm": "224",
-   "OpenTerrainHectares": "1611",
-   "TotalTerrainHectares": "2430",
-   "TotalOpenTrails": 115,
-   "TotalTrails": 296,
-   "TotalTrailsMakingSnow": 1,
-   "GroomedTrails": 32,
-   "TotalOpenLifts": 9,
-   "TotalLifts": 39,
-   "TotalOpenActivities": 18,
-   "TotalActivities": 23,
-   "TotalOpenParks": 1,
-   "TotalParks": 5,
-   "OpenNightParks": 0,
-   "TotalNightParks": 0,
-   "TotalParkFeatures": 0,
-   "OpenNightTrails": 0,
-   "TotalNightTrails": 0,
-   "GroomingActive": "true",
-   "SnowMakingActive": "true",
-   "ApiMetrics": "--",
-   "TotalHalfpipes": 0,
-   "OpenHalfpipes": 0
-  },
-  "snowSource": "/feed?resortId=61"
+  "snowSource": "/feed?resortId=61",
+  "report": null,
+  "sharedReport": "palisades"
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-20T15:17:34.872Z",
+  "fetched": "2026-12-20T15:18:33.431Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -774,57 +704,33 @@
    "/feed/60/weather ok 0",
    "/feed?resortId=60 ok 44"
   ],
-  "snow": {
-   "LastUpdate": "2026-12-20T06:19:42-0800",
-   "BaseConditions": "Machine Groomed",
-   "Report": "<div>Sunday, <em>December 20, 2026 6:15AM</em> – Wind is the headline today as our next winter storm lines up to roll in tonight. Expect mild air through midday, lighter winds down low and stronger winds up top that could affect some lift operations. 24 lifts are on the schedule today, conditions permitting. Groomers are smooth and fast this morning, softening by midday. For a break from the breeze, lap the lower-mountain groomers off Schoolyard Express (17) at Canyon Lodge. Get your turns in today before the snow starts tonight.<br><br></div><div><strong>Conditions and Visibility: </strong>A windy day on the mountain, with moderate southwest winds up top and lighter winds around the lodges. Mild air holds through midday before temperatures cool this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our <a href=\"https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.mammothmountain.com%2Fon-the-mountain%2Fstorm-tracker&amp;data=05%7C02%7CKPearson%40mammothresorts.com%7C095c4d4b31c84ac2f32e08df5e9fbcd4%7Cbb43b24f11394bd9821c6cebb99a16cf%7C0%7C0%7C639333712296072385%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=ZromsUN9tbOvOOnKrKkS%2BL5R3hRcjeUjpjgMfuGyu7Q%3D&amp;reserved=0\">Storm Tracker</a>.<br><strong>Lift Status:</strong> 24 lifts are scheduled, conditions permitting. Strong winds will likely affect operations, check back for updates. <br><strong>Safety:</strong>&nbsp; With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our <a href=\"https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.mammothmountain.com%2Fon-the-mountain%2Fsafety&amp;data=05%7C02%7Cmatt.williams%40mammothresorts.com%7C2e5d5f6afd104206e49408df5b7af5e2%7Cbb43b24f11394bd9821c6cebb99a16cf%7C0%7C0%7C639330255807629122%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Iueg%2F4gHcmTzvxJ9UHSBKyRHFrSaRo9afBmpispBAko%3D&amp;reserved=0\">Safety page</a> for more tips. Our on-mountain emergency hotline is: 760.934.0611<br><strong>Road Conditions:</strong> Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our <a href=\"https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.mammothmountain.com%2Fon-the-mountain%2Froad-conditions&amp;data=05%7C02%7Cmatt.williams%40mammothresorts.com%7C2e5d5f6afd104206e49408df5b7af5e2%7Cbb43b24f11394bd9821c6cebb99a16cf%7C0%7C0%7C639330255807651600%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=yzjVj33uSfZ0P1ELrNQCnShP%2BqamcWbRJRX7eiwOwtI%3D&amp;reserved=0\">Road Conditions page</a> for the latest status.</div>",
-   "AdditionalText": "--",
-   "News": "--",
-   "Alert": "--",
-   "StormRadar": "--",
-   "StormRadarButtonText": "--",
-   "SafetyReport": "On-mountain emergency hotline: 760.934.0611",
-   "SafetyReportFrench": "--",
-   "LiftNotification": "--",
-   "OpenTerrainAcres": "3160",
-   "TotalTerrainAcres": "3500",
-   "StormTotalIn": "0",
-   "StormTotalCM": "0",
-   "AnnualAverageSnowfallIn": "400",
-   "AnnualAverageSnowfallCm": "1016",
-   "SnowBaseRangeIn": "36 - 48",
-   "SnowBaseRangeCM": "91 - 122",
-   "SeasonTotalIn": "69",
-   "SeasonTotalCm": "175",
-   "SecondarySeasonTotalIn": "69",
-   "SecondarySeasonTotalCm": "175",
-   "OpenTerrainHectares": "1279",
-   "TotalTerrainHectares": "1416",
-   "TotalOpenTrails": 167,
-   "TotalTrails": 181,
-   "TotalTrailsMakingSnow": 0,
-   "GroomedTrails": 67,
-   "TotalOpenLifts": 0,
-   "TotalLifts": 25,
-   "TotalOpenActivities": 12,
-   "TotalActivities": 6,
-   "TotalOpenParks": 8,
-   "TotalParks": 10,
-   "OpenNightParks": 0,
-   "TotalNightParks": 0,
-   "TotalParkFeatures": 32,
-   "OpenNightTrails": 0,
-   "TotalNightTrails": 0,
-   "GroomingActive": "true",
-   "SnowMakingActive": "false",
-   "TotalHalfpipes": 2,
-   "OpenHalfpipes": 0
-  },
-  "snowSource": "/feed?resortId=60"
+  "snowSource": "/feed?resortId=60",
+  "report": {
+   "updated": "2026-12-20T06:19:42-0800",
+   "text": "Sunday, December 20, 2026 6:15AM – Wind is the headline today as our next winter storm lines up to roll in tonight. Expect mild air through midday, lighter winds down low and stronger winds up top that could affect some lift operations. 24 lifts are on the schedule today, conditions permitting. Groomers are smooth and fast this morning, softening by midday. For a break from the breeze, lap the lower-mountain groomers off Schoolyard Express (17) at Canyon Lodge. Get your turns in today before the snow starts tonight.\n\nConditions and Visibility: A windy day on the mountain, with moderate southwest winds up top and lighter winds around the lodges. Mild air holds through midday before temperatures cool this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 24 lifts are scheduled, conditions permitting. Strong winds will likely affect operations, check back for updates.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
+   "conditions": "Machine Groomed",
+   "base": "36 - 48",
+   "season": "69",
+   "storm": "0",
+   "lifts": [
+    0,
+    25
+   ],
+   "trails": [
+    167,
+    181
+   ],
+   "acres": [
+    "3160",
+    "3500"
+   ],
+   "groomed": 67,
+   "alert": null
+  }
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-20T15:17:34.872Z",
+  "fetched": "2026-12-20T15:18:33.431Z",
   "lifts": [
    {
     "name": "J1",
@@ -904,57 +810,33 @@
    "/feed/59/weather ok 0",
    "/feed?resortId=59 ok 44"
   ],
-  "snow": {
-   "LastUpdate": "2026-12-20T07:15:27-0800",
-   "BaseConditions": "Obstacles Exist",
-   "Report": "<div>Sunday, December 20th, 2026, 6:30am- The wind and clouds are rolling today, and we'll be awaiting a storm later this afternoon. Expect a high of 38°F paired with strong 20-30 mph southwest winds for most of the day and will ramp up throughout the day. Expected lifts, wind and weather permitting, J1, J2, J3, J4, J6, J7, and the Public Carpet. 26/38 trails are OPEN and 21/38 are groomed. Make sure to dress warm today. Bring some extra layers, have a wind buff to protect your face, and plan accordingly for the incoming weather. Keep watch for wind debris, downed trees, and make sure no one blows away!<br>REMINDER- Canyon Trail is OPEN to the bottom of J1, however Face Runs are still CLOSED.&nbsp;<br>SAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.&nbsp;<br>Stay safe and do your snow dance!<br><br></div>",
-   "AdditionalText": "--",
-   "News": "--",
-   "Alert": "--",
-   "StormRadar": "--",
-   "StormRadarButtonText": "--",
-   "SafetyReport": "--",
-   "SafetyReportFrench": "--",
-   "LiftNotification": "\n",
-   "OpenTerrainAcres": "1155",
-   "TotalTerrainAcres": "1500",
-   "StormTotalIn": "0",
-   "StormTotalCM": "0",
-   "AnnualAverageSnowfallIn": "250",
-   "AnnualAverageSnowfallCm": "--",
-   "SnowBaseRangeIn": "--",
-   "SnowBaseRangeCM": "--",
-   "SeasonTotalIn": "33",
-   "SeasonTotalCm": "84",
-   "SecondarySeasonTotalIn": "33",
-   "SecondarySeasonTotalCm": "84",
-   "OpenTerrainHectares": "467",
-   "TotalTerrainHectares": "--",
-   "TotalOpenTrails": 26,
-   "TotalTrails": 38,
-   "TotalTrailsMakingSnow": 0,
-   "GroomedTrails": 20,
-   "TotalOpenLifts": 0,
-   "TotalLifts": 7,
-   "TotalOpenActivities": 0,
-   "TotalActivities": 0,
-   "TotalOpenParks": 1,
-   "TotalParks": 1,
-   "OpenNightParks": 0,
-   "TotalNightParks": 0,
-   "TotalParkFeatures": 0,
-   "OpenNightTrails": 0,
-   "TotalNightTrails": 0,
-   "GroomingActive": "true",
-   "SnowMakingActive": "false",
-   "TotalHalfpipes": 0,
-   "OpenHalfpipes": 0
-  },
-  "snowSource": "/feed?resortId=59"
+  "snowSource": "/feed?resortId=59",
+  "report": {
+   "updated": "2026-12-20T07:15:27-0800",
+   "text": "Sunday, December 20th, 2026, 6:30am- The wind and clouds are rolling today, and we'll be awaiting a storm later this afternoon. Expect a high of 38°F paired with strong 20-30 mph southwest winds for most of the day and will ramp up throughout the day. Expected lifts, wind and weather permitting, J1, J2, J3, J4, J6, J7, and the Public Carpet. 26/38 trails are OPEN and 21/38 are groomed. Make sure to dress warm today. Bring some extra layers, have a wind buff to protect your face, and plan accordingly for the incoming weather. Keep watch for wind debris, downed trees, and make sure no one blows away!\n\nREMINDER- Canyon Trail is OPEN to the bottom of J1, however Face Runs are still CLOSED.\n\nSAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
+   "conditions": "Obstacles Exist",
+   "base": null,
+   "season": "33",
+   "storm": "0",
+   "lifts": [
+    0,
+    7
+   ],
+   "trails": [
+    26,
+    38
+   ],
+   "acres": [
+    "1155",
+    "1500"
+   ],
+   "groomed": 20,
+   "alert": null
+  }
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-20T15:17:34.872Z",
+  "fetched": "2026-12-20T15:18:33.431Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
