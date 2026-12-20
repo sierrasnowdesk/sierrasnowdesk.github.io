@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T21:24:06.758Z",
+ "updated": "2026-12-20T22:09:20.289Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T21:24:06.758Z",
+  "fetched": "2026-12-20T22:09:20.289Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -48,9 +48,9 @@
     "name": "Belmont",
     "area": "High Camp",
     "type": "Double",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-20T09:58:33-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-20T14:57:28-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -58,9 +58,9 @@
     "name": "Big Blue Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-20T10:58:50-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-20T14:57:53-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -228,9 +228,9 @@
     "name": "Siberia Express",
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-20T10:53:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-20T14:57:39-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -281,7 +281,7 @@
    "season": "88",
    "storm": "0",
    "lifts": [
-    17,
+    14,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T21:24:06.758Z",
+  "fetched": "2026-12-20T22:09:20.289Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-20T21:24:06.758Z",
+  "fetched": "2026-12-20T22:09:20.289Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -580,9 +580,9 @@
     "name": "Chair 14",
     "area": "Main Lodge",
     "type": "Double",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-20T09:34:47-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-20T14:50:32-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-20T09:13:32-0800",
-   "text": "Sunday, December 20, 2026 9:00AM – Wind is the headline today as our next winter storm lines up to roll in tonight. Expect milder winds and strong gusts through the morning and significant operational impacts into the afternoon as the winds pick up. 19 lifts are open, conditions permitting. Groomers are smooth and fast this morning, softening by midday. For a break from the breeze, lap the lower-mountain groomers off Schoolyard Express (17) at Canyon Lodge. Get your turns in today before the snow starts tonight.\n\nConditions and Visibility: A windy day on the mountain, with winds increasing throughout the day. Mild temperatures hold through midday before cooling this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 19 lifts are open, conditions permitting. Strong winds will likely affect operations throughout the day, check back for updates.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-20T13:35:42-0800",
+   "text": "Sunday, December 20, 2026 1:30PM – Wind remains the headline today as our next winter storm lines up to roll in tonight. Winds have stayed mild so far, with temperatures in the 30s this afternoon, and snow on the way. Expect winds to pick up as the day progresses, potentially impacting mountain operations. 20 lifts are open, conditions permitting. Get your turns in today before the snow starts tonight.\n\nConditions and Visibility: A windy day on the mountain, with winds increasing throughout the day. Mild temperatures hold through midday before cooling this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 20  lifts are open, conditions permitting.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
    "conditions": "Machine Groomed",
    "base": "36 - 48",
    "season": "69",
    "storm": "0",
    "lifts": [
-    21,
+    20,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-20T21:24:06.758Z",
+  "fetched": "2026-12-20T22:09:20.289Z",
   "lifts": [
    {
     "name": "J1",
@@ -796,8 +796,8 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-20T09:42:02-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
@@ -823,20 +823,20 @@
     7
    ],
    "trails": [
-    25,
+    26,
     38
    ],
    "acres": [
     "1155",
     "1500"
    ],
-   "groomed": 19,
+   "groomed": 20,
    "alert": null
   }
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-20T21:24:06.758Z",
+  "fetched": "2026-12-20T22:09:20.289Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
