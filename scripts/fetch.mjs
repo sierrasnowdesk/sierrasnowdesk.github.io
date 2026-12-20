@@ -24,7 +24,7 @@ const norm = s => {
 };
 
 // ---- MtnPowder (Alterra): Palisades 61, Alpine 62, Mammoth 60, June 59 ----
-const MP = { palisades: 61, alpine: 62, mammoth: 60, june: 59 };
+const MP = { palisades: 61, mammoth: 60, june: 59 };
 
 function pick(o, keys) { for (const k of keys) if (o && o[k] != null && o[k] !== '') return o[k]; return null; }
 
@@ -55,16 +55,20 @@ async function mtnpowder(id) {
     const arr = Array.isArray(lifts) ? lifts : (lifts.Lifts || lifts.lifts || []);
     out.lifts = arr.map(l => ({
       name: l.Name, area: l.MountainAreaName || '', type: l.LiftType || '',
-      status: norm(l.StatusEnglish || l.Status), raw: l.Status || l.StatusEnglish || '',
+      status: norm(l.Status || l.StatusEnglish), raw: l.Status || l.StatusEnglish || '',
       updated: l.UpdateDate || null, wait: l.WaitTimeString || (l.WaitTime ? `${l.WaitTime} min` : null),
       hours: (() => { const d = new Date().toLocaleDateString('en-US', { weekday: 'long', timeZone: 'America/Los_Angeles' }); const h = l.Hours && l.Hours[d]; return h && h.Open ? `${h.Open}–${h.Close}` : null; })()
     }));
   } catch (e) { out.liftsError = e.message; }
-  try {
-    const feed = await get(`https://mtnpowder.com/feed/${id}`);
-    out.feedKeys = feed && typeof feed === 'object' ? Object.keys(feed).slice(0, 40) : [];
-    out.snow = findSnow(feed);
-  } catch (e) { out.snowError = e.message; }
+  out.snowTried = [];
+  for (const path of [`/feed/${id}/snowreport`, `/feed/${id}/snow-report`, `/feed/${id}/snow`, `/feed/${id}/weather`, `/feed?resortId=${id}`, `/feed/v2.json?resortId[]=${id}`]) {
+    try {
+      const feed = await get(`https://mtnpowder.com${path}`);
+      const snow = findSnow(feed);
+      out.snowTried.push(path + ' ok ' + (snow ? Object.keys(snow).length : 0));
+      if (snow) { out.snow = snow; out.snowSource = path; break; }
+    } catch (e) { out.snowTried.push(path + ' ' + e.message); }
+  }
   return out;
 }
 
@@ -73,11 +77,13 @@ async function sierra() {
   const out = { source: 'sierraattahoe.com/lifts-trails-grooming', fetched: now };
   try {
     const html = await get('https://www.sierraattahoe.com/lifts-trails-grooming/', 'text');
+    const chunks = html.split(/<li class="wp-block-post/).filter(c => /type-sierra_lift/.test(c.slice(0, 400)));
+    const body = chunks.join('\n');
     const re = /class="lift-title[^"]*"[^>]*>([^<]+)<\/h4>[\s\S]*?class="sierra-status-badge[^"]*"[^>]*>([^<]+)</g;
     const seen = new Set(); out.lifts = [];
     let m;
-    while ((m = re.exec(html))) {
-      const name = m[1].replace(/&#8217;|&rsquo;/g, '’').replace(/&amp;/g, '&').trim();
+    while ((m = re.exec(body))) {
+      const name = m[1].replace(/&#8217;|&#8216;|&rsquo;|&lsquo;/g, '’').replace(/&amp;/g, '&').trim();
       if (seen.has(name)) continue; seen.add(name);
       out.lifts.push({ name, status: norm(m[2]), raw: m[2].trim(), updated: null });
     }
@@ -98,14 +104,19 @@ async function caltrans() {
   return out;
 }
 
-const [pal, alp, mam, jun, sie, ct] = await Promise.all([
-  mtnpowder(MP.palisades), mtnpowder(MP.alpine), mtnpowder(MP.mammoth), mtnpowder(MP.june), sierra(), caltrans()
+const [pal, mam, jun, sie, ct] = await Promise.all([
+  mtnpowder(MP.palisades), mtnpowder(MP.mammoth), mtnpowder(MP.june), sierra(), caltrans()
 ]);
+// The Palisades feed carries both sides of the mountain; Alpine Meadows is these areas.
+const ALPINE = /scott|lakeview|sherwood|summit peak|alpine/i;
+const alp = { ...pal, lifts: (pal.lifts || []).filter(l => ALPINE.test(l.area)) };
+pal.lifts = (pal.lifts || []).filter(l => !ALPINE.test(l.area));
 
 await mkdir('data', { recursive: true });
 await writeFile('data/mountains.json', JSON.stringify({ updated: now, palisades: pal, alpine: alp, mammoth: mam, june: jun, sierra: sie }, null, 1));
 await writeFile('data/caltrans.json', JSON.stringify(ct));
 console.log('lifts:', [pal, alp, mam, jun, sie].map(x => (x.lifts || []).length + (x.liftsError ? ' (' + x.liftsError + ')' : '')).join(' | '));
 console.log('snow:', [pal, alp, mam, jun].map(x => x.snow ? Object.keys(x.snow).length + ' fields' : (x.snowError || 'none')).join(' | '));
-console.log('feedKeys(pal):', (pal.feedKeys || []).join(','));
+console.log('snowTried:', (pal.snowTried || []).join(' ; '));
+console.log('sierra lifts:', (sie.lifts || []).map(l => l.name).join(', '));
 console.log('caltrans:', ct.cc.length, ct.errors.join('; '));
