@@ -1,0 +1,1271 @@
+{
+ "updated": "2026-12-20T15:15:45.102Z",
+ "palisades": {
+  "source": "mtnpowder.com/feed/61",
+  "fetched": "2026-12-20T15:15:45.102Z",
+  "lifts": [
+   {
+    "name": "Aerial Tram",
+    "area": "High Camp",
+    "type": "Tram",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:03:42-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Alpine Bowl Chair",
+    "area": "Summit Peak",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T08:54:57-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Ahsoka",
+    "area": "Snow King Peak",
+    "type": "Magic Carpet",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-12-18T10:14:23-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Base to Base Gondola to Palisades",
+    "area": "Summit Peak",
+    "type": "Gondola",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-12-12T08:54:37-0700",
+    "wait": null,
+    "hours": "8:30 AM–4:00 PM"
+   },
+   {
+    "name": "Bailey's Beach",
+    "area": "High Camp",
+    "type": "Triple Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:44-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Big Carpet",
+    "area": "Summit Peak",
+    "type": "Magic Carpet",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-11-25T11:26:12-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Base to Base Gondola to Alpine",
+    "area": "KT Peak",
+    "type": "Gondola",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:04:16-0700",
+    "wait": null,
+    "hours": "8:30 AM–4:00 PM"
+   },
+   {
+    "name": "Kangaroo",
+    "area": "Summit Peak",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T08:55:03-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Lakeview",
+    "area": "Scott/Lakeview Peak",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T08:55:14-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Belmont",
+    "area": "High Camp",
+    "type": "Double",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:45-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Big Blue Express",
+    "area": "Emigrant Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:22-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Meadow",
+    "area": "Scott/Lakeview Peak",
+    "type": "Double",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-12-11T18:02:56-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Broken Arrow",
+    "area": "High Camp",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:10:18-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Roundhouse",
+    "area": "Summit Peak",
+    "type": "High-Speed Quad",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-11-30T17:02:53-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Scott",
+    "area": "Scott/Lakeview Peak",
+    "type": "Triple Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T18:04:23-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Sherwood Express",
+    "area": "Sherwood Bowl",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:11:42-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Emigrant",
+    "area": "Emigrant Peak",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:10:03-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Exhibition",
+    "area": "KT Peak",
+    "type": "Quad Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:04:29-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Subway",
+    "area": "Scott/Lakeview Peak",
+    "type": "Double",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-11-25T11:26:04-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Far East Express",
+    "area": "Snow King Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:04:04-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 AM"
+   },
+   {
+    "name": "Summit Express",
+    "area": "Summit Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T18:04:20-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "First Venture",
+    "area": "Snow King Peak",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:10:49-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Treeline Cirque",
+    "area": "Scott/Lakeview Peak",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Scheduled",
+    "updated": "2026-12-03T10:10:42-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Yellow",
+    "area": "Summit Peak",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T08:55:08-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Funitel",
+    "area": "Emigrant Peak",
+    "type": "Funitel",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:30-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Gold Coast Express",
+    "area": "Emigrant Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:32-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Granite Chief",
+    "area": "Granite Peak",
+    "type": "Triple Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:55-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Headwall Express",
+    "area": "Palisades Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:09:49-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "High Camp Carpet",
+    "area": "High Camp",
+    "type": "Magic Carpet",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:49-0700",
+    "wait": null,
+    "hours": "10:00 AM–3:30 PM"
+   },
+   {
+    "name": "KT-22 Express",
+    "area": "KT Peak",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:11:05-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Mountain Meadow",
+    "area": "High Camp",
+    "type": "Triple Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:51-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:45 PM"
+   },
+   {
+    "name": "Olympic Lady",
+    "area": "KT Peak",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:11:09-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Red Dog",
+    "area": "Snow King Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-12-18T17:54:28-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Resort Chair",
+    "area": "Snow King Peak",
+    "type": "Triple Chair",
+    "status": "open",
+    "raw": "Scheduled",
+    "updated": "2026-12-18T17:54:30-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Shirley Lake Express",
+    "area": "Granite Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:03:57-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Siberia Express",
+    "area": "Palisades Peak",
+    "type": "High-Speed 6 Chair",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:02:40-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Silverado",
+    "area": "High Camp",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:10:30-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Solitude",
+    "area": "Granite Peak",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-11-21T00:09:37-0700",
+    "wait": null,
+    "hours": "9:00 AM–3:30 PM"
+   },
+   {
+    "name": "Wa She Shu",
+    "area": "Palisades Peak",
+    "type": "High-Speed Quad",
+    "status": "hold",
+    "raw": "Anticipated Weather Impact",
+    "updated": "2026-12-19T17:02:42-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   }
+  ],
+  "snowError": "HTTP 404"
+ },
+ "alpine": {
+  "source": "mtnpowder.com/feed/62",
+  "fetched": "2026-12-20T15:15:45.102Z",
+  "lifts": [
+   {
+    "name": "Alpine Bowl Chair",
+    "area": "Alpine Lifts",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Base to Base Gondola to Palisades",
+    "area": "Alpine Lifts",
+    "type": "Gondola",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "8:45 AM–4:15 PM"
+   },
+   {
+    "name": "Big Carpet",
+    "area": "Alpine Lifts",
+    "type": "Magic Carpet",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Kangaroo",
+    "area": "Alpine Lifts",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Lakeview",
+    "area": "Alpine Lifts",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Little Carpet",
+    "area": "Alpine Lifts",
+    "type": "Magic Carpet",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Meadow",
+    "area": "Alpine Lifts",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Roundhouse",
+    "area": "Alpine Lifts",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Scott",
+    "area": "Alpine Lifts",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Sherwood Express",
+    "area": "Alpine Lifts",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Subway",
+    "area": "Alpine Lifts",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Summit Express",
+    "area": "Alpine Lifts",
+    "type": "High-Speed 6 Chair",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Treeline Cirque",
+    "area": "Alpine Lifts",
+    "type": "High-Speed Quad",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Yellow",
+    "area": "Alpine Lifts",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed for Season",
+    "updated": "2025-06-04T14:09:17-0600",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   }
+  ],
+  "snowError": "HTTP 404"
+ },
+ "mammoth": {
+  "source": "mtnpowder.com/feed/60",
+  "fetched": "2026-12-20T15:15:45.102Z",
+  "lifts": [
+   {
+    "name": "Broadway Express 1",
+    "area": "Main Lodge",
+    "type": "High-Speed 6 Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Stump Alley Express 2",
+    "area": "Main Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Face Lift Express 3",
+    "area": "Main Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Roller Coaster Express 4",
+    "area": "Canyon Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "High 5 Express",
+    "area": "Canyon Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Unbound Express 6",
+    "area": "Main Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 7",
+    "area": "Canyon Lodge",
+    "type": "Triple Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 8",
+    "area": "Canyon Lodge",
+    "type": "Triple Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Cloud Nine Express 9",
+    "area": "Eagle Lodge",
+    "type": "High-Speed 6 Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Gold Rush Express 10",
+    "area": "Main Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Discovery Express 11",
+    "area": "Main Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 12",
+    "area": "Main Lodge",
+    "type": "Double",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 13",
+    "area": "Main Lodge",
+    "type": "Double",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 14",
+    "area": "Main Lodge",
+    "type": "Double",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Eagle Express 15",
+    "area": "Eagle Lodge",
+    "type": "High-Speed 6 Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Canyon Express 16",
+    "area": "Canyon Lodge",
+    "type": "High-Speed 6 Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Schoolyard Express 17",
+    "area": "Canyon Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 20",
+    "area": "Canyon Lodge",
+    "type": "Triple Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:07:14-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 21",
+    "area": "Canyon Lodge",
+    "type": "Triple Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 22",
+    "area": "Canyon Lodge",
+    "type": "Triple Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 23",
+    "area": "Main Lodge",
+    "type": "Triple Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Chair 25",
+    "area": "Eagle Lodge",
+    "type": "Quad Chair",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Panorama Lower",
+    "area": "Main Lodge",
+    "type": "Gondola",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Panorama Upper",
+    "area": "Main Lodge",
+    "type": "Gondola",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T17:06:47-0700",
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Village Gondola",
+    "area": "Canyon Lodge",
+    "type": "Gondola",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-19T18:00:34-0700",
+    "wait": null,
+    "hours": null
+   }
+  ],
+  "snowError": "HTTP 404"
+ },
+ "june": {
+  "source": "mtnpowder.com/feed/59",
+  "fetched": "2026-12-20T15:15:45.102Z",
+  "lifts": [
+   {
+    "name": "J1",
+    "area": "June Mountain",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "8:00 AM–4:00 PM"
+   },
+   {
+    "name": "J2",
+    "area": "June Mountain",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "8:30 AM–4:00 PM"
+   },
+   {
+    "name": "J3",
+    "area": "June Mountain",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "J4",
+    "area": "June Mountain",
+    "type": "Double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "J6",
+    "area": "June Mountain",
+    "type": "Quad Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "8:30 AM–4:00 PM"
+   },
+   {
+    "name": "J7",
+    "area": "June Mountain",
+    "type": "Quad Chair",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "9:00 AM–4:00 PM"
+   },
+   {
+    "name": "Public Carpet",
+    "area": "June Mountain",
+    "type": "Magic Carpet",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-19T17:02:21-0700",
+    "wait": null,
+    "hours": "10:00 AM–2:00 PM"
+   }
+  ],
+  "snowError": "HTTP 404"
+ },
+ "sierra": {
+  "source": "sierraattahoe.com/lifts-trails-grooming",
+  "fetched": "2026-12-20T15:15:45.102Z",
+  "lifts": [
+   {
+    "name": "Easy Rider Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Grandview Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Rock Garden",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Tahoe King",
+    "status": "hold",
+    "raw": "standby",
+    "updated": null
+   },
+   {
+    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Blizzard Mountain Tubing",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Fuego Carpet",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Nob Hill",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Slider Carpet",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "El Dorado",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Short Stuff",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "West Bowl Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Puma",
+    "status": "hold",
+    "raw": "standby",
+    "updated": null
+   },
+   {
+    "name": "Eastabout",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Snowshoe",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Dynamite",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Sleighride",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Main",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Rerun",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Easy Street",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Castle",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Main",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Aspen West",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Broadway",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Bear",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Shortswing",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Corkscrew",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Dynamite",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Echo",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Preacher’s Passion",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Ego",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Middle Castle",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Sleighride",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Chute",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Sugar &#8216;n’ Spice",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Sugar &#8216;n’ Spice",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Marten",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Castle",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Middle Sleighride",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Hemlock",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Royal Trail",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Jackrabbit",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Spur",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Aspen",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Upper Snowshoe",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Coyote",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Lobo",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Wagon Trail",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Smokey",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "The Alley",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Bashful",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Beaver",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Dogwood",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Escape",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Clipper",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Bashful",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Lower Powderhorn",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Marmot",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Pika",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Pyramid",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Skipper",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Upper Powderhorn",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Horsetail",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   }
+  ]
+ }
+}
