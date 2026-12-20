@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T22:09:20.289Z",
+ "updated": "2026-12-20T22:52:40.969Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T22:09:20.289Z",
+  "fetched": "2026-12-20T22:52:40.969Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -118,9 +118,9 @@
     "name": "Funitel",
     "area": "Emigrant Peak",
     "type": "Funitel",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-20T09:31:31-0700",
+    "status": "hold",
+    "raw": "Windy Conditions",
+    "updated": "2026-12-20T15:23:46-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -218,9 +218,9 @@
     "name": "Shirley Lake Express",
     "area": "Granite Peak",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-20T09:31:42-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-20T15:23:28-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -258,9 +258,9 @@
     "name": "Wa She Shu",
     "area": "Palisades Peak",
     "type": "High-Speed Quad",
-    "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-20T11:30:05-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-20T15:25:25-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -281,7 +281,7 @@
    "season": "88",
    "storm": "0",
    "lifts": [
-    14,
+    13,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T22:09:20.289Z",
+  "fetched": "2026-12-20T22:52:40.969Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-20T22:09:20.289Z",
+  "fetched": "2026-12-20T22:52:40.969Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-20T13:35:42-0800",
-   "text": "Sunday, December 20, 2026 1:30PM – Wind remains the headline today as our next winter storm lines up to roll in tonight. Winds have stayed mild so far, with temperatures in the 30s this afternoon, and snow on the way. Expect winds to pick up as the day progresses, potentially impacting mountain operations. 20 lifts are open, conditions permitting. Get your turns in today before the snow starts tonight.\n\nConditions and Visibility: A windy day on the mountain, with winds increasing throughout the day. Mild temperatures hold through midday before cooling this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 20  lifts are open, conditions permitting.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-20T14:48:45-0800",
+   "text": "Sunday, December 20, 2026 2:45PM – As a new storm cycle rolls in, snowfall is expected to start this evening and continue through tomorrow morning. Because significant accumulation is expected through the night, lifts are not expected to spin prior to 9AM on Monday, December 21, with further delays likely.\n\nConditions and Visibility: A windy day on the mountain, with winds increasing throughout the day. Mild temperatures hold through midday before cooling this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 20  lifts are open, conditions permitting.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
    "conditions": "Machine Groomed",
    "base": "36 - 48",
    "season": "69",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-20T22:09:20.289Z",
+  "fetched": "2026-12-20T22:52:40.969Z",
   "lifts": [
    {
     "name": "J1",
@@ -812,8 +812,8 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-20T12:51:14-0800",
-   "text": "Sunday, December 20th, 2026, 12:00pm- The wind and clouds are rolling in today, bringing in a storm later this afternoon. Expect a high of 38°F paired with strong 20-30 mph southwest winds and will ramp up throughout the day. All chairs are expected to open, wind and weather permitting. 25/38 trails are OPEN and 19/38 are groomed. Canyon Trail is CLOSED due to conditions. Make sure to dress warm today. Bring some extra layers, have a wind buff to protect your face, and plan accordingly for the incoming weather. Keep watch for wind debris, downed trees, and make sure no one blows away!\n\nSAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until 10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
+   "updated": "2026-12-20T14:31:49-0800",
+   "text": "Sunday, December 20th, 2026, 2:15pm- The wind and clouds are rolling in today, bringing in a storm later this afternoon. Expect a high of 38°F paired with strong 20-30 mph southwest winds. All chairs are expected to open, wind and weather permitting. 25/38 trails are OPEN and 19/38 are groomed. Canyon Trail is now OPEN for the remainder of the day. Make sure to dress warm. Bring some extra layers, have a wind buff to protect your face, and plan accordingly for the incoming weather. Keep watch for wind debris and make sure no one blows away!\n\nSAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until 10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
    "conditions": "Obstacles Exist",
    "base": null,
    "season": "33",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-20T22:09:20.289Z",
+  "fetched": "2026-12-20T22:52:40.969Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -912,8 +912,8 @@
    },
    {
     "name": "West Bowl Express",
-    "status": "open",
-    "raw": "open",
+    "status": "hold",
+    "raw": "on-hold",
     "updated": null
    },
    {
