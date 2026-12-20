@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T15:18:33.431Z",
+ "updated": "2026-12-20T15:19:48.326Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T15:18:33.431Z",
+  "fetched": "2026-12-20T15:19:48.326Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -28,7 +28,7 @@
     "name": "Bailey's Beach",
     "area": "High Camp",
     "type": "Triple Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:44-0700",
     "wait": null,
@@ -48,7 +48,7 @@
     "name": "Belmont",
     "area": "High Camp",
     "type": "Double",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:45-0700",
     "wait": null,
@@ -58,7 +58,7 @@
     "name": "Big Blue Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:22-0700",
     "wait": null,
@@ -88,7 +88,7 @@
     "name": "Exhibition",
     "area": "KT Peak",
     "type": "Quad Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:04:29-0700",
     "wait": null,
@@ -98,7 +98,7 @@
     "name": "Far East Express",
     "area": "Snow King Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:04:04-0700",
     "wait": null,
@@ -118,7 +118,7 @@
     "name": "Funitel",
     "area": "Emigrant Peak",
     "type": "Funitel",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:30-0700",
     "wait": null,
@@ -128,7 +128,7 @@
     "name": "Gold Coast Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:32-0700",
     "wait": null,
@@ -138,7 +138,7 @@
     "name": "Granite Chief",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:55-0700",
     "wait": null,
@@ -158,7 +158,7 @@
     "name": "High Camp Carpet",
     "area": "High Camp",
     "type": "Magic Carpet",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:49-0700",
     "wait": null,
@@ -178,7 +178,7 @@
     "name": "Mountain Meadow",
     "area": "High Camp",
     "type": "Triple Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:51-0700",
     "wait": null,
@@ -218,7 +218,7 @@
     "name": "Shirley Lake Express",
     "area": "Granite Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:03:57-0700",
     "wait": null,
@@ -228,7 +228,7 @@
     "name": "Siberia Express",
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:02:40-0700",
     "wait": null,
@@ -258,7 +258,7 @@
     "name": "Wa She Shu",
     "area": "Palisades Peak",
     "type": "High-Speed Quad",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T17:02:42-0700",
     "wait": null,
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T15:18:33.431Z",
+  "fetched": "2026-12-20T15:19:48.326Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -374,7 +374,7 @@
     "name": "Scott",
     "area": "Scott/Lakeview Peak",
     "type": "Triple Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T18:04:23-0700",
     "wait": null,
@@ -404,7 +404,7 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
+    "status": "weather",
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-19T18:04:20-0700",
     "wait": null,
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-20T15:18:33.431Z",
+  "fetched": "2026-12-20T15:19:48.326Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-20T15:18:33.431Z",
+  "fetched": "2026-12-20T15:19:48.326Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-20T15:18:33.431Z",
+  "fetched": "2026-12-20T15:19:48.326Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
