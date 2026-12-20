@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T17:36:50.007Z",
+ "updated": "2026-12-20T18:20:39.376Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T17:36:50.007Z",
+  "fetched": "2026-12-20T18:20:39.376Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -58,9 +58,9 @@
     "name": "Big Blue Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-20T09:31:28-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-20T10:58:50-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -229,8 +229,8 @@
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-20T10:14:46-0700",
+    "raw": "Wind Hold",
+    "updated": "2026-12-20T10:53:13-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-20T17:36:50.007Z",
+  "fetched": "2026-12-20T18:20:39.376Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-20T17:36:50.007Z",
+  "fetched": "2026-12-20T18:20:39.376Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-20T17:36:50.007Z",
+  "fetched": "2026-12-20T18:20:39.376Z",
   "lifts": [
    {
     "name": "J1",
@@ -796,8 +796,8 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": "2026-12-20T09:42:02-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-20T17:36:50.007Z",
+  "fetched": "2026-12-20T18:20:39.376Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
