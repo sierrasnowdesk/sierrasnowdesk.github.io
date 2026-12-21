@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T13:34:10.818Z",
+ "updated": "2026-12-21T14:27:09.914Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,11 +706,11 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-20T14:48:45-0800",
-   "text": "Sunday, December 20, 2026 2:45PM – As a new storm cycle rolls in, snowfall is expected to start this evening and continue through tomorrow morning. Because significant accumulation is expected through the night, lifts are not expected to spin prior to 9AM on Monday, December 21, with further delays likely.\n\nConditions and Visibility: A windy day on the mountain, with winds increasing throughout the day. Mild temperatures hold through midday before cooling this afternoon, so bring a layer for later and a neck gaiter for the lift ride. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 20  lifts are open, conditions permitting.\n\nSafety:  With strong winds today, stay aware while you are outside and hold onto your gear tightly. Snow is moving in tonight, so be prepared for winter weather and drive safely. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Cold mornings can leave icy patches on shaded stretches of road, so drive with care and be prepared for winter mountain driving as the snow moves in tonight. Check our Road Conditions page for the latest status.",
-   "conditions": "Machine Groomed",
-   "base": "36 - 48",
-   "season": "69",
+   "updated": "2026-12-21T06:02:00-0800",
+   "text": "Monday, December 21, 2026 6:00AM – Lifts are not expected to spin before 9 AM this morning, with further delays likely, as our teams work through a night of heavy snow and wind. We picked up 5 to 10 inches of new snow in the last 24 hours. Snow and cold wind hang around this morning before the flakes taper off and clouds take over this afternoon. Once terrain opens, expect soft, fresh snow on top of a smooth base. Christmas week is here, so give yourself extra time to get up the hill today.\n\nConditions and Visibility: Snow continues this morning with stronger winds up top before tapering off around midday, giving way to cloudy skies this afternoon. Expect flat light while snow is falling, so pack a low-light lens. Visibility should improve as the snow tapers off. It's a cold day all around, so bundle up in warm layers and bring a neck gaiter.\n\nLift Status: Lifts are not expected to spin before 9 AM this morning, with further delays likely, conditions permitting.\n\nSafety: Fresh snow can hide early-season obstacles, so keep your eyes open, take it slow and ride with caution. Be aware of deep snow, avoid tree wells, and always ride with a buddy. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "conditions": "Fresh Powder",
+   "base": "30 - 44",
+   "season": "74",
    "storm": "0",
    "lifts": [
     0,
@@ -725,12 +725,12 @@
     "3500"
    ],
    "groomed": 67,
-   "alert": null
+   "alert": "<div>5-10\" in the last 24 hours.</div>"
   }
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1220,7 +1220,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1434,7 +1434,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1578,7 +1578,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-21T13:34:10.818Z",
+  "fetched": "2026-12-21T14:27:09.914Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
