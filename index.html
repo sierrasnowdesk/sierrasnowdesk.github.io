@@ -45,14 +45,19 @@ h1 span{color:var(--ice)}
 <body>
 <header>
  <div class="wrap hd">
-  <div><h1>SIERRA <span>SNOW DESK</span></h1><div class="sub">Palisades/Alpine · Sierra-at-Tahoe · Mammoth · June · live forecasts, alerts, cams and Caltrans chains</div></div>
+  <div><h1>SIERRA <span>SNOW DESK</span></h1><div class="sub">Lake Tahoe and the Eastern Sierra · live snow, wind, lifts, chains and cams</div></div>
   <div class="ctl"><div class="upd" id="upd">Loading live data…</div><button class="btn" id="refresh" aria-label="Refresh now"><span class="spin">↻</span> Refresh</button></div>
  </div>
  <div class="wrap"><div class="roads" id="roads" aria-label="Chain control status by highway"></div></div>
 </header>
 
 <style>
-.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;padding-top:20px}
+.boardbar{display:flex;justify-content:flex-end;padding-top:16px}
+.ghostbtn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 14px;min-height:40px;font:600 14px Barlow,sans-serif;cursor:pointer}.ghostbtn[aria-expanded=true]{border-color:var(--ice);color:var(--ice)}
+.picker{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;display:grid;gap:12px}
+.pgrp>span{display:block;font-size:12px;color:var(--dim);font-weight:600;margin-bottom:6px}
+.picker .chips{display:flex;flex-wrap:wrap;gap:6px}.picker .chip{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;min-height:38px;font:600 14px Barlow,sans-serif;cursor:pointer}.picker .chip[aria-pressed=true]{background:#7fd8ff1f;border-color:var(--ice);color:var(--ice)}
+.board{padding-top:10px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;padding-top:20px}
 .tile{position:relative;text-align:left;background:linear-gradient(170deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;transition:border-color .2s,transform .2s}
 .tile{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}.crown{align-self:flex-start}
 .tile:hover{border-color:#36506b}.tile[aria-pressed=true]{border-color:var(--ice);box-shadow:0 0 0 1px var(--ice),0 10px 30px -12px #7fd8ff55}
@@ -75,6 +80,8 @@ h1 span{color:var(--ice)}
 @media(max-width:600px){.board{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:12px}.tile h2{font-size:18px;padding-right:0}.tile .area,.tile .wx,.tile .stats,.tile .flag:not(.alert):not(.s0):not(.s1):not(.s2):not(.s3){display:none}.big .num{font-size:54px}.tile .lbl{font-size:12px}.crown{font-size:10px;margin-bottom:6px}}
 </style>
 <main class="wrap">
+ <div class="boardbar"><button class="ghostbtn" id="editMine" aria-expanded="false">My mountains ✎</button></div>
+ <div class="picker" id="picker" hidden></div>
  <section class="board" id="board" aria-label="Resorts"></section>
 
 <style>
@@ -225,16 +232,24 @@ footer p{margin:0 0 6px}
 {
 /* ---------- config ---------- */
 const RESORTS=[
- {id:'palisades',name:'Palisades / Alpine',area:'Lake Tahoe · Olympic Valley',lat:39.1970,lon:-120.2357,base:1890,top:2758,baseFt:6200,topFt:9050,
+ {id:'palisades',region:'tahoe',name:'Palisades / Alpine',area:'Lake Tahoe · Olympic Valley',lat:39.1970,lon:-120.2357,base:1890,top:2758,baseFt:6200,topFt:9050,
   roads:[['I-80',75],['SR-89',30],['SR-267',30],['SR-28',30]],dist:'d3',report:'https://www.palisadestahoe.com/mountain-information/snow-and-weather-report',cr:[80,89,267]},
- {id:'sierra',name:'Sierra-at-Tahoe',area:'South Lake · Echo Summit',lat:38.7997,lon:-120.0806,base:2024,top:2698,baseFt:6640,topFt:8852,
+ {id:'sierra',region:'tahoe',name:'Sierra-at-Tahoe',area:'South Lake · Echo Summit',lat:38.7997,lon:-120.0806,base:2024,top:2698,baseFt:6640,topFt:8852,
   roads:[['US-50',65],['SR-89',30]],dist:'d3',report:'https://www.sierraattahoe.com/weather-snow-report/',cr:[50,89]},
- {id:'mammoth',name:'Mammoth Mountain',area:'Eastern Sierra · Mono County',lat:37.6308,lon:-119.0326,base:2424,top:3369,baseFt:7953,topFt:11053,
+ {id:'northstar',region:'tahoe',name:'Northstar',area:'Lake Tahoe · Truckee',lat:39.2746,lon:-120.1210,base:1929,top:2624,baseFt:6330,topFt:8610,
+  roads:[['I-80',75],['SR-267',30],['SR-89',30]],dist:'d3',report:'https://www.northstarcalifornia.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx',cr:[80,267]},
+ {id:'sugarbowl',region:'tahoe',name:'Sugar Bowl',area:'Donner Summit · I-80',lat:39.3045,lon:-120.3355,base:2098,top:2555,baseFt:6883,topFt:8383,
+  roads:[['I-80',75]],dist:'d3',report:'https://www.sugarbowl.com/conditions',cr:[80]},
+ {id:'heavenly',region:'tahoe',name:'Heavenly',area:'South Lake Tahoe',lat:38.9353,lon:-119.9400,base:1993,top:3068,baseFt:6540,topFt:10067,
+  roads:[['US-50',65],['SR-89',30]],dist:'d3',report:'https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx',cr:[50,89]},
+ {id:'kirkwood',region:'tahoe',name:'Kirkwood',area:'Carson Pass · SR-88',lat:38.6850,lon:-120.0650,base:2377,top:2987,baseFt:7800,topFt:9800,
+  roads:[['SR-88',50],['SR-89',35]],dist:'d10',report:'https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx',cr:[88,89]},
+ {id:'mammoth',region:'east',name:'Mammoth Mountain',area:'Eastern Sierra · Mono County',lat:37.6308,lon:-119.0326,base:2424,top:3369,baseFt:7953,topFt:11053,
   roads:[['SR-203',25],['US-395',45]],dist:'d9',report:'https://www.mammothmountain.com/on-the-mountain/mountain-report',cr:[395,203]},
- {id:'june',name:'June Mountain',area:'June Lake Loop · Mono County',lat:37.7676,lon:-119.0905,base:2300,top:3075,baseFt:7545,topFt:10090,
+ {id:'june',region:'east',name:'June Mountain',area:'June Lake Loop · Mono County',lat:37.7676,lon:-119.0905,base:2300,top:3075,baseFt:7545,topFt:10090,
   roads:[['SR-158',25],['US-395',45]],dist:'d9',report:'https://www.junemountain.com/mountain-information/mountain-report',cr:[395,158]},
 ];
-const CORRIDORS=[['I-80','Donner'],['US-50','Echo Summit'],['SR-89','Tahoe'],['SR-267','Brockway'],['US-395','Mono'],['SR-203','Mammoth'],['SR-158','June Loop']];
+const CORRIDORS=[['I-80','Donner'],['US-50','Echo Summit'],['SR-88','Carson Pass'],['SR-89','Tahoe'],['SR-267','Brockway'],['US-395','Mono'],['SR-203','Mammoth'],['SR-158','June Loop']];
 const FALLBACK_CAMS={
  mammoth:[['SR-203 : Mammoth Mountain','https://cwwp2.dot.ca.gov/data/d9/cctv/image/sr203mammothmountain/sr203mammothmountain.jpg'],['US-395 : Crestview','https://cwwp2.dot.ca.gov/data/d9/cctv/image/us395crestview/us395crestview.jpg']],
  june:[['US-395 : Obsidian Dome','https://cwwp2.dot.ca.gov/data/d9/cctv/image/us395obsidiandome/us395obsidiandome.jpg'],['US-395 : Crestview','https://cwwp2.dot.ca.gov/data/d9/cctv/image/us395crestview/us395crestview.jpg']]
@@ -242,7 +257,8 @@ const FALLBACK_CAMS={
 const REFRESH_MS=10*60e3, CAM_MS=2*60e3;
 
 /* ---------- state ---------- */
-const S={wx:null,chains:{},cams:{},alerts:{},nws:{},err:{},at:null,sel:null};
+const DEFAULT_MINE=['palisades','sierra','mammoth','june'];
+const S={mine:null,wx:null,chains:{},cams:{},alerts:{},nws:{},err:{},at:null,sel:null};
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//.test(String(u||''))?String(u):'';
@@ -292,7 +308,7 @@ async function loadChains(){
  const out={};let all=[];
  try{const j=await getJSON('data/caltrans.json?t='+Date.now(),10000);if(j&&j.cc&&j.cc.length&&Date.now()-new Date(j.fetched)<45*60e3){all=j.cc;S.chainsAt=j.fetched}}catch(e){}
  S.chainsAll=null;
- if(!all.length){const res=await Promise.allSettled(['d3','d9'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cc/ccStatus${x==='d3'?'D03':'D09'}.json`)));
+ if(!all.length){const res=await Promise.allSettled(['d3','d9','d10'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cc/ccStatusD${x.slice(1).padStart(2,'0')}.json`)));
   res.forEach(p=>{if(p.status==='fulfilled')(p.value.data||[]).forEach(o=>o.cc&&all.push(o.cc))});
   if(!all.length)throw new Error(res.find(p=>p.status==='rejected')?.reason?.message||'no data');S.chainsAt=new Date().toISOString()}
  S.chainsAll=all.filter(c=>c.inService!=='false').map(c=>({route:c.location.route,status:c.statusData?.status||''}));
@@ -304,7 +320,7 @@ async function loadMountains(){return await getJSON('data/mountains.json?t='+Dat
 const clean=s=>String(s||'').replace(/[_\s]{3,}.*$/,'').replace(/\s+/g,' ').trim();
 const lvl=s=>{const m=/R-?(\d)/i.exec(s||'');return m?Math.min(3,+m[1]):(/clos/i.test(s)?3:0)};
 async function loadCams(){
- const out={};const res=await Promise.allSettled(['d3','d9'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cctv/cctvStatus${x==='d3'?'D03':'D09'}.json`)));
+ const out={};const res=await Promise.allSettled(['d3','d9','d10'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cctv/cctvStatusD${x.slice(1).padStart(2,'0')}.json`)));
  const all=[];res.forEach(p=>{if(p.status==='fulfilled')(p.value.data||[]).forEach(o=>o.cctv&&all.push(o.cctv))});
  RESORTS.forEach(r=>{
   const list=all.filter(c=>c.inService!=='false'&&safeUrl(c.imageData?.static?.currentImageURL)&&r.roads.some(([rt])=>c.location.route===rt))
@@ -364,12 +380,18 @@ function windRisk(g){if(g>=60)return['Very high',3];if(g>=45)return['High',2];if
 const dname=(s,long)=>new Date(s+'T12:00').toLocaleDateString('en-US',long?{weekday:'short',month:'short',day:'numeric'}:{weekday:'short'});
 const compass=d=>['N','NE','E','SE','S','SW','W','NW'][Math.round(((d||0)%360)/45)%8];
 
+const mineList=()=>RESORTS.filter(r=>(S.mine||DEFAULT_MINE).includes(r.id));
+function renderPicker(){
+ const el=$('picker');if(!el)return;const mine=S.mine||DEFAULT_MINE;
+ const grp=(reg,lab)=>`<div class="pgrp"><span>${lab}</span><div class="chips">${RESORTS.filter(r=>r.region===reg).map(r=>`<button class="chip" data-mine="${r.id}" aria-pressed="${mine.includes(r.id)}">${esc(r.name)}</button>`).join('')}</div></div>`;
+ el.innerHTML=grp('tahoe','Lake Tahoe')+grp('east','Eastern Sierra');
+}
 /* ---------- render: road strip ---------- */
 function renderRoads(){
  const el=$('roads');
  if(S.err.chains&&!Object.keys(S.chains).length){el.innerHTML=`<a class="pill" href="https://quickmap.dot.ca.gov/" target="_blank" rel="noopener"><span class="dot"></span>Chain controls unavailable here. Open QuickMap</a>`;return}
  if(!Object.keys(S.chains).length){el.innerHTML='<span class="pill"><span class="dot"></span>Loading Caltrans chain controls…</span>';return}
- const flat=Object.values(S.chains).flat();
+ const flat=mineList().flatMap(r=>S.chains[r.id]||[]);
  el.innerHTML=CORRIDORS.map(([rt,lab])=>{const cs=flat.filter(c=>c.route===rt);if(!cs.length)return'';const L=Math.max(...cs.map(c=>lvl(c.status)));
   const num=rt.replace(/\D/g,'');
   return `<a class="pill s${L}" href="https://roads.dot.ca.gov/roadscell.php?roadnumber=${num}" target="_blank" rel="noopener" title="Caltrans road conditions for ${esc(rt)}"><span class="dot"></span><b>${esc(rt)}</b> ${esc(lab)} · ${L?'R-'+L+' chains':'No chains'}</a>`}).join('');
@@ -377,7 +399,7 @@ function renderRoads(){
 
 /* ---------- render: powder board ---------- */
 function renderBoard(){
- const cs=RESORTS.map(r=>[r,calc(r)]);
+ const cs=mineList().map(r=>[r,calc(r)]);
  const best=cs.filter(x=>x[1]).sort((a,b)=>b[1].n72-a[1].n72)[0];
  $('board').innerHTML=cs.map(([r,c])=>{
   const ch=S.chains[r.id]||[];const L=ch.length?Math.max(...ch.map(x=>lvl(x.status))):null;
@@ -466,7 +488,7 @@ async function renderNWS(){
 
 
 /* ---------- lifts + resort report ---------- */
-const MTN={palisades:[['Palisades','palisades'],['Alpine','alpine']],sierra:[['Sierra','sierra']],mammoth:[['Mammoth','mammoth']],june:[['June','june']]};
+const MTN={palisades:[['Palisades','palisades'],['Alpine','alpine']],sierra:[['Sierra','sierra']],mammoth:[['Mammoth','mammoth']],june:[['June','june']],northstar:[['Northstar','northstar']],sugarbowl:[['Sugar Bowl','sugarbowl']],heavenly:[['Heavenly','heavenly']],kirkwood:[['Kirkwood','kirkwood']]};
 const pd=v=>{if(!v)return null;const d=new Date(String(v).replace(/([+-]\d\d)(\d\d)$/,'$1:$2').replace(' ','T'));return isNaN(d)?null:d};
 function fmtT(v){const d=pd(v);if(!d)return'';const td=new Date().toDateString()===d.toDateString();return d.toLocaleString('en-US',td?{hour:'numeric',minute:'2-digit'}:{weekday:'short',hour:'numeric',minute:'2-digit'})}
 function liftParts(r){return(MTN[r.id]||[]).map(([lab,k])=>[lab,S.mtn&&S.mtn[k]]).filter(x=>x[1])}
@@ -489,7 +511,7 @@ function renderLifts(){
   const c=liftCount(m);
   if(parts.length>1)h+=`<h4 class="lh">${esc(lab)}</h4>`;
   h+=reportHTML(m.report);
-  if(!m.report&&!m.sharedReport&&r.id==='sierra')h+=`<p class="note">Sierra-at-Tahoe doesn't publish a report feed. <a href="${r.report}" target="_blank" rel="noopener">Their snow report ↗</a></p>`;
+  if((!m.report||m.report.base==null&&m.report.text==null)&&!m.sharedReport)h+=`<p class="note">Resort snow totals: <a href="${r.report}" target="_blank" rel="noopener">${esc(r.name)} snow report ↗</a></p>`;
   if(m.liftsError&&!c.total){h+=`<p class="err">Lift feed unavailable (${esc(m.liftsError)}).</p>`;continue}
   h+=`<div class="lsum"><b>${c.open}</b> of ${c.total} lifts open${c.hold?` · <b>${c.hold}</b> on hold`:''}${c.sched?` · <b>${c.sched}</b> scheduled`:''}${c.wx?` · <b>${c.wx}</b> weather impact expected`:''}</div><ul class="lifts">`;
   const ord={open:0,hold:1,weather:2,scheduled:3,closed:4};
@@ -575,22 +597,25 @@ async function refresh(){
 function select(id){if(!RESORTS.some(r=>r.id===id))return;S.sel=id;store.set('ssd_sel',id);if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)}
 $('board').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t){select(t.dataset.id);if(innerWidth<860)$('detail').scrollIntoView({behavior:'smooth'})}});
 $('refresh').addEventListener('click',refresh);
+$('editMine').addEventListener('click',()=>{const p=$('picker');p.hidden=!p.hidden;$('editMine').setAttribute('aria-expanded',String(!p.hidden));renderPicker()});
+$('picker').addEventListener('click',e=>{const b=e.target.closest('[data-mine]');if(!b)return;let m=[...(S.mine||DEFAULT_MINE)];const id=b.dataset.mine;m=m.includes(id)?m.filter(x=>x!==id):[...m,id];if(!m.length)return;S.mine=RESORTS.map(r=>r.id).filter(x=>m.includes(x));store.set('ssd_mine',S.mine);if(!S.mine.includes(S.sel))S.sel=S.mine[0];renderPicker();renderRoads();renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)});
 addEventListener('hashchange',()=>select(location.hash.slice(1)));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!S.at||Date.now()-S.at>REFRESH_MS))refresh()});
 setInterval(()=>{if(!document.hidden)refresh()},REFRESH_MS);
 setInterval(()=>{stamp();if(!document.hidden)renderCams()},CAM_MS/2>60e3?60e3:CAM_MS/2);
 
+S.mine=(store.get('ssd_mine')||DEFAULT_MINE).filter(id=>RESORTS.some(r=>r.id===id));if(!S.mine.length)S.mine=[...DEFAULT_MINE];
 S.sel=(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1)))?location.hash.slice(1):(store.get('ssd_sel')||'palisades');
 const cache=store.get('ssd_cache');
 if(cache&&cache.wx){Object.assign(S,{wx:cache.wx,chains:cache.chains||{},cams:cache.cams||{},alerts:cache.alerts||{},at:cache.at,stale:true})}
-window.SSD={S,RESORTS,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
+window.SSD={S,RESORTS,mineList,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
 renderAll();stamp();refresh();
 }
 </script>
 <script>
 {
 const OPTS={
- m:[['palisades','Palisades / Alpine'],['sierra','Sierra-at-Tahoe'],['mammoth','Mammoth'],['june','June'],['flex','Flexible: pick for me']],
+ m:[...window.SSD.RESORTS.map(r=>[r.id,r.name.replace('Mountain','').trim()]),['flex','Flexible: pick for me']],
  o:[['bay','Bay Area / North Bay'],['sac','Sacramento'],['reno','Reno / Truckee'],['la','LA / SoCal'],['there','Already there']],
  v:[['awd_snow','AWD/4WD + snow tires'],['awd','AWD/4WD, all-season'],['2wd','2WD']],
  c:[['adults','Adults'],['kids','With kids'],['beginner','Beginners']],
@@ -599,10 +624,10 @@ const OPTS={
 const DEF={m:['flex'],o:'bay',v:'awd',c:'adults',p:'any'};
 // approx dry-road drive hours and highways
 const DRIVE={
- bay:{palisades:[3.5,['I-80']],sierra:[3.5,['US-50']],mammoth:[7,['I-80','US-395'],'via Reno'],june:[6.75,['I-80','US-395'],'via Reno']},
- sac:{palisades:[2,['I-80']],sierra:[2,['US-50']],mammoth:[5.5,['I-80','US-395'],'via Reno'],june:[5.25,['I-80','US-395'],'via Reno']},
- reno:{palisades:[1,['SR-89','I-80']],sierra:[1.5,['US-50']],mammoth:[3,['US-395']],june:[2.75,['US-395']]},
- la:{palisades:[8,['US-395','I-80']],sierra:[8,['US-395','US-50']],mammoth:[5,['US-395']],june:[5.25,['US-395','SR-158']]},
+ bay:{northstar:[3.5,['I-80','SR-267']],sugarbowl:[3,['I-80']],heavenly:[4,['US-50']],kirkwood:[4,['SR-88']],palisades:[3.5,['I-80']],sierra:[3.5,['US-50']],mammoth:[7,['I-80','US-395'],'via Reno'],june:[6.75,['I-80','US-395'],'via Reno']},
+ sac:{northstar:[2,['I-80','SR-267']],sugarbowl:[1.5,['I-80']],heavenly:[2.25,['US-50']],kirkwood:[2.5,['SR-88']],palisades:[2,['I-80']],sierra:[2,['US-50']],mammoth:[5.5,['I-80','US-395'],'via Reno'],june:[5.25,['I-80','US-395'],'via Reno']},
+ reno:{northstar:[0.75,['I-80','SR-267']],sugarbowl:[0.75,['I-80']],heavenly:[1.25,['US-50']],kirkwood:[2,['SR-88']],palisades:[1,['SR-89','I-80']],sierra:[1.5,['US-50']],mammoth:[3,['US-395']],june:[2.75,['US-395']]},
+ la:{northstar:[8,['US-395','I-80']],sugarbowl:[8.5,['US-395','I-80']],heavenly:[7.5,['US-395','US-50']],kirkwood:[7.5,['US-395','SR-88']],palisades:[8,['US-395','I-80']],sierra:[8,['US-395','US-50']],mammoth:[5,['US-395']],june:[5.25,['US-395','SR-158']]},
  there:{}
 };
 let st={...DEF,m:[...DEF.m],from:'',to:'',text:''};
@@ -616,8 +641,8 @@ function nextDow(dow,base){const d=new Date(base+'T12:00');let n=(dow-d.getDay()
 /* ---- free-text parser ---- */
 function parse(txt){
  const t=' '+txt.toLowerCase().replace(/[–—]/g,'-')+' ',out={},T=today();
- const m=[];if(/palisades|squaw|alpine|olympic valley/.test(t))m.push('palisades');if(/sierra[- ]at|sierra-at-tahoe|\bsierra\b(?! nevada)/.test(t))m.push('sierra');if(/mammoth/.test(t))m.push('mammoth');if(/\bjune\b/.test(t))m.push('june');
- if(!m.length&&/\btahoe\b/.test(t))m.push('palisades','sierra');
+ const m=[];if(/palisades|squaw|alpine|olympic valley/.test(t))m.push('palisades');if(/sierra[- ]at|sierra-at-tahoe|\bsierra\b(?! nevada)/.test(t))m.push('sierra');if(/mammoth/.test(t))m.push('mammoth');if(/\bjune\b/.test(t))m.push('june');if(/northstar/.test(t))m.push('northstar');if(/sugar ?bowl/.test(t))m.push('sugarbowl');if(/heavenly/.test(t))m.push('heavenly');if(/kirkwood/.test(t))m.push('kirkwood');
+ if(!m.length&&/\btahoe\b/.test(t))m.push(...window.SSD.RESORTS.filter(r=>r.region==='tahoe').map(r=>r.id));
  if(!m.length&&/flexib|anywhere|wherever|best (spot|mountain|option)|pick for me/.test(t))m.push('flex');
  if(m.length)out.m=[...new Set(m)];
  if(/\bsf\b|san francisco|bay area|\bbay\b|oakland|san jose|sonoma|petaluma|santa rosa|marin|napa|berkeley|palo alto|peninsula|east bay/.test(t))out.o='bay';
@@ -679,7 +704,7 @@ function build(){
  if(to>last)to=last;
  const dates=[];for(let d=from;d<=to&&dates.length<7;d=addD(d,1))dates.push(d);
  let ids=st.m.filter(x=>x!=='flex');const flex=st.m.includes('flex')||!ids.length;if(flex)ids=SSD.RESORTS.map(r=>r.id);
- const rows=[];ids.forEach(id=>{const r=SSD.RESORTS.find(x=>x.id===id);dates.forEach(d=>{const dd=dayData(id,d);if(dd)rows.push({r,d:dd,sc:score(r,dd,st.p,st.c)})})});
+ const rows=[];ids.forEach(id=>{const r=SSD.RESORTS.find(x=>x.id===id);const dh=flex&&DRIVE[st.o]&&DRIVE[st.o][id]?DRIVE[st.o][id][0]:0;dates.forEach(d=>{const dd=dayData(id,d);if(dd)rows.push({r,d:dd,sc:score(r,dd,st.p,st.c)-dh*0.8})})});
  if(!rows.length){$('pout').innerHTML='<p class="eg">No forecast for those dates yet.</p>';return}
  const best=[...rows].sort((a,b)=>b.sc-a.sc)[0];const R=best.r,D=best.d;
  const multiDay=dates.length>1,multiR=ids.length>1;
