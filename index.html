@@ -63,7 +63,9 @@ h1 span{color:var(--ice)}
 .steps b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
 .steps .sn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ice);color:#06121c;display:grid;place-items:center;font:800 17px "Barlow Condensed",sans-serif}
 .howft{margin:14px 0 0;font-size:13px;color:var(--dim)}.howft b{color:var(--ink)}
-.boardbar{display:flex;justify-content:flex-end;padding-top:16px}
+.boardbar{display:flex;align-items:center;gap:10px;padding-top:16px}.boardbar #editMine{margin-left:auto}
+.near{font-size:13px;color:var(--dim);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.near b{color:var(--ice)}.near button{background:none;border:0;color:var(--ice);font:inherit;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.flag.near-me{background:#3ddc8422;color:#9ff0c2}
 .ghostbtn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 14px;min-height:40px;font:600 14px Barlow,sans-serif;cursor:pointer}.ghostbtn[aria-expanded=true]{border-color:var(--ice);color:var(--ice)}
 .picker{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;display:grid;gap:12px}
 .picker[hidden],.howto[hidden]{display:none}
@@ -101,7 +103,7 @@ h1 span{color:var(--ice)}
   </ol>
   <p class="howft">Tip: use <b>My mountains ✎</b> to choose which mountains you see. On iPhone, tap Share → Add to Home Screen to use it like an app.</p>
  </section>
- <div class="boardbar"><button class="ghostbtn" id="editMine" aria-expanded="false">My mountains ✎</button></div>
+ <div class="boardbar"><button class="ghostbtn" id="geoBtn">Near me</button><span class="near" id="near" aria-live="polite"></span><button class="ghostbtn" id="editMine" aria-expanded="false">My mountains ✎</button></div>
  <div class="picker" id="picker" hidden></div>
  <section class="board" id="board" aria-label="Resorts"></section>
 
@@ -117,7 +119,8 @@ h1 span{color:var(--ice)}
 .go:hover{filter:brightness(1.08)}.go:focus-visible,.chip:focus-visible,.ghost:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .ghost{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 14px;min-height:46px;font:600 15px Barlow,sans-serif;cursor:pointer}
 .eg{font-size:13px;color:var(--dim)}.eg button{background:none;border:0;color:var(--ice);font:inherit;cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px}
-.knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.tune{margin-top:12px}.tune>summary{cursor:pointer;color:var(--ice);font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center;gap:6px}
+.knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:6px;padding-top:14px;border-top:1px solid var(--line)}
 .knob label,.knob .kl{display:block;font-size:12px;color:var(--dim);margin-bottom:6px;font-weight:600;letter-spacing:.2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;min-height:38px;font:600 14px Barlow,sans-serif;cursor:pointer;transition:all .15s}
@@ -155,6 +158,7 @@ h1 span{color:var(--ice)}
  <textarea class="ptext" id="ptext" placeholder="e.g. Leaving SF Saturday morning, skiing Palisades Sat–Sun with 2 kids. AWD with snow tires. Want powder."></textarea>
  <div class="prow"><button class="go" id="pgo">Build my game plan →</button><span class="eg">Try: <button data-eg="Mammoth this weekend from LA, 2WD, chasing powder">Mammoth from LA</button> · <button data-eg="Leaving Sonoma Friday night, Tahoe Saturday and Sunday, family with kids, AWD all-season tires">Tahoe family weekend</button> · <button data-eg="Already at June Lake, flexible tomorrow, want groomers">At June, flexible</button></span></div>
  <div class="parsed" id="parsed" hidden></div>
+ <details class="tune" id="tune"><summary>Adjust mountains, dates, car and crew</summary>
  <div class="knobs" id="knobs">
   <div class="knob"><span class="kl">Mountains</span><div class="chips" data-k="m" data-multi="1"></div></div>
   <div class="knob"><label for="pfrom">Ski dates</label><div class="dates"><input type="date" id="pfrom" aria-label="First ski day"><span style="color:var(--dim)">to</span><input type="date" id="pto" aria-label="Last ski day"></div></div>
@@ -162,7 +166,7 @@ h1 span{color:var(--ice)}
   <div class="knob"><span class="kl">Vehicle</span><div class="chips" data-k="v"></div></div>
   <div class="knob"><span class="kl">Crew</span><div class="chips" data-k="c"></div></div>
   <div class="knob"><span class="kl">Looking for</span><div class="chips" data-k="p"></div></div>
- </div>
+ </div></details>
  <div class="out" id="pout" aria-live="polite"></div>
 </div></section>
 
@@ -218,6 +222,19 @@ h1 span{color:var(--ice)}
 .lifts .dot{margin-top:5px}.lifts .ln{flex:1}.lifts small{display:block;color:var(--dim);font-size:12px}.lifts time{font-size:12px;color:var(--dim);white-space:nowrap}
 .snowrep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px;background:var(--panel2);border-radius:12px;padding:12px;margin:6px 0 10px}
 .snowrep span{display:block;font-size:12px;color:var(--dim)}.snowrep b{font-size:15px;font-weight:600}.snowrep .full{grid-column:1/-1}.snowrep b span{color:var(--dim);font-weight:400;font-size:13px;display:inline}.rtext summary{cursor:pointer;color:var(--ice);font-weight:600;font-size:14px}.rtext p{margin:8px 0 0;font-size:14px;line-height:1.5}.snowrep small{grid-column:1/-1;color:var(--dim);font-size:12px}
+.accctl{display:flex;gap:8px;justify-content:flex-end;margin:-4px 0 10px}
+details.acc{padding:0;grid-column:span 12!important}
+details.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:56px;border-radius:16px}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary:hover{background:#ffffff06}details.acc>summary:focus-visible{outline:2px solid var(--ice);outline-offset:-2px}
+details.acc>summary h3{margin:0;flex:none;font-size:20px}
+.asum{flex:1;display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:14px;color:var(--dim);text-align:right;min-width:0}
+.asum>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chev{flex:none;width:10px;height:10px;border-right:2px solid var(--dim);border-bottom:2px solid var(--dim);transform:rotate(45deg);margin:-4px 4px 0 2px;transition:transform .2s}
+details.acc[open]>summary .chev{transform:rotate(-135deg);margin-top:4px}
+details.acc[open]>summary{border-bottom:1px solid var(--line);border-radius:16px 16px 0 0}
+.abody{padding:12px 16px 16px}
+@media(max-width:600px){details.acc>summary{flex-wrap:wrap;gap:4px 10px}.asum{justify-content:flex-start;text-align:left;order:3;flex-basis:100%}.chev{margin-left:auto}}
 .nws p{margin:0 0 12px;font-size:15px}.nws p b{font-family:"Barlow Condensed";font-size:17px;display:block;color:var(--ice)}
 .alertbox{border:1px solid #ff4d5e66;background:#ff4d5e14;border-radius:12px;padding:12px 14px;margin-bottom:12px}
 .alertbox b{color:#ffb3bb}.alertbox div{font-size:14px;color:#d9c3c6;margin-top:4px}
@@ -245,6 +262,7 @@ footer p{margin:0 0 6px}
 
  <footer>
   <p><b>Forecast vs. official:</b> snow, wind and drive-timing numbers are model forecasts and can be wrong. Lift status and resort reports come from the resorts, and chain controls come from Caltrans. Always check conditions and Caltrans before you drive.</p>
+  <p><b>Privacy:</b> Near me uses your location only inside your browser to find the closest mountain. It's never sent or stored anywhere else.</p>
   <p><b>Data:</b> forecasts from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> weather models, downscaled to each mountain's base and summit elevation. Snow totals are model estimates, not resort-measured. Alerts and text forecasts from the <a href="https://www.weather.gov/rev/" target="_blank" rel="noopener">National Weather Service</a>. Chain controls and cameras from Caltrans (<a href="https://cwwp2.dot.ca.gov/" target="_blank" rel="noopener">CWWP2</a>). It refreshes every 10 minutes, and cameras every 2.</p>
   <p>Before you drive: <a href="https://quickmap.dot.ca.gov/" target="_blank" rel="noopener">Caltrans QuickMap</a> · Caltrans road info by phone: 1-800-427-7623</p>
  </footer>
@@ -408,6 +426,24 @@ function renderPicker(){
  const grp=(reg,lab)=>`<div class="pgrp"><span>${lab}</span><div class="chips">${RESORTS.filter(r=>r.region===reg).map(r=>`<button class="chip" data-mine="${r.id}" aria-pressed="${mine.includes(r.id)}">${esc(r.name)}</button>`).join('')}</div></div>`;
  el.innerHTML=grp('tahoe','Lake Tahoe')+grp('east','Eastern Sierra');
 }
+
+/* ---------- geolocation: open the closest mountain ---------- */
+const ORIGINS=[['bay',37.77,-122.42],['sac',38.58,-121.49],['reno',39.53,-119.81],['la',34.05,-118.24]];
+function locate(auto){
+ if(!navigator.geolocation){if(!auto)$('near').textContent='Location isn’t available in this browser.';return}
+ if(!auto)$('near').textContent='Finding you…';
+ navigator.geolocation.getCurrentPosition(pos=>{
+  const{latitude:la,longitude:lo}=pos.coords;
+  const ranked=RESORTS.map(r=>({r,d:km(la,lo,r.lat,r.lon)})).sort((a,b)=>a.d-b.d);const n=ranked[0];
+  S.near={id:n.r.id,mi:Math.round(n.d*0.621)};store.set('ssd_geo_ok',1);
+  const shown=mineList().some(r=>r.id===n.r.id);
+  $('near').innerHTML=`Closest: <button data-near="${n.r.id}">${esc(n.r.name)}</button> · ${S.near.mi} mi`;
+  if(!(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1))&&auto&&S.hashPicked))select(n.r.id);
+  if(!shown)renderBoard();else renderBoard();
+  const origin=n.d<60?'there':ORIGINS.map(([o,a,b])=>[o,km(la,lo,a,b)]).sort((a,b)=>a[1]-b[1])[0][0];
+  S.geoOrigin=origin;window.SSD&&window.SSD.setOrigin&&window.SSD.setOrigin(origin);
+ },err=>{if(!auto)$('near').textContent=err.code===1?'Location is blocked. Allow it in your browser settings to use Near me.':'Couldn’t get your location.';if(err.code===1)store.set('ssd_geo_ok',0)},{enableHighAccuracy:false,timeout:12000,maximumAge:15*60e3});
+}
 /* ---------- render: road strip ---------- */
 function renderRoads(){
  const el=$('roads');
@@ -439,6 +475,7 @@ function renderBoard(){
    <div class="flags">
     ${L!=null?`<span class="flag s${L}"><span class="dot"></span>${L?'Chains R-'+L:'No chains'}</span>`:''}
     ${c?`<span class="flag s${windRisk(c.liftMax)[1]}"><span class="dot"></span>Wind hold: ${windRisk(c.liftMax)[0]}</span>`:''}
+    ${S.near&&S.near.id===r.id?`<span class="flag near-me">Closest to you · ${S.near.mi} mi</span>`:''}
     ${c&&c.rateNow>=0.05?`<span class="flag storm">Snowing ${c.rateNow.toFixed(1)}"/hr</span>`:''}
     ${c&&c.storm&&c.storm.tot>=2?`<span class="flag storm">Storm ${esc(dname(r&&S.wx[r.id].top.daily.time[c.storm.s]))}${c.storm.e>c.storm.s?'–'+esc(dname(S.wx[r.id].top.daily.time[c.storm.e])):''}: ${fmtIn(c.storm.tot)}"</span>`:''}
     ${al.length?`<span class="flag alert">⚠ ${esc(al[0].event)}</span>`:''}
@@ -483,8 +520,44 @@ function renderDetail(){
   <div class="card c6 nws"><h3>NWS forecast</h3><p class="note">National Weather Service, this exact spot</p><div id="nwsBody"><p class="empty">Loading…</p></div></div>
   <div class="card"><h3>Road cams</h3><p class="note">Caltrans cameras nearest the mountain · refresh every 2 min</p><div id="camBody"></div></div>
  </div>`;
- renderChains();renderCams();renderNWS();renderLifts();
+ accordionize(r,c);renderChains();renderCams();renderNWS();renderLifts();
  drawDaily();drawHourly();
+}
+
+/* ---------- accordion for the detail view ---------- */
+const ACC=[['snow','Snow report'],['wind','Wind report'],['lifts','Lifts and resort report'],['chains','Getting there · chain controls'],['now','Right now'],['d16','Snowfall, next 16 days'],['h72','Next 72 hours'],['days','Day by day'],['nws','NWS forecast'],['cams','Road cams']];
+function accSummary(k,r,c){
+ const ch=S.chains[r.id]||[];const L=ch.length?Math.max(...ch.map(x=>lvl(x.status))):null;const W=windRisk(c.liftMax);
+ const parts=liftParts(r);
+ switch(k){
+  case'snow':return c.rateNow>=0.05?[`Snowing ${c.rateNow.toFixed(1)}"/hr · ${fmtIn(c.n24)}" next 24 hrs`,'s1']:[`${fmtIn(c.n24)}" next 24 hrs · ${fmtIn(c.l12)}" last 12`,''];
+  case'wind':return[`Wind hold ${W[0].toLowerCase()} · gusts ${Math.round(c.liftMax)} mph`,'s'+W[1]];
+  case'lifts':return parts.length?[parts.map(([lab,m])=>{const k=liftCount(m);return `${parts.length>1?lab+' ':''}${k.open}/${k.total} open`}).join(' · '),'']:['Resort link',''];
+  case'chains':return L==null?['Checking…','']:[L?`R-${L} chain controls`:'No chain controls','s'+L];
+  case'now':return[`${Math.round(c.cur.temperature_2m)}° summit · ${wxText(c.cur.weather_code)}`,''];
+  case'd16':return[`${fmtIn(c.d16)}" total at the summit`,''];
+  case'h72':return[`${fmtIn(c.n72)}" next 72 hrs`,''];
+  case'days':return[c.storm&&c.storm.tot>=2?`Next storm ${dname(S.wx[r.id].top.daily.time[c.storm.s])}: ${fmtIn(c.storm.tot)}"`:'16-day outlook',''];
+  case'nws':return['Text forecast and alerts',''];
+  case'cams':{const n=(S.cams[r.id]||[]).length;return[n?`${n} live camera${n>1?'s':''}`:'Cameras',''];}
+ }
+ return['',''];
+}
+function accordionize(r,c){
+ const grid=$('detail').querySelector('.grid');if(!grid)return;
+ const open=store.get('ssd_acc')||{snow:1,wind:1};
+ const byTitle={};grid.querySelectorAll(':scope>.card').forEach(cd=>{const h=cd.querySelector('h3');if(h)byTitle[h.textContent.trim()]=cd});
+ for(const[k,title]of ACC){const cd=byTitle[title];if(!cd)continue;
+  const d=document.createElement('details');d.className='card acc';d.dataset.k=k;if(cd.id)d.id=cd.id;if(open[k])d.open=true;
+  const sm=document.createElement('summary');const[txt,cls]=accSummary(k,r,c);
+  sm.innerHTML=`<h3>${esc(title)}</h3><span class="asum">${cls&&cls!=='s'?`<span class="dot ${cls}"></span>`:''}<span>${esc(txt)}</span></span><span class="chev" aria-hidden="true"></span>`;
+  d.appendChild(sm);const body=document.createElement('div');body.className='abody';
+  cd.querySelector('h3').remove();while(cd.firstChild)body.appendChild(cd.firstChild);d.appendChild(body);
+  d.addEventListener('toggle',()=>{const o=store.get('ssd_acc')||{snow:1,wind:1};o[k]=d.open?1:0;store.set('ssd_acc',o);if(d.open&&(k==='d16'||k==='h72')){drawDaily();drawHourly()}});
+  cd.remove();grid.appendChild(d);}
+ const ctl=document.createElement('div');ctl.className='accctl';ctl.innerHTML='<button class="ghostbtn" data-acc="open">Expand all</button><button class="ghostbtn" data-acc="close">Collapse all</button>';
+ grid.parentNode.insertBefore(ctl,grid);
+ ctl.onclick=e=>{const b=e.target.closest('[data-acc]');if(!b)return;const o=b.dataset.acc==='open';grid.querySelectorAll('details.acc').forEach(d=>d.open=o)};
 }
 function renderChains(){
  const el=$('chainList');if(!el)return;const cs=S.chains[S.sel];
@@ -623,6 +696,8 @@ const setHow=open=>{$('howto').hidden=!open;$('helpBtn').setAttribute('aria-expa
 $('helpBtn').addEventListener('click',()=>{const open=$('howto').hidden;setHow(open);if(open)$('howto').scrollIntoView({behavior:'smooth',block:'nearest'})});
 $('howClose').addEventListener('click',()=>{setHow(false);store.set('ssd_seen_howto',1)});
 if(!store.get('ssd_seen_howto'))setHow(true);
+$('geoBtn').addEventListener('click',()=>locate(false));
+$('near').addEventListener('click',e=>{const b=e.target.closest('[data-near]');if(b){select(b.dataset.near);$('detail').scrollIntoView({behavior:'smooth'})}});
 $('editMine').addEventListener('click',()=>{const p=$('picker');p.hidden=!p.hidden;$('editMine').setAttribute('aria-expanded',String(!p.hidden));renderPicker()});
 $('picker').addEventListener('click',e=>{const b=e.target.closest('[data-mine]');if(!b)return;let m=[...(S.mine||DEFAULT_MINE)];const id=b.dataset.mine;m=m.includes(id)?m.filter(x=>x!==id):[...m,id];if(!m.length)return;S.mine=RESORTS.map(r=>r.id).filter(x=>m.includes(x));store.set('ssd_mine',S.mine);if(!S.mine.includes(S.sel))S.sel=S.mine[0];renderPicker();renderRoads();renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)});
 addEventListener('hashchange',()=>select(location.hash.slice(1)));
@@ -634,6 +709,8 @@ S.mine=(store.get('ssd_mine')||DEFAULT_MINE).filter(id=>RESORTS.some(r=>r.id===i
 S.sel=(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1)))?location.hash.slice(1):(store.get('ssd_sel')||'palisades');
 const cache=store.get('ssd_cache');
 if(cache&&cache.wx){Object.assign(S,{wx:cache.wx,chains:cache.chains||{},cams:cache.cams||{},alerts:cache.alerts||{},at:cache.at,stale:true})}
+S.hashPicked=!!(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1)));
+(async()=>{let ok=store.get('ssd_geo_ok')===1;try{if(!ok&&navigator.permissions){const p=await navigator.permissions.query({name:'geolocation'});ok=p.state==='granted'}}catch(e){}if(ok)locate(true)})();
 window.SSD={S,RESORTS,mineList,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
 renderAll();stamp();refresh();
 }
@@ -801,6 +878,7 @@ function build(){
 function chips(){document.querySelectorAll('#knobs .chips').forEach(box=>{const k=box.dataset.k,multi=box.dataset.multi;box.innerHTML=OPTS[k].map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${multi?st.m.includes(v):st[k]===v}">${l}</button>`).join('');
  box.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const v=b.dataset.v;if(multi){if(v==='flex')st.m=['flex'];else{st.m=st.m.filter(x=>x!=='flex');st.m=st.m.includes(v)?st.m.filter(x=>x!==v):[...st.m,v];if(!st.m.length)st.m=['flex']}}else st[k]=v;chips();save();build()}});
  $('pfrom').value=st.from||addD(today(),1);$('pto').value=st.to||st.from||addD(today(),1)}
+window.SSD.setOrigin=o=>{if(!st.text&&!new URLSearchParams(location.search).get('o')&&st.o===DEF.o){st.o=o;chips()}};
 function save(){try{localStorage.setItem('ssd_plan',JSON.stringify(st))}catch(e){}}
 function toQuery(){const q=new URLSearchParams({m:st.m.join(','),from:$('pfrom').value,to:$('pto').value,o:st.o,v:st.v,c:st.c,p:st.p});if(st.leaveNight)q.set('n','1');return q}
 async function share(){const url=location.origin+location.pathname+'?'+toQuery()+'#plan';const title='My ski game plan · Sierra Snow Desk';
