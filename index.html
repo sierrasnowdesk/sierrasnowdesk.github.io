@@ -191,6 +191,19 @@ h1 span{color:var(--ice)}
 .tip b{font-family:"Barlow Condensed";font-size:16px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--dim);margin-top:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.tsep{color:var(--dim);font-weight:500;margin:0 1px}
+.tstats{grid-template-columns:repeat(4,minmax(0,1fr));border:0;margin:0 0 6px;padding:0}.tstats b{font-size:26px}
+@media(max-width:600px){.tstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tnote{font-size:14px;color:#c9d8e6;background:var(--panel2);border-radius:10px;padding:8px 10px;margin:6px 0 12px}
+.tline{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.tt{position:relative;height:120px;background:var(--panel2);border-radius:6px;margin-top:14px}
+.td{position:absolute;left:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%)}.td.top{background:transparent!important;border:2px solid #eef3f8}
+.tv{position:absolute;left:50%;transform:translate(-50%,-150%);font:700 12px "Barlow Condensed",sans-serif;white-space:nowrap}.tv.vt{transform:translate(-50%,40%)}
+.tfz{position:absolute;left:0;right:0;border-top:1px dashed #8a99ab88}
+.sl.nowl{color:var(--ice);font-weight:700}
+.legend .ring{width:10px;height:10px;border-radius:50%;background:#7fd8ff}.legend .ring.hollow{background:transparent;border:2px solid #eef3f8;box-sizing:border-box}
+.obs{display:flex;align-items:center;gap:12px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.obs>b{font:800 34px/1 "Barlow Condensed",sans-serif}.olab{display:block;font-size:14px}.osub{display:block;font-size:12px;color:var(--dim)}
 .snowstats{grid-template-columns:repeat(4,minmax(0,1fr));border:0;margin:0 0 10px;padding:0}.snowstats .wide{grid-column:1/-1}
 @media(max-width:600px){.snowstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .resortline{font-size:13px;color:var(--dim);background:var(--panel2);border-radius:10px;padding:8px 10px;margin-bottom:12px}.resortline b{color:var(--ink);font-family:"Barlow Condensed";font-size:16px}
@@ -401,6 +414,49 @@ function calc(r){
 }
 function snowInt(v){if(v>=1)return['Heavy','s3'];if(v>=0.5)return['Moderate','s2'];if(v>=0.05)return['Light','s1'];return['None','']}
 function snowLevelText(r,fl){if(fl==null)return'–';const sl=Math.round((fl-1000)/100)*100;if(sl<=r.baseFt)return'Snow to the base';if(sl<r.topFt)return`Snow above ~${sl.toLocaleString()} ft, mix lower`;return'Too warm for snow'}
+
+const tcol=f=>f<=0?'#c9a7ff':f<=15?'#7fb5ff':f<=28?'#7fd8ff':f<=34?'#eef3f8':f<=45?'#ffd23f':'#ff8a3d';
+function tempCard(r,c){
+ const t=S.wx[r.id].top,b=S.wx[r.id].base,i=t.di;
+ const cu=c.cur,cb=c.curB;
+ const pts=[];for(let k=0;k<24;k+=2){const j=t.hi+k;if(j>=t.hourly.time.length)break;pts.push({tm:t.hourly.time[j],top:t.hourly.temperature_2m[j],base:b.hourly.temperature_2m[j]})}
+ const lo=Math.min(...pts.map(p=>Math.min(p.top,p.base)))-8,hi=Math.max(...pts.map(p=>Math.max(p.top,p.base)))+6;
+ const y=v=>100-((v-lo)/(hi-lo||1))*100;
+ // freeze-thaw insight
+ const baseHi=b.daily.temperature_2m_max[i],baseLo=b.daily.temperature_2m_min[i],topHi=t.daily.temperature_2m_max[i],nextLo=b.daily.temperature_2m_min[i+1];
+ let note='';
+ if(baseHi>34&&topHi<=30)note=`The base warms to ${Math.round(baseHi)}° today while the summit stays below freezing. Expect softer, heavier snow down low by afternoon, and better snow up top.`;
+ else if(baseHi>34)note=`Above freezing top to bottom today. Snow will soften through the day${nextLo!=null&&nextLo<28?`, then refreeze tonight to around ${Math.round(nextLo)}°, so expect firm, icy conditions early tomorrow`:''}.`;
+ else if(topHi<10)note=`A cold day, with the summit staying near ${Math.round(topHi)}°. Snow stays dry and light, but cover exposed skin on the lifts.`;
+ else note=`Staying below freezing at the base, with a high of ${Math.round(baseHi)}°. Snow should stay dry and wintry all day.`;
+ return `<div class="card" id="temp"><h3>Temperatures</h3>
+  <div class="stats tstats">
+   <div><b style="color:${tcol(cb.temperature_2m)}">${Math.round(cb.temperature_2m)}°</b>Base now · feels ${Math.round(cb.apparent_temperature)}°</div>
+   <div><b style="color:${tcol(cu.temperature_2m)}">${Math.round(cu.temperature_2m)}°</b>Summit now · feels ${Math.round(cu.apparent_temperature)}°</div>
+   <div><b>${Math.round(baseHi)}° / ${Math.round(baseLo)}°</b>Base high / low today</div>
+   <div><b>${Math.round(topHi)}° / ${Math.round(t.daily.temperature_2m_min[i])}°</b>Summit high / low today</div>
+  </div>
+  <p class="tnote">${esc(note)}</p>
+  <div class="tline" role="img" aria-label="Base and summit temperatures every two hours for the next 24 hours">${pts.map((p,k)=>{const h=new Date(p.tm).getHours();const lab=k===0?'Now':(h===0?'12a':h===12?'12p':h>12?(h-12)+'p':h+'a');
+   return `<div class="tc"><div class="tt"><span class="td base" style="top:${y(p.base)}%;background:${tcol(p.base)}"></span><span class="tv vb" style="top:${y(p.base)}%">${Math.round(p.base)}°</span><span class="td top" style="top:${y(p.top)}%;background:${tcol(p.top)}"></span><span class="tv vt" style="top:${y(p.top)}%">${Math.round(p.top)}°</span>${lo<32&&hi>32?`<span class="tfz" style="top:${y(32)}%"></span>`:''}</div><div class="sl${k===0?' nowl':''}">${lab}</div></div>`}).join('')}</div>
+  <div class="legend"><span><i class="ring"></i>Base (filled)</span><span><i class="ring hollow"></i>Summit (outlined)</span>${lo<32&&hi>32?'<span><i style="background:transparent;border-top:1px dashed #8a99ab;height:0;border-radius:0"></i>32° freezing</span>':''}<span>Next 24 hours, every 2 hours</span></div>
+  <div id="obsBody" class="obs"><span class="empty">Checking the nearest weather station…</span></div>
+ </div>`;
+}
+async function renderObs(){
+ const el=$('obsBody');if(!el)return;const id=S.sel;const r=RESORTS.find(x=>x.id===id);
+ try{
+  const key='st_'+id;let stn=store.get(key);
+  if(!stn){const pt=await getJSON(`https://api.weather.gov/points/${r.lat},${r.lon}`);const sl=await getJSON(pt.properties.observationStations);
+   const f=(sl.features||[])[0];if(!f)throw new Error('no station');stn={id:f.properties.stationIdentifier,name:f.properties.name,elev:f.properties.elevation&&f.properties.elevation.value!=null?Math.round(f.properties.elevation.value*3.28084):null,lat:f.geometry.coordinates[1],lon:f.geometry.coordinates[0]};store.set(key,stn)}
+  const o=await getJSON(`https://api.weather.gov/stations/${encodeURIComponent(stn.id)}/observations/latest`);const pr=o.properties||{};
+  const C=pr.temperature&&pr.temperature.value;if(C==null)throw new Error('no reading');const F=Math.round(C*9/5+32);
+  const wc=pr.windChill&&pr.windChill.value!=null?Math.round(pr.windChill.value*9/5+32):null;
+  const mi=Math.round(km(r.lat,r.lon,stn.lat,stn.lon)*0.621);
+  if(S.sel!==id||!$('obsBody'))return;
+  $('obsBody').innerHTML=`<b style="color:${tcol(F)}">${F}°</b><div><span class="olab">Measured at ${esc(stn.name)}</span><span class="osub">${stn.elev?esc(stn.elev.toLocaleString())+' ft · ':''}${mi} mi away · ${esc(fmtT(pr.timestamp))}${wc!=null&&wc<F-2?` · wind chill ${wc}°`:''}</span></div>`;
+ }catch(e){if($('obsBody')&&S.sel===id)$('obsBody').innerHTML='<span class="empty">No nearby station reading right now. The numbers above are model estimates.</span>'}
+}
 function snowCard(r,c){
  const parts=liftParts(r).map(x=>x[1]).filter(m=>m&&m.report);const rp=parts[0]&&parts[0].report;
  const hr=v=>v.toFixed(v<1?1:0);
@@ -474,7 +530,7 @@ function renderBoard(){
    <div class="stats">
     <div><b>${c?fmtIn(c.d7)+'"':'–'}</b>next 7 days</div>
     <div><b>${c?fmtIn(c.p72)+'"':'–'}</b>last 72 hrs</div>
-    <div><b>${c?Math.round(c.cur.temperature_2m)+'°':'–'}</b>summit now</div>
+    <div><b>${c?Math.round(c.curB.temperature_2m)+'°<span class="tsep">/</span>'+Math.round(c.cur.temperature_2m)+'°':'–'}</b>base / summit now</div>
    </div>
    <div class="flags">
     ${L!=null?`<span class="flag s${L}"><span class="dot"></span>${L?'Chains R-'+L:'No chains'}</span>`:''}
@@ -510,6 +566,7 @@ function renderDetail(){
    </div>
    ${cu.wind_gusts_10m>=50?'<p class="err" style="margin:12px 0 0">Summit gusts over 50 mph, so upper lifts may go on wind hold.</p>':''}</div>
   ${snowCard(r,c)}
+  ${tempCard(r,c)}
   <div class="card" id="wind"><h3>Wind report</h3><p class="note">Summit gusts during lift hours today (8 AM to 4 PM). Wind-hold risk is ${esc(windRisk(c.liftMax)[0].toLowerCase())}, with a peak of ${Math.round(c.liftMax)} mph${c.tmrw!=null?`. Tomorrow's peak gust is ${Math.round(c.tmrw)} mph`:''}.</p>
    ${c.lift.length?`<div class="wbars">${c.lift.map(x=>{const L=windRisk(x.g)[1];const lab=x.h===12?'12p':x.h>12?(x.h-12)+'p':x.h+'a';return `<div class="wb"><div class="wv">${Math.round(x.g)}</div><div class="wt"><div class="wf s${L}" style="height:${Math.min(100,Math.max(4,x.g/90*100))}%"></div></div><div class="wl">${lab}</div><div class="wbase">${Math.round(x.gb)}</div></div>`}).join('')}</div>
    <div class="legend"><span>Top number: summit gust (mph) · Bottom: base gust</span><span><i style="background:var(--g)"></i>under 30</span><span><i style="background:var(--y)"></i>30 to 44</span><span><i style="background:var(--o)"></i>45 to 59</span><span><i style="background:var(--r)"></i>60+ wind holds likely</span></div>`:'<p class="empty">Lift hours are over for today. See the 72-hour chart below.</p>'}</div>
@@ -524,17 +581,18 @@ function renderDetail(){
   <div class="card c6 nws"><h3>NWS forecast</h3><p class="note">National Weather Service, this exact spot</p><div id="nwsBody"><p class="empty">Loading…</p></div></div>
   <div class="card"><h3>Road cams</h3><p class="note">Caltrans cameras nearest the mountain · refresh every 2 min</p><div id="camBody"></div></div>
  </div>`;
- accordionize(r,c);renderChains();renderCams();renderNWS();renderLifts();
+ accordionize(r,c);renderObs();renderChains();renderCams();renderNWS();renderLifts();
  drawDaily();drawHourly();
 }
 
 /* ---------- accordion for the detail view ---------- */
-const ACC=[['snow','Snow report'],['wind','Wind report'],['lifts','Lifts and resort report'],['chains','Getting there · chain controls'],['now','Right now'],['d16','Snowfall, next 16 days'],['h72','Next 72 hours'],['days','Day by day'],['nws','NWS forecast'],['cams','Road cams']];
+const ACC=[['snow','Snow report'],['temp','Temperatures'],['wind','Wind report'],['lifts','Lifts and resort report'],['chains','Getting there · chain controls'],['now','Right now'],['d16','Snowfall, next 16 days'],['h72','Next 72 hours'],['days','Day by day'],['nws','NWS forecast'],['cams','Road cams']];
 function accSummary(k,r,c){
  const ch=S.chains[r.id]||[];const L=ch.length?Math.max(...ch.map(x=>lvl(x.status))):null;const W=windRisk(c.liftMax);
  const parts=liftParts(r);
  switch(k){
   case'snow':return c.rateNow>=0.05?[`Snowing ${c.rateNow.toFixed(1)}"/hr · ${fmtIn(c.n24)}" next 24 hrs`,'s1']:[`${fmtIn(c.n24)}" next 24 hrs · ${fmtIn(c.l12)}" last 12`,''];
+  case'temp':return[`${Math.round(c.curB.temperature_2m)}° base · ${Math.round(c.cur.temperature_2m)}° summit`,''];
   case'wind':return[`Wind hold ${W[0].toLowerCase()} · gusts ${Math.round(c.liftMax)} mph`,'s'+W[1]];
   case'lifts':return parts.length?[parts.map(([lab,m])=>{const k=liftCount(m);return `${parts.length>1?lab+' ':''}${k.open}/${k.total} open`}).join(' · '),'']:['Resort link',''];
   case'chains':return L==null?['Checking…','']:[L?`R-${L} chain controls`:'No chain controls','s'+L];
@@ -549,10 +607,10 @@ function accSummary(k,r,c){
 }
 function accordionize(r,c){
  const grid=$('detail').querySelector('.grid');if(!grid)return;
- const open=store.get('ssd_acc')||{snow:1,wind:1};
+ const open=store.get('ssd_acc')||{};const DFLT={snow:1,temp:1,wind:1};
  const byTitle={};grid.querySelectorAll(':scope>.card').forEach(cd=>{const h=cd.querySelector('h3');if(h)byTitle[h.textContent.trim()]=cd});
  for(const[k,title]of ACC){const cd=byTitle[title];if(!cd)continue;
-  const d=document.createElement('details');d.className='card acc';d.dataset.k=k;if(cd.id)d.id=cd.id;if(open[k])d.open=true;
+  const d=document.createElement('details');d.className='card acc';d.dataset.k=k;if(cd.id)d.id=cd.id;if(open[k]!==undefined?open[k]:DFLT[k])d.open=true;
   const sm=document.createElement('summary');const[txt,cls]=accSummary(k,r,c);
   sm.innerHTML=`<h3>${esc(title)}</h3><span class="asum">${cls&&cls!=='s'?`<span class="dot ${cls}"></span>`:''}<span>${esc(txt)}</span></span><span class="chev" aria-hidden="true"></span>`;
   d.appendChild(sm);const body=document.createElement('div');body.className='abody';
