@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T02:42:08.524Z",
+ "updated": "2026-12-21T03:38:34.611Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T02:42:08.524Z",
+  "fetched": "2026-12-21T03:38:34.611Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,7 +274,7 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-20T07:03:57-0800",
+   "updated": "2026-12-20T19:02:33-0800",
    "text": "December 20, 2026 | 7:02 AM\n\nA high near 39°F is in the forecast today, with southwest winds around 20 mph and gusts up to 35 mph. These winds may impact Upper Mountain lift and terrain operations, so check the Mountain Report throughout the day for the latest updates.\n\n9 lifts are scheduled to operate today, serving 115 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Now that Snow King Peak is open for the season, head over to Red Dog and Resort Chair for some long groomed runs. With wind potentially impacting the Upper Mountain, this could be a great zone to spend some time in today.\n\nSafety Reminder: Early-season conditions still exist, including low snow, hidden obstacles, and open creeks in some areas. Stay alert for marked and unmarked hazards and adjust your speed and terrain choices accordingly.\n\nSee you out there!\n\n- Dom",
    "conditions": "Machine Groomed Variable Conditions",
    "base": "19 - 30",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T02:42:08.524Z",
+  "fetched": "2026-12-21T03:38:34.611Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T02:42:08.524Z",
+  "fetched": "2026-12-21T03:38:34.611Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T02:42:08.524Z",
+  "fetched": "2026-12-21T03:38:34.611Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T02:42:08.524Z",
+  "fetched": "2026-12-21T03:38:34.611Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
