@@ -110,6 +110,11 @@ h1 span{color:var(--ice)}
 <style>
 .plan{margin-top:22px;position:relative;border-radius:20px;padding:1px;background:linear-gradient(135deg,#7fd8ff,#2f8fc4 40%,#243041 70%,#c9a7ff)}
 .plan-in{background:radial-gradient(120% 120% at 100% 0%,#14273a 0%,var(--panel) 55%);border-radius:19px;padding:clamp(16px,3vw,26px)}
+.psum{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:44px}.psum::-webkit-details-marker{display:none}
+.psum:focus-visible{outline:2px solid var(--ice);outline-offset:4px;border-radius:8px}.ph{flex:1;min-width:0}
+.pteaser{display:block;color:var(--dim);font-size:14px;margin-top:4px}#planD[open] .pteaser{display:none}
+#planD .chev{flex:none;width:12px;height:12px;border-right:2px solid var(--ice);border-bottom:2px solid var(--ice);transform:rotate(45deg);margin:-6px 6px 0 0;transition:transform .2s}
+#planD[open] .chev{transform:rotate(-135deg);margin-top:6px}
 .plan h2{margin:0;font:800 clamp(28px,4vw,40px)/1 "Barlow Condensed",sans-serif}.plan h2 span{color:var(--ice)}
 .plan .lede{color:var(--dim);margin:6px 0 14px;font-size:15px}
 .ptext{width:100%;min-height:84px;resize:vertical;background:#0b1118;border:1px solid var(--line);border-radius:14px;color:var(--ink);font:16px/1.45 Barlow,sans-serif;padding:14px 16px}
@@ -152,8 +157,7 @@ h1 span{color:var(--ice)}
 .reveal{animation:rv .45s ease both}@keyframes rv{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .parsed{font-size:13px;color:var(--dim);margin-top:10px}.parsed b{color:var(--ice);font-weight:600}
 </style>
-<section class="plan" id="plan" aria-labelledby="planH"><div class="plan-in">
- <h2 id="planH">PLAN MY <span>TRIP</span></h2>
+<section class="plan" id="plan"><details class="plan-in" id="planD"><summary class="psum"><span class="ph"><h2 id="planH">PLAN MY <span>TRIP</span></h2><span class="pteaser">Best day, when to leave and what to pack for your trip</span></span><span class="chev" aria-hidden="true"></span></summary>
  <p class="lede">Type or paste your plan the way you'd text a friend. You'll get a game plan built from the live forecast, wind, chains and lift data.</p>
  <textarea class="ptext" id="ptext" placeholder="e.g. Leaving SF Saturday morning, skiing Palisades Sat–Sun with 2 kids. AWD with snow tires. Want powder."></textarea>
  <div class="prow"><button class="go" id="pgo">Build my game plan →</button><span class="eg">Try: <button data-eg="Mammoth this weekend from LA, 2WD, chasing powder">Mammoth from LA</button> · <button data-eg="Leaving Sonoma Friday night, Tahoe Saturday and Sunday, family with kids, AWD all-season tires">Tahoe family weekend</button> · <button data-eg="Already at June Lake, flexible tomorrow, want groomers">At June, flexible</button></span></div>
@@ -168,7 +172,7 @@ h1 span{color:var(--ice)}
   <div class="knob"><span class="kl">Looking for</span><div class="chips" data-k="p"></div></div>
  </div></details>
  <div class="out" id="pout" aria-live="polite"></div>
-</div></section>
+</details></section>
 
 
 <style>
@@ -879,6 +883,9 @@ function chips(){document.querySelectorAll('#knobs .chips').forEach(box=>{const 
  box.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const v=b.dataset.v;if(multi){if(v==='flex')st.m=['flex'];else{st.m=st.m.filter(x=>x!=='flex');st.m=st.m.includes(v)?st.m.filter(x=>x!==v):[...st.m,v];if(!st.m.length)st.m=['flex']}}else st[k]=v;chips();save();build()}});
  $('pfrom').value=st.from||addD(today(),1);$('pto').value=st.to||st.from||addD(today(),1)}
 window.SSD.setOrigin=o=>{if(!st.text&&!new URLSearchParams(location.search).get('o')&&st.o===DEF.o){st.o=o;chips()}};
+(()=>{const d=$('planD');let o=null;try{o=localStorage.getItem('ssd_plan_open')}catch(e){}
+ if(new URLSearchParams(location.search).get('m')||o==='1')d.open=true;
+ d.addEventListener('toggle',()=>{try{localStorage.setItem('ssd_plan_open',d.open?'1':'0')}catch(e){}if(d.open&&!$('pout').children.length&&window.SSD.S.wx&&st.from)build()})})();
 function save(){try{localStorage.setItem('ssd_plan',JSON.stringify(st))}catch(e){}}
 function toQuery(){const q=new URLSearchParams({m:st.m.join(','),from:$('pfrom').value,to:$('pto').value,o:st.o,v:st.v,c:st.c,p:st.p});if(st.leaveNight)q.set('n','1');return q}
 async function share(){const url=location.origin+location.pathname+'?'+toQuery()+'#plan';const title='My ski game plan · Sierra Snow Desk';
