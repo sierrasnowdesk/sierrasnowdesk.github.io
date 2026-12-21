@@ -78,6 +78,68 @@ h1 span{color:var(--ice)}
  <section class="board" id="board" aria-label="Resorts"></section>
 
 <style>
+.plan{margin-top:22px;position:relative;border-radius:20px;padding:1px;background:linear-gradient(135deg,#7fd8ff,#2f8fc4 40%,#243041 70%,#c9a7ff)}
+.plan-in{background:radial-gradient(120% 120% at 100% 0%,#14273a 0%,var(--panel) 55%);border-radius:19px;padding:clamp(16px,3vw,26px)}
+.plan h2{margin:0;font:800 clamp(28px,4vw,40px)/1 "Barlow Condensed",sans-serif}.plan h2 span{color:var(--ice)}
+.plan .lede{color:var(--dim);margin:6px 0 14px;font-size:15px}
+.ptext{width:100%;min-height:84px;resize:vertical;background:#0b1118;border:1px solid var(--line);border-radius:14px;color:var(--ink);font:16px/1.45 Barlow,sans-serif;padding:14px 16px}
+.ptext:focus{outline:none;border-color:var(--ice);box-shadow:0 0 0 3px #7fd8ff22}
+.prow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.go{background:var(--ice);color:#06121c;border:0;border-radius:12px;padding:12px 20px;min-height:46px;font:800 18px "Barlow Condensed",sans-serif;letter-spacing:.3px;cursor:pointer}
+.go:hover{filter:brightness(1.08)}.go:focus-visible,.chip:focus-visible,.ghost:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 14px;min-height:46px;font:600 15px Barlow,sans-serif;cursor:pointer}
+.eg{font-size:13px;color:var(--dim)}.eg button{background:none;border:0;color:var(--ice);font:inherit;cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px}
+.knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.knob label,.knob .kl{display:block;font-size:12px;color:var(--dim);margin-bottom:6px;font-weight:600;letter-spacing:.2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;min-height:38px;font:600 14px Barlow,sans-serif;cursor:pointer;transition:all .15s}
+.chip[aria-pressed=true]{background:#7fd8ff1f;border-color:var(--ice);color:var(--ice)}
+.dates{display:flex;gap:8px;align-items:center}.dates input{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);font:16px Barlow,sans-serif;padding:8px 10px;min-height:40px;color-scheme:dark}
+.out{margin-top:18px;display:grid;gap:12px}
+.verdict-card{border-radius:16px;padding:18px 18px 16px;background:linear-gradient(135deg,#7fd8ff22,#2f8fc411);border:1px solid #7fd8ff55}
+.verdict-card .k{font-size:12px;font-weight:700;color:var(--ice);letter-spacing:.4px}
+.verdict-card h3{margin:4px 0 6px;font:800 clamp(24px,3.4vw,34px)/1.05 "Barlow Condensed",sans-serif;text-wrap:balance}
+.verdict-card p{margin:0;color:#cfe3f1;font-size:15px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.pc{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pc h4{margin:0 0 8px;font:700 19px "Barlow Condensed",sans-serif;display:flex;align-items:center;gap:8px}
+.pc h4 i{font-style:normal;font-size:11px;font-family:Barlow;font-weight:700;color:var(--dim);background:#ffffff0d;border-radius:6px;padding:2px 7px}
+.pc ul{margin:0;padding:0;list-style:none}.pc li{padding:6px 0 6px 18px;position:relative;font-size:15px;border-top:1px solid #ffffff08}.pc li:first-child{border:0}
+.pc li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--ice)}
+.pc li.warn::before{background:var(--o)}.pc li.bad::before{background:var(--r)}.pc li.good::before{background:var(--g)}
+.dayrow{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px}
+.dcard{flex:0 0 132px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;position:relative}
+.dcard.best{border-color:var(--ice);box-shadow:0 0 0 1px var(--ice)}
+.dcard .tag{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--ice);color:#06121c;font-size:10px;font-weight:800;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.dcard .rn{font-size:12px;color:var(--dim)}.dcard .dn{font:700 17px "Barlow Condensed",sans-serif}
+.dcard svg{width:32px;height:32px;display:block;margin:2px auto}
+.dcard .sn{font:800 26px/1 "Barlow Condensed",sans-serif;color:var(--ice)}.dcard .sm{font-size:12px;color:var(--dim);white-space:nowrap}
+.dcard .wr{margin-top:6px;font-size:11px;font-weight:700;border-radius:6px;padding:2px 6px;display:inline-block}
+.wr.s0{background:#3ddc8422;color:#9ff0c2}.wr.s1{background:#ffd23f1f;color:#ffe58a}.wr.s2{background:#ff8a3d22;color:#ffc19a}.wr.s3{background:#ff4d5e22;color:#ffb3bb}
+.pack{display:flex;flex-wrap:wrap;gap:6px}.pack span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 11px;font-size:13px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.share small{color:var(--dim)}
+.reveal{animation:rv .45s ease both}@keyframes rv{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.parsed{font-size:13px;color:var(--dim);margin-top:10px}.parsed b{color:var(--ice);font-weight:600}
+</style>
+<section class="plan" id="plan" aria-labelledby="planH"><div class="plan-in">
+ <h2 id="planH">PLAN MY <span>TRIP</span></h2>
+ <p class="lede">Type or paste your plan the way you'd text a friend. You'll get a game plan built from the live forecast, wind, chains and lift data.</p>
+ <textarea class="ptext" id="ptext" placeholder="e.g. Leaving SF Saturday morning, skiing Palisades Sat–Sun with 2 kids. AWD with snow tires. Want powder."></textarea>
+ <div class="prow"><button class="go" id="pgo">Build my game plan →</button><span class="eg">Try: <button data-eg="Mammoth this weekend from LA, 2WD, chasing powder">Mammoth from LA</button> · <button data-eg="Leaving Sonoma Friday night, Tahoe Saturday and Sunday, family with kids, AWD all-season tires">Tahoe family weekend</button> · <button data-eg="Already at June Lake, flexible tomorrow, want groomers">At June, flexible</button></span></div>
+ <div class="parsed" id="parsed" hidden></div>
+ <div class="knobs" id="knobs">
+  <div class="knob"><span class="kl">Mountains</span><div class="chips" data-k="m" data-multi="1"></div></div>
+  <div class="knob"><label for="pfrom">Ski dates</label><div class="dates"><input type="date" id="pfrom" aria-label="First ski day"><span style="color:var(--dim)">to</span><input type="date" id="pto" aria-label="Last ski day"></div></div>
+  <div class="knob"><span class="kl">Driving from</span><div class="chips" data-k="o"></div></div>
+  <div class="knob"><span class="kl">Vehicle</span><div class="chips" data-k="v"></div></div>
+  <div class="knob"><span class="kl">Crew</span><div class="chips" data-k="c"></div></div>
+  <div class="knob"><span class="kl">Looking for</span><div class="chips" data-k="p"></div></div>
+ </div>
+ <div class="out" id="pout" aria-live="polite"></div>
+</div></section>
+
+
+<style>
 .detail{padding:28px 0 10px}
 .dh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:14px}
 .dh h2{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:800}
@@ -229,9 +291,11 @@ function prep(d){
 async function loadChains(){
  const out={};let all=[];
  try{const j=await getJSON('data/caltrans.json?t='+Date.now(),10000);if(j&&j.cc&&j.cc.length&&Date.now()-new Date(j.fetched)<45*60e3){all=j.cc;S.chainsAt=j.fetched}}catch(e){}
+ S.chainsAll=null;
  if(!all.length){const res=await Promise.allSettled(['d3','d9'].map(x=>getJSON(`https://cwwp2.dot.ca.gov/data/${x}/cc/ccStatus${x==='d3'?'D03':'D09'}.json`)));
   res.forEach(p=>{if(p.status==='fulfilled')(p.value.data||[]).forEach(o=>o.cc&&all.push(o.cc))});
   if(!all.length)throw new Error(res.find(p=>p.status==='rejected')?.reason?.message||'no data');S.chainsAt=new Date().toISOString()}
+ S.chainsAll=all.filter(c=>c.inService!=='false').map(c=>({route:c.location.route,status:c.statusData?.status||''}));
  RESORTS.forEach(r=>{out[r.id]=all.filter(c=>c.inService!=='false'&&r.roads.some(([rt,mx])=>c.location.route===rt&&km(r.lat,r.lon,+c.location.latitude,+c.location.longitude)<=mx))
   .map(c=>({route:c.location.route,name:clean(c.location.locationName),place:c.location.nearbyPlace,dir:c.location.direction,status:c.statusData?.status||'',desc:c.statusData?.statusDescription||'',when:(c.statusData?.statusTimestamp?.statusDate||'')+'T'+(c.statusData?.statusTimestamp?.statusTime||'')}))});
  return out;
@@ -506,7 +570,7 @@ async function refresh(){
  if(a.status==='fulfilled')S.alerts=a.value;
  S.nws={};
  if(w.status==='fulfilled'){S.at=Date.now();store.set('ssd_cache',{wx:S.wx,chains:S.chains,cams:S.cams,alerts:S.alerts,at:S.at})}
- renderAll();stamp();busy=false;document.body.classList.remove('loading');
+ renderAll();stamp();busy=false;window.SSD&&window.SSD.onData&&window.SSD.onData();document.body.classList.remove('loading');
 }
 function select(id){if(!RESORTS.some(r=>r.id===id))return;S.sel=id;store.set('ssd_sel',id);if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)}
 $('board').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t){select(t.dataset.id);if(innerWidth<860)$('detail').scrollIntoView({behavior:'smooth'})}});
@@ -519,8 +583,200 @@ setInterval(()=>{stamp();if(!document.hidden)renderCams()},CAM_MS/2>60e3?60e3:CA
 S.sel=(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1)))?location.hash.slice(1):(store.get('ssd_sel')||'palisades');
 const cache=store.get('ssd_cache');
 if(cache&&cache.wx){Object.assign(S,{wx:cache.wx,chains:cache.chains||{},cams:cache.cams||{},alerts:cache.alerts||{},at:cache.at,stale:true})}
+window.SSD={S,RESORTS,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
 renderAll();stamp();refresh();
 }
 </script>
+<script>
+{
+const OPTS={
+ m:[['palisades','Palisades / Alpine'],['sierra','Sierra-at-Tahoe'],['mammoth','Mammoth'],['june','June'],['flex','Flexible: pick for me']],
+ o:[['bay','Bay Area / North Bay'],['sac','Sacramento'],['reno','Reno / Truckee'],['la','LA / SoCal'],['there','Already there']],
+ v:[['awd_snow','AWD/4WD + snow tires'],['awd','AWD/4WD, all-season'],['2wd','2WD']],
+ c:[['adults','Adults'],['kids','With kids'],['beginner','Beginners']],
+ p:[['powder','Powder'],['groomers','Groomers & sun'],['any','Just ski']]
+};
+const DEF={m:['flex'],o:'bay',v:'awd',c:'adults',p:'any'};
+// approx dry-road drive hours and highways
+const DRIVE={
+ bay:{palisades:[3.5,['I-80']],sierra:[3.5,['US-50']],mammoth:[7,['I-80','US-395'],'via Reno'],june:[6.75,['I-80','US-395'],'via Reno']},
+ sac:{palisades:[2,['I-80']],sierra:[2,['US-50']],mammoth:[5.5,['I-80','US-395'],'via Reno'],june:[5.25,['I-80','US-395'],'via Reno']},
+ reno:{palisades:[1,['SR-89','I-80']],sierra:[1.5,['US-50']],mammoth:[3,['US-395']],june:[2.75,['US-395']]},
+ la:{palisades:[8,['US-395','I-80']],sierra:[8,['US-395','US-50']],mammoth:[5,['US-395']],june:[5.25,['US-395','SR-158']]},
+ there:{}
+};
+let st={...DEF,m:[...DEF.m],from:'',to:'',text:''};
+const $=id=>document.getElementById(id);
+const E=s=>window.SSD.esc(s);
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const addD=(s,n)=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return ymd(d)};
+function today(){const S=window.SSD&&window.SSD.S;const t=S&&S.wx&&S.wx.palisades&&S.wx.palisades.top.current.time;return t?t.slice(0,10):ymd(new Date())}
+function nextDow(dow,base){const d=new Date(base+'T12:00');let n=(dow-d.getDay()+7)%7;return addD(base,n)}
+
+/* ---- free-text parser ---- */
+function parse(txt){
+ const t=' '+txt.toLowerCase().replace(/[–—]/g,'-')+' ',out={},T=today();
+ const m=[];if(/palisades|squaw|alpine|olympic valley/.test(t))m.push('palisades');if(/sierra[- ]at|sierra-at-tahoe|\bsierra\b(?! nevada)/.test(t))m.push('sierra');if(/mammoth/.test(t))m.push('mammoth');if(/\bjune\b/.test(t))m.push('june');
+ if(!m.length&&/\btahoe\b/.test(t))m.push('palisades','sierra');
+ if(!m.length&&/flexib|anywhere|wherever|best (spot|mountain|option)|pick for me/.test(t))m.push('flex');
+ if(m.length)out.m=[...new Set(m)];
+ if(/\bsf\b|san francisco|bay area|\bbay\b|oakland|san jose|sonoma|petaluma|santa rosa|marin|napa|berkeley|palo alto|peninsula|east bay/.test(t))out.o='bay';
+ else if(/sacramento|\bsac\b|roseville|davis|folsom/.test(t))out.o='sac';
+ else if(/\breno\b|truckee|carson/.test(t))out.o='reno';
+ else if(/\bla\b|los angeles|socal|orange county|san diego|pasadena|santa monica/.test(t))out.o='la';
+ if(/already (there|here|up)|staying (at|in)|in town|\bcondo\b|cabin|at june lake|at the lake/.test(t))out.o='there';
+ if(/2wd|fwd|rwd|front.wheel|rear.wheel|sedan|prius|civic|camry|model 3/.test(t))out.v='2wd';
+ else if(/awd|4wd|4x4|all.wheel|four.wheel|subaru|4runner|truck|tacoma|rav4|rivian|model y|bronco|wrangler/.test(t))out.v=/snow tires|winter tires|studs|blizzaks|3pmsf/.test(t)?'awd_snow':'awd';
+ if(/beginner|first time|learning|lesson|never skied/.test(t))out.c='beginner';else if(/kids?\b|children|daughters?|sons?\b|family|toddler/.test(t))out.c='kids';
+ if(/powder|pow\b|fresh|deep|storm skiing|dump/.test(t))out.p='powder';else if(/groom|cruis|sunny|sunshine|bluebird|corduroy/.test(t))out.p='groomers';
+ // dates
+ const days=['sun','mon','tue','wed','thu','fri','sat'];
+ const di=w=>days.indexOf(w.slice(0,3));
+ const dowRe=/\b(sun(?:day)?|mon(?:day)?|tue(?:s|sday)?|wed(?:nesday)?|thu(?:r|rs|rsday)?|fri(?:day)?|sat(?:urday)?)\b/g;
+ const mon=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+ const exp=[];let mm;
+ const reMD=/\b(\d{1,2})\/(\d{1,2})\b|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d{1,2})(st|nd|rd|th)?\b/g;
+ while((mm=reMD.exec(t))){let M,D;if(mm[1]){M=+mm[1];D=+mm[2]}else{M=mon.indexOf(mm[3])+1;D=+mm[4]}if(M<1||M>12||D<1||D>31)continue;let y=+T.slice(0,4);let s=`${y}-${String(M).padStart(2,'0')}-${String(D).padStart(2,'0')}`;if(s<T)s=`${y+1}${s.slice(4)}`;exp.push({i:mm.index,s})}
+ let base=T;if(/next week/.test(t))base=addD(T,7);
+ if(/\btoday\b/.test(t))exp.push({i:t.indexOf('today'),s:T});
+ if(/\btomorrow\b/.test(t))exp.push({i:t.indexOf('tomorrow'),s:addD(T,1)});
+ if(/this weekend|the weekend|weekend/.test(t)&&!/\b(fri|sat|sun)/.test(t)){const sa=nextDow(6,base);exp.push({i:t.indexOf('weekend'),s:sa},{i:t.indexOf('weekend')+1,s:addD(sa,1)})}
+ while((mm=dowRe.exec(t))){if(mm[0]==='sun'&&!/(fri|sat)[a-z]*\s*(-|and|to|through|thru|&)\s*sun\b/.test(t))continue;exp.push({i:mm.index,s:nextDow(di(mm[1]),base)})}
+ exp.sort((a,b)=>a.i-b.i);
+ // leaving day before skiing ("leaving friday night ... saturday and sunday")
+ let ds=exp.map(x=>x.s);
+ const leaveNight=/(leav|drive|driving|head)[a-z]* [a-z ]{0,12}(fri|thu|sat|sun|mon|tue|wed)[a-z]* (night|evening|after work)/.test(t)||/(fri|thu)[a-z]* night/.test(t);
+ if(leaveNight&&ds.length>1)ds=ds.slice(1),out.leaveNight=true;
+ if(ds.length){let a=ds[0],b=ds[ds.length-1];if(b<a){b=a}const rng=/(-| to | through | thru |–)/.test(t);if(!rng&&ds.length===1)b=a;out.from=a;out.to=b;if((new Date(b)-new Date(a))/864e5>6)out.to=addD(a,6)}
+ return out;
+}
+
+/* ---- scoring + advice ---- */
+function dayData(id,date){const S=window.SSD.S;const w=S.wx&&S.wx[id];if(!w)return null;const t=w.top,b=w.base;const i=t.daily.time.indexOf(date);if(i<0)return null;
+ const hrs=[];t.hourly.time.forEach((tm,k)=>{if(tm.slice(0,10)===date){const h=+tm.slice(11,13);hrs.push({h,s:t.hourly.snowfall[k]||0,sb:b.hourly.snowfall[k]||0,g:t.hourly.wind_gusts_10m[k]||0,fl:t.fl[k]})}});
+ const lift=hrs.filter(x=>x.h>=8&&x.h<=16);const gust=lift.length?Math.max(...lift.map(x=>x.g)):t.daily.wind_gusts_10m_max[i];
+ const overnight=(()=>{let s=0;t.hourly.time.forEach((tm,k)=>{const dt=tm.slice(0,10),h=+tm.slice(11,13);if((dt===addD(date,-1)&&h>=16)||(dt===date&&h<8))s+=t.hourly.snowfall[k]||0});return s})();
+ const fl=lift.length?Math.max(...lift.map(x=>x.fl||0)):null;
+ return {date,code:t.daily.weather_code[i],snow:t.daily.snowfall_sum[i]||0,snowB:b.daily.snowfall_sum[i]||0,overnight,prev:t.daily.snowfall_sum[i-1]||0,hi:b.daily.temperature_2m_max[i],lo:b.daily.temperature_2m_min[i],loTop:t.daily.temperature_2m_min[i],gust,fl,hrs,liftSnow:lift.reduce((a,x)=>a+x.s,0)}}
+function score(r,d,p,c){
+ const W=window.SSD.windRisk(d.gust)[1];let s=0;
+ if(p==='powder')s+=d.overnight*2.2+d.liftSnow*1.2+d.prev*0.6;
+ else if(p==='groomers')s+=(d.code<=2?8:d.code<=3?4:0)-d.liftSnow*1.5+Math.min(d.overnight,6)*0.5;
+ else s+=d.overnight*1.2+(d.code<=3?3:0)+d.liftSnow*0.4;
+ s-=[0,1.5,5,10][W]*(c==='adults'?1:1.5);
+ if(c!=='adults'&&d.lo<12)s-=3;
+ if(d.fl&&d.fl-1000>r.baseFt)s-=3;
+ return s;
+}
+function worstOn(routes){const A=window.SSD.S.chainsAll;if(!A)return null;let L=0;const lvl=window.SSD.lvl;A.forEach(c=>{if(routes.includes(c.route))L=Math.max(L,lvl(c.status))});return L}
+const H=h=>{h=((h%24)+24)%24;const hh=Math.floor(h),mm=Math.round((h-hh)*60/15)*15;const d=new Date();d.setHours(hh,mm>=60?59:mm,0);return d.toLocaleTimeString('en-US',{hour:'numeric',minute:mm?'2-digit':undefined})};
+
+function build(){
+ const SSD=window.SSD;if(!SSD||!SSD.S.wx){$('pout').innerHTML='<p class="eg">Waiting for live forecast data…</p>';return}
+ const T=today();let from=st.from||addD(T,1),to=st.to||from;if(to<from)to=from;
+ const last=SSD.S.wx.palisades.top.daily.time.slice(-1)[0];
+ if(from>last){$('pout').innerHTML=`<div class="verdict-card reveal"><div class="k">TOO FAR OUT</div><h3>That's beyond the 16-day forecast.</h3><p>Check back after ${E(new Date(addD(from,-15)+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}))} for a real plan. Until then, the season trend on each mountain's 16-day chart is your best guide.</p></div>`;return}
+ if(to>last)to=last;
+ const dates=[];for(let d=from;d<=to&&dates.length<7;d=addD(d,1))dates.push(d);
+ let ids=st.m.filter(x=>x!=='flex');const flex=st.m.includes('flex')||!ids.length;if(flex)ids=SSD.RESORTS.map(r=>r.id);
+ const rows=[];ids.forEach(id=>{const r=SSD.RESORTS.find(x=>x.id===id);dates.forEach(d=>{const dd=dayData(id,d);if(dd)rows.push({r,d:dd,sc:score(r,dd,st.p,st.c)})})});
+ if(!rows.length){$('pout').innerHTML='<p class="eg">No forecast for those dates yet.</p>';return}
+ const best=[...rows].sort((a,b)=>b.sc-a.sc)[0];const R=best.r,D=best.d;
+ const multiDay=dates.length>1,multiR=ids.length>1;
+ const W=SSD.windRisk(D.gust);const dn=x=>new Date(x+'T12:00').toLocaleDateString('en-US',{weekday:'long'});const dshort=x=>x===T?'Today':x===addD(T,1)?'Tomorrow':new Date(x+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+ // headline
+ let head,sub;
+ const pow=D.overnight>=6?'a powder morning':D.overnight>=2?'fresh snow on top':D.liftSnow>=3?'snow falling all day':D.code<=2?'sunshine':'mixed skies';
+ head=`${multiR?R.name.split(' /')[0]+', ':''}${multiDay||D.date!==T?dn(D.date):'today'} is your day.`;
+ sub=`Expect ${pow}${D.overnight>=1?` (${SSD.fmtIn(D.overnight)}" overnight)`:''}, a high near ${Math.round(D.hi)}° at the base and ${W[0].toLowerCase()} wind-hold risk (gusts to ${Math.round(D.gust)} mph up top).`;
+ if(W[1]>=3)sub+=' Upper lifts will probably be on hold, so build the day around lower-mountain terrain.';
+ // day strip
+ const strip=rows.filter(x=>x.r===R||multiR).sort((a,b)=>a.d.date<b.d.date?-1:a.d.date>b.d.date?1:b.sc-a.sc).slice(0,14).map(x=>{const w=SSD.windRisk(x.d.gust);const isB=x===best;return `<div class="dcard${isB?' best':''}">${isB?'<span class="tag">BEST BET</span>':''}${multiR?`<div class="rn">${E(x.r.name.split(' /')[0])}</div>`:''}<div class="dn">${E(dshort(x.d.date))}</div>${SSD.glyph(x.d.code)}<div class="sn">${SSD.fmtIn(x.d.overnight+x.d.liftSnow)}"</div><div class="sm">new by 4 PM · ${Math.round(x.d.hi)}°/${Math.round(x.d.lo)}°</div><span class="wr s${w[1]}">Wind ${E(w[0].toLowerCase())}</span></div>`}).join('');
+ // drive
+ const drv=[];const o=st.o;const dr=DRIVE[o]&&DRIVE[o][R.id];
+ const travelDay=st.leaveNight?addD(from,-1):(o==='there'?null:from<=D.date?from:D.date);
+ if(o==='there'){drv.push(['good','No drive needed. Check local roads before heading to the lot.'])}
+ else if(dr){
+  const [hrs,routes,via]=dr;const L=worstOn(routes);
+  drv.push(['',`About <b>${hrs} hrs</b> on dry roads${via?' '+via:''}, on ${E(routes.join(' and '))}.`]);
+  if(L!=null)drv.push([L?'warn':'good',L?`Right now there are <b>R-${L} chain controls</b> on ${E(routes.join('/'))}.`:`No chain controls on ${E(routes.join('/'))} right now.`]);
+  const td=dayData(R.id,travelDay)||D;const snowy=td.hrs.filter(x=>x.sb>=0.1).map(x=>x.h);
+  const arrive=8.5;
+  if(st.leaveNight){const ev=td.hrs.filter(x=>x.h>=16&&x.sb>=0.1);drv.push([ev.length?'warn':'good',ev.length?`Snow is falling at the base from about ${H(ev[0].h)} the night before. Leave by ${H(Math.max(12,ev[0].h-hrs-0.5))} to beat it, or plan an extra 1–2 hours.`:`Night-before drive looks dry. Leave whenever works, about ${hrs} hours.`])}
+  else if(!snowy.length)drv.push(['good',`Dry roads expected. Leave around <b>${H(arrive-hrs-0.25)}</b> to make first chair.`]);
+  else{const first=snowy[0],lastS=snowy[snowy.length-1];
+   if(first-hrs>=4)drv.push(['warn',`Snow starts around ${H(first)}. <b>Leave by ${H(first-hrs-0.5)}</b> to get over the pass ahead of it.`]);
+   else if(lastS<=11)drv.push(['warn',`Snow tapers around ${H(lastS+1)}. Leave around ${H(lastS+1-hrs/2)} and expect chains and plows early on.`]);
+   else drv.push(['bad',`You'll be driving in the storm, with snow on and off all day. Expect chain controls and allow 1–3 extra hours. Leaving the night before is the move.`]);}
+  if(st.v==='2wd')drv.push(['bad','2WD: you must chain up at R-1 and above. Carry chains that fit, and practice putting them on once at home.']);
+  else if(st.v==='awd')drv.push(['warn','AWD on all-season tires: California still requires chains at R-1 and R-2 unless all four tires are snow tires (M+S or snowflake). Carry chains.']);
+  else drv.push(['good','AWD/4WD with snow tires: you can skip chains at R-1 and R-2. You still need to carry them, and they’re required at R-3.']);
+ }
+ // mountain plan
+ const mt=[];
+ if(W[1]>=2)mt.push(['bad',`Gusts to ${Math.round(D.gust)} mph mean wind holds are likely on exposed upper lifts. Start low, stay in the trees, and check lift status before committing to a zone.`]);
+ else if(W[1]===1)mt.push(['warn',`Breezy up top (gusts around ${Math.round(D.gust)} mph). Upper lifts may slow or pause.`]);
+ else mt.push(['good','Light winds, so the whole mountain should be in play.']);
+ if(D.overnight>=4)mt.push(['good',`${SSD.fmtIn(D.overnight)}" overnight: be in line 20–30 minutes before opening. Powder is skied out fastest near the base lifts.`]);
+ if(D.liftSnow>=3)mt.push(['warn','Snowing during the day means flat light. Bring a low-light lens and favor tree runs for definition.']);
+ if(D.fl&&D.fl-1000>R.baseFt)mt.push(['warn',`Snow level is around ${(Math.round((D.fl-1000)/100)*100).toLocaleString()} ft, above the base. Expect wet snow or rain low and better snow up high.`]);
+ if(st.p==='groomers'&&D.code<=2)mt.push(['good','Bluebird corduroy is best before 11. Hit the groomers early, then move to sunny aspects as they soften.']);
+ if(st.c==='kids')mt.push([D.lo<15?'warn':'',`Kids: the base low is ${Math.round(D.lo)}°. ${D.lo<15?'Plan warm-up laps at the lodge and keep hand warmers in pockets.':'Comfortable temperatures for little ones.'} ${W[1]>=2?'Lower-mountain wind will still bite on the lifts, so pack face coverage.':''}`]);
+ if(st.c==='beginner')mt.push(['',`Beginners: book lessons early on busy days. ${W[1]>=2?'Wind days are actually fine for the learning area, which is low and sheltered.':'The learning terrain will be in good shape.'}`]);
+ const S=SSD.S;if(D.date===T&&S.mtn){const parts=SSD.liftParts(R);if(parts.length){const tx=parts.map(([lab,m])=>{const k=SSD.liftCount(m);return `${E(lab)} ${k.open}/${k.total} open`}).join(' · ');mt.push(['',`Lift status now: ${tx}.`])}}
+ const al=(S.alerts[R.id]||[]).map(a=>a.event).filter(Boolean);if(al.length)mt.unshift(['bad',`Active NWS alert: <b>${E([...new Set(al)].join(', '))}</b>.`]);
+ // runner up
+ let alt='';if(multiR){const ru=[...rows].sort((a,b)=>b.sc-a.sc).find(x=>x.r!==R);if(ru)alt=`<p style="margin-top:8px;font-size:14px;color:var(--dim)">Runner-up: ${E(ru.r.name)} on ${E(dshort(ru.d.date))} (${SSD.fmtIn(ru.d.overnight+ru.d.liftSnow)}" new, wind ${E(SSD.windRisk(ru.d.gust)[0].toLowerCase())}).</p>`}
+ // pack
+ const pk=[];if(st.v!=='awd_snow'||rows.some(x=>x.d.snowB>=1))pk.push('Chains (required to carry)');
+ if(rows.some(x=>x.d.liftSnow>=1))pk.push('Low-light goggle lens');if(rows.some(x=>x.d.code<=2))pk.push('Sunscreen + dark lens');
+ if(rows.some(x=>x.d.gust>=35||x.d.loTop<10))pk.push('Face mask / gaiter');if(rows.some(x=>x.d.lo<15))pk.push('Hand & toe warmers');
+ if(rows.some(x=>x.d.snow>=4))pk.push('Snow shovel + ice scraper');pk.push('Full tank before the pass','Water + snacks for traffic');if(st.c!=='adults')pk.push('Extra gloves & socks for the kids');
+ const li=a=>a.map(([c,h])=>`<li class="${c}">${h}</li>`).join('');
+ $('pout').innerHTML=`
+  <div class="verdict-card reveal"><div class="k">YOUR GAME PLAN${multiR?' · '+E(R.name.toUpperCase()):''}</div><h3>${E(head)}</h3><p>${E(sub)}</p>${alt}</div>
+  <div class="dayrow reveal" style="animation-delay:.05s">${strip}</div>
+  <div class="pgrid reveal" style="animation-delay:.1s">
+   ${o!=='there'?`<div class="pc"><h4>The drive <i>${E(dshort(travelDay||D.date))}${st.leaveNight?' night':''}</i></h4><ul>${li(drv)}</ul></div>`:''}
+   <div class="pc"><h4>On the mountain <i>${E(R.name.split(' /')[0])}</i></h4><ul>${li(mt)}</ul></div>
+   <div class="pc"><h4>Pack</h4><div class="pack">${pk.map(x=>`<span>${E(x)}</span>`).join('')}</div>
+    <div class="share" style="margin-top:14px"><button class="go" id="pshare" style="font-size:16px;padding:10px 16px">Share this plan</button><button class="ghost" id="popen">Open ${E(R.name.split(' /')[0])} details</button><small id="pmsg"></small></div></div>
+  </div>
+  <p class="eg">Built from model forecasts, NWS alerts, Caltrans and resort lift feeds. Drive times are approximate. Always check Caltrans QuickMap before you go.</p>`;
+ $('pshare').onclick=share;$('popen').onclick=()=>{SSD.select(R.id);document.getElementById('detail').scrollIntoView({behavior:'smooth'})};
+}
+
+/* ---- state, chips, URL ---- */
+function chips(){document.querySelectorAll('#knobs .chips').forEach(box=>{const k=box.dataset.k,multi=box.dataset.multi;box.innerHTML=OPTS[k].map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${multi?st.m.includes(v):st[k]===v}">${l}</button>`).join('');
+ box.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const v=b.dataset.v;if(multi){if(v==='flex')st.m=['flex'];else{st.m=st.m.filter(x=>x!=='flex');st.m=st.m.includes(v)?st.m.filter(x=>x!==v):[...st.m,v];if(!st.m.length)st.m=['flex']}}else st[k]=v;chips();save();build()}});
+ $('pfrom').value=st.from||addD(today(),1);$('pto').value=st.to||st.from||addD(today(),1)}
+function save(){try{localStorage.setItem('ssd_plan',JSON.stringify(st))}catch(e){}}
+function toQuery(){const q=new URLSearchParams({m:st.m.join(','),from:$('pfrom').value,to:$('pto').value,o:st.o,v:st.v,c:st.c,p:st.p});if(st.leaveNight)q.set('n','1');return q}
+async function share(){const url=location.origin+location.pathname+'?'+toQuery()+'#plan';const title='My ski game plan · Sierra Snow Desk';
+ try{if(navigator.share){await navigator.share({title,url});return}}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(url);$('pmsg').textContent='Link copied'}catch(e){$('pmsg').textContent=url}}
+function run(){const txt=$('ptext').value.trim();if(txt){st={...DEF,m:[...DEF.m],from:'',to:'',leaveNight:false}}st.text=txt;if(txt){const p=parse(txt);Object.assign(st,p);
+ const bits=[];if(p.m)bits.push(p.m.map(x=>OPTS.m.find(o=>o[0]===x)[1]).join(' + '));if(p.from)bits.push(new Date(p.from+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})+(p.to&&p.to!==p.from?' – '+new Date(p.to+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):''));if(p.o)bits.push(p.o==='there'?'already there':'from '+OPTS.o.find(o=>o[0]===p.o)[1]);if(p.v)bits.push(OPTS.v.find(o=>o[0]===p.v)[1]);if(p.c&&p.c!=='adults')bits.push(OPTS.c.find(o=>o[0]===p.c)[1].toLowerCase());if(p.p)bits.push(OPTS.p.find(o=>o[0]===p.p)[1].toLowerCase());if(p.leaveNight)bits.push('leaving the night before');
+ const el=$('parsed');el.hidden=false;el.innerHTML=bits.length?'Got it: '+bits.map(b=>`<b>${E(b)}</b>`).join(' · ')+'. Adjust below if anything’s off.':'I couldn’t pick out details. Use the options below.'}
+ st.from=st.from||addD(today(),1);st.to=st.to||st.from;chips();save();build();$('pout').scrollIntoView({behavior:'smooth',block:'nearest'})}
+function init(){
+ let saved=null;try{saved=JSON.parse(localStorage.getItem('ssd_plan'))}catch(e){}
+ const q=new URLSearchParams(location.search);
+ if(q.get('m')){st={...DEF,m:q.get('m').split(',').filter(x=>OPTS.m.some(o=>o[0]===x)),from:q.get('from')||'',to:q.get('to')||'',o:q.get('o')||DEF.o,v:q.get('v')||DEF.v,c:q.get('c')||DEF.c,p:q.get('p')||DEF.p,leaveNight:q.get('n')==='1'};if(!st.m.length)st.m=['flex']}
+ else if(saved){st={...DEF,...saved};if(st.from&&st.from<today()){st.from='';st.to=''};$('ptext').value=saved.text||''}
+ chips();
+ $('pgo').onclick=run;$('ptext').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey))run()});
+ document.querySelectorAll('[data-eg]').forEach(b=>b.onclick=()=>{$('ptext').value=b.dataset.eg;run()});
+ $('pfrom').onchange=()=>{st.from=$('pfrom').value;if(!$('pto').value||$('pto').value<st.from)$('pto').value=st.from;st.to=$('pto').value;save();build()};
+ $('pto').onchange=()=>{st.to=$('pto').value;save();build()};
+ const ready=()=>{if(q.get('m')||saved)build()};
+ const prev=window.SSD.onData;window.SSD.onData=()=>{prev&&prev();if(document.getElementById('pout').children.length||q.get('m')||saved)build()};
+ if(window.SSD.S.wx)ready();
+ if(q.get('m')&&location.hash==='#plan')setTimeout(()=>$('plan').scrollIntoView(),300);
+}
+init();
+}
+</script>
+
 </body>
 </html>
