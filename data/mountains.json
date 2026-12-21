@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T01:46:38.386Z",
+ "updated": "2026-12-21T02:42:08.524Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T01:46:38.386Z",
+  "fetched": "2026-12-21T02:42:08.524Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T01:46:38.386Z",
+  "fetched": "2026-12-21T02:42:08.524Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T01:46:38.386Z",
+  "fetched": "2026-12-21T02:42:08.524Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T01:46:38.386Z",
+  "fetched": "2026-12-21T02:42:08.524Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T01:46:38.386Z",
+  "fetched": "2026-12-21T02:42:08.524Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
