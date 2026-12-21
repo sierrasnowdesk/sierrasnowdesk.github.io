@@ -93,6 +93,14 @@ h1 span{color:var(--ice)}
 .tip b{font-family:"Barlow Condensed";font-size:16px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--dim);margin-top:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.snowstats{grid-template-columns:repeat(4,minmax(0,1fr));border:0;margin:0 0 10px;padding:0}.snowstats .wide{grid-column:1/-1}
+@media(max-width:600px){.snowstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.resortline{font-size:13px;color:var(--dim);background:var(--panel2);border-radius:10px;padding:8px 10px;margin-bottom:12px}.resortline b{color:var(--ink);font-family:"Barlow Condensed";font-size:16px}
+.sbars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;align-items:end}
+.st{height:100px;background:var(--panel2);border-radius:4px;display:flex;align-items:flex-end;overflow:hidden}
+.sf{width:100%;background:#7fd8ff;border-radius:4px 4px 0 0}.sf.s2{background:#2f8fc4}.sf.s3{background:#c9a7ff}
+.sb.past{opacity:.45}.sb.now .st{outline:2px solid var(--ice);outline-offset:1px}
+.sl{font-size:11px;color:var(--dim);text-align:center;margin-top:4px;white-space:nowrap;height:14px}.sb.now .sl{color:var(--ice);font-weight:700}
 .wbars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;align-items:end}
 .wb{text-align:center}.wv{font-family:"Barlow Condensed";font-weight:700;font-size:17px}
 .wt{height:110px;background:var(--panel2);border-radius:6px;display:flex;align-items:flex-end;overflow:hidden}
@@ -263,8 +271,31 @@ function calc(r){
  t.hourly.time.forEach((tm,i)=>{const h=+tm.slice(11,13);if(tm.slice(0,10)===today&&h>=8&&h<=16)lift.push({h,g:t.hourly.wind_gusts_10m[i]||0,gb:b.hourly.wind_gusts_10m[i]||0})});
  const liftMax=lift.length?Math.max(...lift.map(x=>x.g)):(t.daily.wind_gusts_10m_max[t.di]||0);
  const tmrw=t.daily.wind_gusts_10m_max[t.di+1];
- return {n24,n72,p72,p7,d7,d16,storm,cur:t.current,curB:b.current,depth:t.sd[t.hi],fl:t.fl[t.hi],lift,liftMax,tmrw};
+ const win=[];for(let k=-12;k<12;k++){const i=t.hi+k;if(i<0||i>=hs.length)continue;win.push({k,tm:t.hourly.time[i],s:hs[i]||0,sb:b.hourly.snowfall[i]||0,fl:t.fl[i]})}
+ const rateNow=hs[t.hi]||0,l12=sum(hs,t.hi-12,t.hi),x12=sum(hs,t.hi,t.hi+12);let startIdx=null;for(let i=t.hi;i<t.hi+24&&i<hs.length;i++)if((hs[i]||0)>=0.05){startIdx=i;break}
+ return {n24,n72,p72,p7,d7,d16,storm,cur:t.current,curB:b.current,depth:t.sd[t.hi],fl:t.fl[t.hi],lift,liftMax,tmrw,win,rateNow,l12,x12,startAt:startIdx!=null?t.hourly.time[startIdx]:null};
 }
+function snowInt(v){if(v>=1)return['Heavy','s3'];if(v>=0.5)return['Moderate','s2'];if(v>=0.05)return['Light','s1'];return['None','']}
+function snowLevelText(r,fl){if(fl==null)return'–';const sl=Math.round((fl-1000)/100)*100;if(sl<=r.baseFt)return'Snow to the base';if(sl<r.topFt)return`Snow above ~${sl.toLocaleString()} ft, mix lower`;return'Too warm for snow'}
+function snowCard(r,c){
+ const parts=liftParts(r).map(x=>x[1]).filter(m=>m&&m.report);const rp=parts[0]&&parts[0].report;
+ const hr=v=>v.toFixed(v<1?1:0);
+ const lead=c.rateNow>=0.05?`It's snowing at the summit now, about ${hr(c.rateNow)}" an hour (${snowInt(c.rateNow)[0].toLowerCase()}).`
+  :c.startAt?`Snow starts around ${esc(new Date(c.startAt).toLocaleString('en-US',{weekday:new Date(c.startAt).toDateString()===new Date().toDateString()?undefined:'short',hour:'numeric'}))} at the summit.`
+  :'No snow expected at the summit in the next 24 hours.';
+ const mx=Math.max(0.5,...c.win.map(w=>w.s));
+ return `<div class="card" id="snow"><h3>Snow report</h3><p class="note">${lead} Model hourly snowfall, refreshed every 10 minutes.</p>
+  <div class="stats snowstats">
+   <div><b>${c.rateNow>=0.05?hr(c.rateNow)+'"/hr':'0"'}</b>Falling now</div>
+   <div><b>${fmtIn(c.l12)}"</b>Last 12 hrs</div>
+   <div><b>${fmtIn(c.x12)}"</b>Next 12 hrs</div>
+   <div><b>${fmtIn(c.n24)}"</b>Next 24 hrs</div>
+   <div class="wide"><b>${esc(snowLevelText(r,c.fl))}</b>Snow level</div>
+  </div>
+  ${rp?`<div class="resortline">Resort reports: <b>${rp.storm!=null?esc(rp.storm)+'"':'–'}</b> storm total · <b>${rp.base?esc(rp.base)+'"':'–'}</b> base${rp.season?` · <b>${esc(rp.season)}"</b> season`:''}${rp.updated?` · updated ${esc(fmtT(rp.updated))}`:''}</div>`:''}
+  <div class="sbars" role="img" aria-label="Hourly summit snowfall, 12 hours back to 12 hours ahead">${c.win.map(w=>{const[ , cls]=snowInt(w.s);const h=new Date(w.tm).getHours();const lab=w.k===0?'Now':Math.abs(w.k)<=1?'':(h%3===0?(h===0?'12a':h===12?'12p':h>12?(h-12)+'p':h+'a'):'');
+   return `<div class="sb${w.k<0?' past':''}${w.k===0?' now':''}"><div class="st"><div class="sf ${cls}" style="height:${w.s>0?Math.max(4,w.s/mx*100):0}%"></div></div><div class="sl">${lab}</div></div>`}).join('')}</div>
+  <div class="legend"><span>Past 12 hrs (faded) · now · next 12 hrs, summit</span><span><i style="background:#7fd8ff"></i>Light</span><span><i style="background:#2f8fc4"></i>Moderate 0.5"+/hr</span><span><i style="background:#c9a7ff"></i>Heavy 1"+/hr</span></div></div>`}
 function windRisk(g){if(g>=60)return['Very high',3];if(g>=45)return['High',2];if(g>=30)return['Moderate',1];return['Low',0]}
 const dname=(s,long)=>new Date(s+'T12:00').toLocaleDateString('en-US',long?{weekday:'short',month:'short',day:'numeric'}:{weekday:'short'});
 const compass=d=>['N','NE','E','SE','S','SW','W','NW'][Math.round(((d||0)%360)/45)%8];
@@ -300,6 +331,7 @@ function renderBoard(){
    <div class="flags">
     ${L!=null?`<span class="flag s${L}"><span class="dot"></span>${L?'Chains R-'+L:'No chains'}</span>`:''}
     ${c?`<span class="flag s${windRisk(c.liftMax)[1]}"><span class="dot"></span>Wind hold: ${windRisk(c.liftMax)[0]}</span>`:''}
+    ${c&&c.rateNow>=0.05?`<span class="flag storm">Snowing ${c.rateNow.toFixed(1)}"/hr</span>`:''}
     ${c&&c.storm&&c.storm.tot>=2?`<span class="flag storm">Storm ${esc(dname(r&&S.wx[r.id].top.daily.time[c.storm.s]))}${c.storm.e>c.storm.s?'–'+esc(dname(S.wx[r.id].top.daily.time[c.storm.e])):''}: ${fmtIn(c.storm.tot)}"</span>`:''}
     ${al.length?`<span class="flag alert">⚠ ${esc(al[0].event)}</span>`:''}
    </div>${liftParts(r).length?`<div class="liftline">${liftParts(r).map(([lab,m])=>{const k=liftCount(m);return `${liftParts(r).length>1?esc(lab)+' ':'Lifts '}<b>${k.open}/${k.total}</b> open${!k.open&&k.sched?` (${k.sched} sched.)`:''}`}).join(' · ')} · ${esc(fmtT(S.mtn.updated))}</div>`:''}</button>`}).join('');
@@ -328,6 +360,7 @@ function renderDetail(){
     <div><b>${c.depth!=null?fmtIn(c.depth)+'"':'–'}</b>Snowpack at summit (model)</div>
    </div>
    ${cu.wind_gusts_10m>=50?'<p class="err" style="margin:12px 0 0">Summit gusts over 50 mph, so upper lifts may go on wind hold.</p>':''}</div>
+  ${snowCard(r,c)}
   <div class="card" id="wind"><h3>Wind report</h3><p class="note">Summit gusts during lift hours today (8 AM to 4 PM). Wind-hold risk is ${esc(windRisk(c.liftMax)[0].toLowerCase())}, with a peak of ${Math.round(c.liftMax)} mph${c.tmrw!=null?`. Tomorrow's peak gust is ${Math.round(c.tmrw)} mph`:''}.</p>
    ${c.lift.length?`<div class="wbars">${c.lift.map(x=>{const L=windRisk(x.g)[1];const lab=x.h===12?'12p':x.h>12?(x.h-12)+'p':x.h+'a';return `<div class="wb"><div class="wv">${Math.round(x.g)}</div><div class="wt"><div class="wf s${L}" style="height:${Math.min(100,Math.max(4,x.g/90*100))}%"></div></div><div class="wl">${lab}</div><div class="wbase">${Math.round(x.gb)}</div></div>`}).join('')}</div>
    <div class="legend"><span>Top number: summit gust (mph) · Bottom: base gust</span><span><i style="background:var(--g)"></i>under 30</span><span><i style="background:var(--y)"></i>30 to 44</span><span><i style="background:var(--o)"></i>45 to 59</span><span><i style="background:var(--r)"></i>60+ wind holds likely</span></div>`:'<p class="empty">Lift hours are over for today. See the 72-hour chart below.</p>'}</div>
