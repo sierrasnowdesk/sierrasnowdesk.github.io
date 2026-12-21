@@ -45,16 +45,28 @@ h1 span{color:var(--ice)}
 <body>
 <header>
  <div class="wrap hd">
-  <div><h1>SIERRA <span>SNOW DESK</span></h1><div class="sub">Lake Tahoe and the Eastern Sierra · live snow, wind, lifts, chains and cams</div></div>
-  <div class="ctl"><div class="upd" id="upd">Loading live data…</div><button class="btn" id="refresh" aria-label="Refresh now"><span class="spin">↻</span> Refresh</button></div>
+  <div><h1>SIERRA <span>SNOW DESK</span></h1><div class="sub tag">Should you make the drive? Live snow, wind, lifts and chains for Tahoe and the Eastern Sierra in one place.</div></div>
+  <div class="ctl"><div class="upd" id="upd">Loading live data…</div><button class="btn qbtn" id="helpBtn" aria-label="How it works" aria-controls="howto" aria-expanded="false">?</button><button class="btn" id="refresh" aria-label="Refresh now"><span class="spin">↻</span> Refresh</button></div>
  </div>
  <div class="wrap"><div class="roads" id="roads" aria-label="Chain control status by highway"></div></div>
 </header>
 
 <style>
+.sub.tag{color:#c9d8e6;font-size:15px;max-width:620px}
+.qbtn{width:44px;padding:0;font:800 18px "Barlow Condensed",sans-serif}.qbtn[aria-expanded=true]{border-color:var(--ice);color:var(--ice)}
+.howto{margin-top:18px;background:linear-gradient(135deg,#7fd8ff14,#121820 60%);border:1px solid #7fd8ff44;border-radius:16px;padding:16px 18px;animation:rv .35s ease both}
+@keyframes rv{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.howhd{display:flex;justify-content:space-between;align-items:center}.howto h2{margin:0;font:800 24px "Barlow Condensed",sans-serif}
+.hx{background:transparent;border:0;color:var(--dim);font-size:18px;width:44px;height:44px;cursor:pointer;border-radius:10px}.hx:hover{color:var(--ink);background:#ffffff0d}
+.steps{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.steps li{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#c9d8e6;line-height:1.45}
+.steps b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.steps .sn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ice);color:#06121c;display:grid;place-items:center;font:800 17px "Barlow Condensed",sans-serif}
+.howft{margin:14px 0 0;font-size:13px;color:var(--dim)}.howft b{color:var(--ink)}
 .boardbar{display:flex;justify-content:flex-end;padding-top:16px}
 .ghostbtn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 14px;min-height:40px;font:600 14px Barlow,sans-serif;cursor:pointer}.ghostbtn[aria-expanded=true]{border-color:var(--ice);color:var(--ice)}
 .picker{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;display:grid;gap:12px}
+.picker[hidden],.howto[hidden]{display:none}
 .pgrp>span{display:block;font-size:12px;color:var(--dim);font-weight:600;margin-bottom:6px}
 .picker .chips{display:flex;flex-wrap:wrap;gap:6px}.picker .chip{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;min-height:38px;font:600 14px Barlow,sans-serif;cursor:pointer}.picker .chip[aria-pressed=true]{background:#7fd8ff1f;border-color:var(--ice);color:var(--ice)}
 .board{padding-top:10px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;padding-top:20px}
@@ -80,6 +92,15 @@ h1 span{color:var(--ice)}
 @media(max-width:600px){.board{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:12px}.tile h2{font-size:18px;padding-right:0}.tile .area,.tile .wx,.tile .stats,.tile .flag:not(.alert):not(.s0):not(.s1):not(.s2):not(.s3){display:none}.big .num{font-size:54px}.tile .lbl{font-size:12px}.crown{font-size:10px;margin-bottom:6px}}
 </style>
 <main class="wrap">
+ <section class="howto" id="howto" hidden aria-label="How it works">
+  <div class="howhd"><h2>How it works</h2><button class="hx" id="howClose" aria-label="Close how it works">✕</button></div>
+  <ol class="steps">
+   <li><span class="sn">1</span><div><b>Scan the tiles</b>Each mountain shows the next 72 hours of snow at the summit, the wind-hold risk, chain controls and how many lifts are open.</div></li>
+   <li><span class="sn">2</span><div><b>Tap a mountain</b>See its snow and wind reports, lift-by-lift status, road cams, chain controls and the NWS forecast.</div></li>
+   <li><span class="sn">3</span><div><b>Plan my trip</b>Type your plan like you'd text a friend. You'll get the best day, when to leave, what to pack, and a link to share.</div></li>
+  </ol>
+  <p class="howft">Tip: use <b>My mountains ✎</b> to choose which mountains you see. On iPhone, tap Share → Add to Home Screen to use it like an app.</p>
+ </section>
  <div class="boardbar"><button class="ghostbtn" id="editMine" aria-expanded="false">My mountains ✎</button></div>
  <div class="picker" id="picker" hidden></div>
  <section class="board" id="board" aria-label="Resorts"></section>
@@ -223,6 +244,7 @@ footer p{margin:0 0 6px}
  <details class="afd" id="afd"><summary>Forecaster's notes · NWS Reno</summary><div id="afdBody"><p class="empty" style="padding:0 4px">Opening loads the latest Area Forecast Discussion covering Tahoe and Mono County.</p></div></details>
 
  <footer>
+  <p><b>Forecast vs. official:</b> snow, wind and drive-timing numbers are model forecasts and can be wrong. Lift status and resort reports come from the resorts, and chain controls come from Caltrans. Always check conditions and Caltrans before you drive.</p>
   <p><b>Data:</b> forecasts from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> weather models, downscaled to each mountain's base and summit elevation. Snow totals are model estimates, not resort-measured. Alerts and text forecasts from the <a href="https://www.weather.gov/rev/" target="_blank" rel="noopener">National Weather Service</a>. Chain controls and cameras from Caltrans (<a href="https://cwwp2.dot.ca.gov/" target="_blank" rel="noopener">CWWP2</a>). It refreshes every 10 minutes, and cameras every 2.</p>
   <p>Before you drive: <a href="https://quickmap.dot.ca.gov/" target="_blank" rel="noopener">Caltrans QuickMap</a> · Caltrans road info by phone: 1-800-427-7623</p>
  </footer>
@@ -597,6 +619,10 @@ async function refresh(){
 function select(id){if(!RESORTS.some(r=>r.id===id))return;S.sel=id;store.set('ssd_sel',id);if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)}
 $('board').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t){select(t.dataset.id);if(innerWidth<860)$('detail').scrollIntoView({behavior:'smooth'})}});
 $('refresh').addEventListener('click',refresh);
+const setHow=open=>{$('howto').hidden=!open;$('helpBtn').setAttribute('aria-expanded',String(open))};
+$('helpBtn').addEventListener('click',()=>{const open=$('howto').hidden;setHow(open);if(open)$('howto').scrollIntoView({behavior:'smooth',block:'nearest'})});
+$('howClose').addEventListener('click',()=>{setHow(false);store.set('ssd_seen_howto',1)});
+if(!store.get('ssd_seen_howto'))setHow(true);
 $('editMine').addEventListener('click',()=>{const p=$('picker');p.hidden=!p.hidden;$('editMine').setAttribute('aria-expanded',String(!p.hidden));renderPicker()});
 $('picker').addEventListener('click',e=>{const b=e.target.closest('[data-mine]');if(!b)return;let m=[...(S.mine||DEFAULT_MINE)];const id=b.dataset.mine;m=m.includes(id)?m.filter(x=>x!==id):[...m,id];if(!m.length)return;S.mine=RESORTS.map(r=>r.id).filter(x=>m.includes(x));store.set('ssd_mine',S.mine);if(!S.mine.includes(S.sel))S.sel=S.mine[0];renderPicker();renderRoads();renderBoard();renderDetail();const f1=$('figDaily'),f2=$('figHourly');ro.disconnect();if(f1)ro.observe(f1);if(f2)ro.observe(f2)});
 addEventListener('hashchange',()=>select(location.hash.slice(1)));
