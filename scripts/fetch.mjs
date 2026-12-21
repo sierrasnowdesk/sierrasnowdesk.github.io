@@ -109,20 +109,71 @@ async function sierra() {
   return out;
 }
 
-// ---- Caltrans (chain controls), D3 + D9 ----
+// ---- Vail Resorts (Heavenly, Northstar, Kirkwood): lift JSON embedded in the status page ----
+function extractObject(src, marker) {
+  let i = src.indexOf(marker); if (i < 0) return null;
+  i = src.indexOf('{', i); let depth = 0, inStr = false, esc = false;
+  for (let j = i; j < src.length; j++) {
+    const c = src[j];
+    if (inStr) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true; else if (c === '{') depth++; else if (c === '}') { depth--; if (depth === 0) return JSON.parse(src.slice(i, j + 1)); }
+  }
+  return null;
+}
+async function vail(host) {
+  const url = `https://www.${host}/the-mountain/mountain-conditions/terrain-and-lift-status.aspx`;
+  const out = { source: host, fetched: now };
+  try {
+    const html = await get(url, 'text');
+    const feed = extractObject(html, 'TerrainStatusFeed =');
+    if (!feed) throw new Error(/waitingroom|queue-it/i.test(html) ? 'resort site queue page' : 'lift data not found');
+    const S = ['closed', 'open', 'hold', 'scheduled'];
+    out.lifts = (feed.Lifts || []).map(l => ({
+      name: String(l.Name || '').trim(), area: l.Mountain || '', type: l.Type || '',
+      status: S[l.Status] || 'closed', raw: (S[l.Status] || 'closed').replace(/^./, c => c.toUpperCase()),
+      updated: null, wait: l.WaitTimeInMinutes ? `${l.WaitTimeInMinutes} min wait` : null,
+      hours: l.OpenTime && l.CloseTime ? `${l.OpenTime}–${l.CloseTime}` : null
+    }));
+    const groomed = (feed.GroomingAreas || []).reduce((a, g) => a + (g.Trails || []).filter(t => t.IsGroomed && t.IsOpen).length, 0);
+    const trails = (feed.GroomingAreas || []).flatMap(g => g.Trails || []);
+    out.report = { updated: null, text: null, conditions: null, base: null, season: null, storm: null,
+      lifts: [out.lifts.filter(l => l.status === 'open').length, out.lifts.length],
+      trails: [trails.filter(t => t.IsOpen).length, trails.length], groomed, alert: null };
+  } catch (e) { out.liftsError = e.message; }
+  return out;
+}
+
+// ---- Sugar Bowl (scrape) ----
+async function sugarbowl() {
+  const out = { source: 'sugarbowl.com/conditions', fetched: now };
+  try {
+    const html = await get('https://www.sugarbowl.com/conditions', 'text');
+    const re = /class="lift_status_top"[\s\S]*?class="fw_semi_bold">([^<]+)<\/div>[\s\S]*?_hours">([^<]*)<\/span>[\s\S]*?_status_text">([^<]*)</g;
+    out.lifts = []; const seen = new Set(); let m;
+    while ((m = re.exec(html))) {
+      const name = m[1].replace(/&amp;/g, '&').trim(); if (seen.has(name)) continue; seen.add(name);
+      out.lifts.push({ name, status: norm(m[3]), raw: m[3].trim(), hours: m[2].trim() || null, updated: null });
+    }
+    if (!out.lifts.length) out.liftsError = 'page layout changed';
+  } catch (e) { out.liftsError = e.message; }
+  return out;
+}
+
+// ---- Caltrans (chain controls), D3 + D9 + D10 ----
 async function caltrans() {
   const out = { fetched: now, cc: [], errors: [] };
-  for (const d of ['D03', 'D09']) {
+  for (const d of ['D03', 'D09', 'D10']) {
     try {
-      const j = await get(`https://cwwp2.dot.ca.gov/data/${d.toLowerCase().replace('0', '')}/cc/ccStatus${d}.json`);
+      const j = await get(`https://cwwp2.dot.ca.gov/data/d${+d.slice(1)}/cc/ccStatus${d}.json`);
       for (const o of j.data || []) if (o.cc) out.cc.push(o.cc);
     } catch (e) { out.errors.push(`${d}: ${e.message}`); }
   }
   return out;
 }
 
-const [pal, mam, jun, sie, ct] = await Promise.all([
-  mtnpowder(MP.palisades), mtnpowder(MP.mammoth), mtnpowder(MP.june), sierra(), caltrans()
+const [pal, mam, jun, sie, ct, hev, nst, kwd, sgb] = await Promise.all([
+  mtnpowder(MP.palisades), mtnpowder(MP.mammoth), mtnpowder(MP.june), sierra(), caltrans(),
+  vail('skiheavenly.com'), vail('northstarcalifornia.com'), vail('kirkwood.com'), sugarbowl()
 ]);
 // The Palisades feed carries both sides of the mountain; Alpine Meadows is these areas.
 const ALPINE = /scott|lakeview|sherwood|summit peak|alpine/i;
@@ -132,9 +183,9 @@ for (const m of [pal, mam, jun]) { m.report = report(m.snow); delete m.snow; }
 delete alp.snow; alp.report = null; alp.sharedReport = 'palisades';
 
 await mkdir('data', { recursive: true });
-await writeFile('data/mountains.json', JSON.stringify({ updated: now, palisades: pal, alpine: alp, mammoth: mam, june: jun, sierra: sie }, null, 1));
+await writeFile('data/mountains.json', JSON.stringify({ updated: now, palisades: pal, alpine: alp, mammoth: mam, june: jun, sierra: sie, heavenly: hev, northstar: nst, kirkwood: kwd, sugarbowl: sgb }, null, 1));
 await writeFile('data/caltrans.json', JSON.stringify(ct));
-console.log('lifts:', [pal, alp, mam, jun, sie].map(x => (x.lifts || []).length + (x.liftsError ? ' (' + x.liftsError + ')' : '')).join(' | '));
+console.log('lifts:', [pal, alp, mam, jun, sie, hev, nst, kwd, sgb].map(x => (x.lifts || []).length + (x.liftsError ? ' (' + x.liftsError + ')' : '')).join(' | '));
 console.log('snow:', [pal, alp, mam, jun].map(x => x.snow ? Object.keys(x.snow).length + ' fields' : (x.snowError || 'none')).join(' | '));
 console.log('snowTried:', (pal.snowTried || []).join(' ; '));
 console.log('sierra lifts:', (sie.lifts || []).map(l => l.name).join(', '));
