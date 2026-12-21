@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T15:16:50.369Z",
+ "updated": "2026-12-21T16:05:02.641Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -281,7 +281,7 @@
    "season": "98",
    "storm": "10",
    "lifts": [
-    20,
+    21,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -374,9 +374,9 @@
     "name": "Scott",
     "area": "Scott/Lakeview Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-20T17:11:54-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-21T08:39:10-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-21T07:50:33-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:16:57-0700",
     "wait": null,
     "hours": null
    }
@@ -713,7 +713,7 @@
    "season": "74",
    "storm": "0",
    "lifts": [
-    6,
+    5,
     25
    ],
    "trails": [
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T17:11:52-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-21T08:38:04-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-20T16:50:16-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-21T08:39:58-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -812,12 +812,12 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-20T14:31:49-0800",
-   "text": "Sunday, December 20th, 2026, 2:15pm- The wind and clouds are rolling in today, bringing in a storm later this afternoon. Expect a high of 38°F paired with strong 20-30 mph southwest winds. All chairs are expected to open, wind and weather permitting. 25/38 trails are OPEN and 19/38 are groomed. Canyon Trail is now OPEN for the remainder of the day. Make sure to dress warm. Bring some extra layers, have a wind buff to protect your face, and plan accordingly for the incoming weather. Keep watch for wind debris and make sure no one blows away!\n\nSAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until 10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
-   "conditions": "Obstacles Exist",
-   "base": null,
-   "season": "33",
-   "storm": "0",
+   "updated": "2026-12-21T07:39:42-0800",
+   "text": "Monday, December 21th, 2026, 7:30AM\n\n8\" of snow fell at The Chalet overnight with a bit more up top. Temps are down right frigid with highs expected to be in the mid teens today, winds are moderate but will feel stronger than the numbers will show. Dress warm, enjoy the fresh snow, and cross your fingers for more storms to come.\n\nSAFTY MESSAGE- The National Weather Service has issued a High Wind Warning and Winter Storm Warning in Mono County from now until 10AM Monday. Prepare and plan accordingly for the incoming weather. Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
+   "conditions": "Fresh Powder",
+   "base": "20",
+   "season": "41",
+   "storm": "8",
    "lifts": [
     0,
     7
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "12 min wait",
     "hours": null
    },
    {
@@ -1220,7 +1220,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1266,8 +1266,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1389,7 +1389,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1434,7 +1434,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1533,7 +1533,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": null,
     "hours": "09:00–16:00"
    },
    {
@@ -1578,7 +1578,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-21T15:16:50.369Z",
+  "fetched": "2026-12-21T16:05:02.641Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
