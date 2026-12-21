@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T04:39:17.527Z",
+ "updated": "2026-12-21T04:59:59.426Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T04:39:17.527Z",
+  "fetched": "2026-12-21T04:59:59.426Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T04:39:17.527Z",
+  "fetched": "2026-12-21T04:59:59.426Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T04:39:17.527Z",
+  "fetched": "2026-12-21T04:59:59.426Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T04:39:17.527Z",
+  "fetched": "2026-12-21T04:59:59.426Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T04:39:17.527Z",
+  "fetched": "2026-12-21T04:59:59.426Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -920,6 +920,720 @@
     "name": "Puma",
     "status": "hold",
     "raw": "standby",
+    "updated": null
+   }
+  ]
+ },
+ "heavenly": {
+  "source": "skiheavenly.com",
+  "fetched": "2026-12-21T04:59:59.426Z",
+  "lifts": [
+   {
+    "name": "The Tram",
+    "area": "California",
+    "type": "tram",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Canyon",
+    "area": "California",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Gunbarrel",
+    "area": "California",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Powderbowl",
+    "area": "California",
+    "type": "six",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Sky",
+    "area": "California",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "First Ride",
+    "area": "California",
+    "type": "triple",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Groove",
+    "area": "California",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Patsy's",
+    "area": "California",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "World Cup",
+    "area": "California",
+    "type": "double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Enchanted Forest",
+    "area": "California",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "The Meadow Carpet",
+    "area": "California",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Pioneer",
+    "area": "California",
+    "type": "tow",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Comet",
+    "area": "Nevada",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Dipper",
+    "area": "Nevada",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "North Bowl",
+    "area": "Nevada",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Olympic",
+    "area": "Nevada",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Stagecoach",
+    "area": "Nevada",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Boulder",
+    "area": "Nevada",
+    "type": "triple",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Galaxy",
+    "area": "Nevada",
+    "type": "triple",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "10:00–15:00"
+   },
+   {
+    "name": "Mott",
+    "area": "Nevada",
+    "type": "double",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "10:00–15:00"
+   },
+   {
+    "name": "Boulder Carpet",
+    "area": "Nevada",
+    "type": "conveyor",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Gondola",
+    "area": "Top of Gondola",
+    "type": "gondola",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Tamarack",
+    "area": "Top of Gondola",
+    "type": "six",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Big Easy",
+    "area": "Top of Gondola",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Bear Cave",
+    "area": "Top of Gondola",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Tube Lift",
+    "area": "Top of Gondola",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Red Fir",
+    "area": "Top of Gondola",
+    "type": "tow",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   }
+  ],
+  "report": {
+   "updated": null,
+   "text": null,
+   "conditions": null,
+   "base": null,
+   "season": null,
+   "storm": null,
+   "lifts": [
+    0,
+    27
+   ],
+   "trails": [
+    72,
+    113
+   ],
+   "groomed": 23,
+   "alert": null
+  }
+ },
+ "northstar": {
+  "source": "northstarcalifornia.com",
+  "fetched": "2026-12-21T04:59:59.426Z",
+  "lifts": [
+   {
+    "name": "Martis Camp Express",
+    "area": "Lookout Mountain",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Lookout Link Platter",
+    "area": "Lookout Mountain",
+    "type": "t-bar",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Comstock Express",
+    "area": "Mt. Pluto",
+    "type": "six",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Rendezvous Triple",
+    "area": "Mt. Pluto",
+    "type": "triple",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "10:00–15:30"
+   },
+   {
+    "name": "Highlands Gondola",
+    "area": "Northwest Territory",
+    "type": "gondola",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "07:45–20:00"
+   },
+   {
+    "name": "Arrow Express",
+    "area": "Northwest Territory",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Tahoe Zephyr Express",
+    "area": "Northwest Territory",
+    "type": "six",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "The Big Easy Quad",
+    "area": "Northwest Territory",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:30"
+   },
+   {
+    "name": "Timberline Triple",
+    "area": "Northwest Territory",
+    "type": "triple",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Hemlock Carpet",
+    "area": "Northwest Territory",
+    "type": "conveyor",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Jeffrey Pines Carpet",
+    "area": "Northwest Territory",
+    "type": "conveyor",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Juniper Carpet",
+    "area": "Northwest Territory",
+    "type": "conveyor",
+    "status": "open",
+    "raw": "Open",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "Sugar Pine Carpet",
+    "area": "Northwest Territory",
+    "type": "conveyor",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Vista Express",
+    "area": "Terrain Parks",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "Backside Express",
+    "area": "The Backside",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–15:30"
+   },
+   {
+    "name": "Promised Land Express",
+    "area": "The Backside",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "12:30–15:00"
+   },
+   {
+    "name": "Big Springs Express Gondola",
+    "area": "Village at Northstar",
+    "type": "gondola",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "08:30–16:00"
+   },
+   {
+    "name": "Village Express",
+    "area": "Village at Northstar",
+    "type": "quad",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": "08:30–11:00"
+   },
+   {
+    "name": "The Spruces Carpet",
+    "area": "Village at Northstar",
+    "type": "conveyor",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   }
+  ],
+  "report": {
+   "updated": null,
+   "text": null,
+   "conditions": null,
+   "base": null,
+   "season": null,
+   "storm": null,
+   "lifts": [
+    1,
+    19
+   ],
+   "trails": [
+    72,
+    108
+   ],
+   "groomed": 34,
+   "alert": null
+  }
+ },
+ "kirkwood": {
+  "source": "kirkwood.com",
+  "fetched": "2026-12-21T04:59:59.426Z",
+  "lifts": [
+   {
+    "name": "#2 Caples Crest",
+    "area": "Backside",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "#3 Iron Horse",
+    "area": "Backside",
+    "type": "double",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "#4 Sunrise",
+    "area": "Backside",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": null
+   },
+   {
+    "name": "#6 Cornice Express",
+    "area": "Frontside",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#1 Snowkirk",
+    "area": "Frontside",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#5 Solitude",
+    "area": "Frontside",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#10 The Wall",
+    "area": "Frontside",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#11 The Reut",
+    "area": "Frontside",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#7 TC Express",
+    "area": "Timber Creek",
+    "type": "quad",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#9 Bunny",
+    "area": "Timber Creek",
+    "type": "triple",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   },
+   {
+    "name": "#12 Ski School Magic Carpet",
+    "area": "Timber Creek",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:30–16:00"
+   },
+   {
+    "name": "#13 Public Magic Carpet",
+    "area": "Timber Creek",
+    "type": "conveyor",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": null,
+    "wait": null,
+    "hours": "09:00–16:00"
+   }
+  ],
+  "report": {
+   "updated": null,
+   "text": null,
+   "conditions": null,
+   "base": null,
+   "season": null,
+   "storm": null,
+   "lifts": [
+    0,
+    12
+   ],
+   "trails": [
+    103,
+    111
+   ],
+   "groomed": 31,
+   "alert": null
+  }
+ },
+ "sugarbowl": {
+  "source": "sugarbowl.com/conditions",
+  "fetched": "2026-12-21T04:59:59.426Z",
+  "lifts": [
+   {
+    "name": "Jerome Hill Express",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Mt. Judah Express",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Summit Chair",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Flume Carpet",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Mt. Lincoln Express",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Christmas Tree Express",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Mt. Disney Express",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
+    "updated": null
+   },
+   {
+    "name": "Nob Hill",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "hours": "9:00am - 4:00pm daily",
     "updated": null
    }
   ]
