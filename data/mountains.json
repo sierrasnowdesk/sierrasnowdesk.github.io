@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T19:49:31.533Z",
+ "updated": "2026-12-21T20:25:29.807Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -490,9 +490,9 @@
     "name": "High 5 Express",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "30 Minutes or Less",
-    "updated": "2026-12-21T12:43:53-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-21T12:59:29-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-21T09:25:53-0800",
-   "text": "Monday, December 21, 2026 9:30AM – Our teams have been working hard this morning and we currently have12 lifts spinning and we will continue to expand terrain as conditions allow. We picked up 5 to 10 inches of new snow in the last 24 hours. Snow and cold wind hang around this morning before the flakes taper off and clouds take over this afternoon. Once terrain opens, expect soft, fresh snow on top of a smooth base. Christmas week is here, so give yourself extra time to get up the hill today.\n\nConditions and Visibility: Snow continues this morning with stronger winds up top before tapering off around midday, giving way to cloudy skies this afternoon. Expect flat light while snow is falling, so pack a low-light lens. Visibility should improve as the snow tapers off. It's a cold day all around, so bundle up in warm layers and bring a neck gaiter.\n\nLift Status:12 lifts are currently spinning and we will continue to expand terrain as conditions allow.\n\nSafety: Fresh snow can hide early-season obstacles, so keep your eyes open, take it slow and ride with caution. Be aware of deep snow, avoid tree wells, and always ride with a buddy. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-21T12:15:51-0800",
+   "text": "Monday, December 21, 2026 12:00PM – Our teams have been working hard this morning and we currently have 17 lifts spinning and we will continue to expand terrain as conditions allow. We picked up 5 to 10 inches of new snow in the last 24 hours. Snow and cold wind hang around this morning before the flakes taper off and clouds take over this afternoon. Once terrain opens, expect soft, fresh snow on top of a smooth base. Christmas week is here, so give yourself extra time to get up the hill today.\n\nConditions and Visibility: Snow continues this morning with stronger winds up top before tapering off around midday, giving way to cloudy skies this afternoon. Expect flat light while snow is falling, so pack a low-light lens. Visibility should improve as the snow tapers off. It's a cold day all around, so bundle up in warm layers and bring a neck gaiter.\n\nLift Status: 17 lifts are currently spinning and we will continue to expand terrain as conditions allow.\n\nSafety: Fresh snow can hide early-season obstacles, so keep your eyes open, take it slow and ride with caution. Be aware of deep snow, avoid tree wells, and always ride with a buddy. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
    "conditions": "Fresh Powder",
    "base": "30 - 44",
    "season": "74",
    "storm": "0",
    "lifts": [
-    20,
+    21,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "J1",
@@ -823,7 +823,7 @@
     7
    ],
    "trails": [
-    26,
+    28,
     38
    ],
    "acres": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -912,8 +912,8 @@
    },
    {
     "name": "West Bowl Express",
-    "status": "hold",
-    "raw": "on-hold",
+    "status": "open",
+    "raw": "open",
     "updated": null
    },
    {
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -975,7 +975,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "16 min wait",
+    "wait": "10 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1085,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "10 min wait",
+    "wait": "13 min wait",
     "hours": null
    },
    {
@@ -1220,17 +1220,17 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
     "area": "Lookout Mountain",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
-    "hours": null
+    "hours": "12:00–16:00"
    },
    {
     "name": "Lookout Link Platter",
@@ -1389,7 +1389,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "14 min wait",
+    "wait": "15 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1421,7 +1421,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    11,
+    12,
     19
    ],
    "trails": [
@@ -1434,14 +1434,14 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
     "area": "Backside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1450,18 +1450,18 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
-    "wait": "19 min wait",
+    "wait": null,
     "hours": null
    },
    {
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1513,7 +1513,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1533,7 +1533,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1565,7 +1565,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    9,
+    12,
     12
    ],
    "trails": [
@@ -1578,7 +1578,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-21T19:49:31.533Z",
+  "fetched": "2026-12-21T20:25:29.807Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
