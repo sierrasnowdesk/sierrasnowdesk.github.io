@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T14:26:53.639Z",
+ "updated": "2026-12-22T15:16:53.283Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,12 +274,12 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-21T16:39:37-0800",
-   "text": "December 21, 2026 | 6:30 AM\n\nHappy Winter Solstice! 10 inches of new snow has fallen overnight at 8000' and snow continues to fall across the mountain this morning. OpenSnow is forecasting excellent powder quality, with cold temperatures helping keep the new snow light and soft.\n\nSnow is expected mainly before 4 PM, with a high near 22°F. Southwest winds will be around 10–15 mph, with gusts up to 30 mph. Winds and inclement weather may impact some Upper Mountain operations, so keep an eye on the Mountain Report throughout the day.\n\n20 lifts are scheduled to operate today, serving 95 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Get out early and enjoy the fresh turns. With another few inches possible today and colder conditions sticking around, the next couple of days should offer some exceptional skiing and riding heading into the holiday period.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nEnjoy the pow day!\n\n- Dom",
+   "updated": "2026-12-22T06:44:38-0800",
+   "text": "December 22, 2026 | 6:33 AM\n\nAnother refresh overnight has brought 2\" of new snow to 8,000' and 7\" in the last 24 hours, bringing our season snowfall total at 8,000' to 105\".\n\nToday will be a cold one, with a high near 19°F, northerly winds around 10 mph, and gusts up to 15 mph.\n\n24 lifts are scheduled to operate today, serving 129 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Get out early enjoy those pow turns. The cold temps should preserve the new snow quality keeping it light and fluffy.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nEnjoy the pow day!\n\n- Dom",
    "conditions": "Powder, Machine Groomed",
-   "base": "30 - 38",
-   "season": "98",
-   "storm": "10",
+   "base": "31 - 40",
+   "season": "105",
+   "storm": "17",
    "lifts": [
     24,
     39
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1220,7 +1220,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1434,7 +1434,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1578,7 +1578,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-22T14:26:53.639Z",
+  "fetched": "2026-12-22T15:16:53.283Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
