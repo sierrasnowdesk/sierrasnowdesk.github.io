@@ -138,7 +138,9 @@ async function vail(host) {
     const trails = (feed.GroomingAreas || []).flatMap(g => g.Trails || []);
     out.report = { updated: null, text: null, conditions: null, base: null, season: null, storm: null,
       lifts: [out.lifts.filter(l => l.status === 'open').length, out.lifts.length],
-      trails: [trails.filter(t => t.IsOpen).length, trails.length], groomed, alert: null };
+      trails: [trails.filter(t => t.IsOpen).length, trails.length], groomed, alert: null,
+      greens: [trails.filter(t => t.Difficulty === 1 && t.IsOpen).length, trails.filter(t => t.Difficulty === 1).length],
+      blues: [trails.filter(t => t.Difficulty === 2 && t.IsOpen).length, trails.filter(t => t.Difficulty === 2).length] };
   } catch (e) { out.liftsError = e.message; }
   return out;
 }
