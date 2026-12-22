@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T21:21:52.015Z",
+ "updated": "2026-12-22T22:04:41.197Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "J1",
@@ -796,8 +796,8 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-22T10:05:24-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -975,7 +975,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "14 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "16 min wait",
+    "wait": "15 min wait",
     "hours": null
    },
    {
@@ -1214,7 +1214,7 @@
     76,
     113
    ],
-   "groomed": 12,
+   "groomed": 24,
    "alert": null,
    "greens": [
     11,
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1408,7 +1408,7 @@
     "raw": "Closed",
     "updated": null,
     "wait": null,
-    "hours": "08:30–11:00"
+    "hours": null
    },
    {
     "name": "The Spruces Carpet",
@@ -1433,7 +1433,7 @@
     19
    ],
    "trails": [
-    74,
+    76,
     108
    ],
    "groomed": 38,
@@ -1443,14 +1443,14 @@
     13
    ],
    "blues": [
-    39,
+    41,
     56
    ]
   }
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1469,7 +1469,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-22T21:21:52.015Z",
+  "fetched": "2026-12-22T22:04:41.197Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
