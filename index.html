@@ -191,6 +191,14 @@ h1 span{color:var(--ice)}
 .tip b{font-family:"Barlow Condensed";font-size:16px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--dim);margin-top:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cnow{display:flex;gap:14px;align-items:center;margin-bottom:8px}.cnow b{display:block;font-size:16px}.cnow span{font-size:14px;color:#c9d8e6}
+.cbadge{flex:none;font:800 22px "Barlow Condensed",sans-serif;border-radius:10px;padding:8px 14px;color:#06121c!important}
+.cbadge.s0{background:var(--g)}.cbadge.s1{background:var(--y)}.cbadge.s2{background:var(--o)}.cbadge.s3{background:var(--r)}
+.cwhy li{padding:7px 0}.dot.dim{background:var(--dim)}
+.cdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.cd{display:flex;flex-direction:column;align-items:center;gap:4px;height:120px;justify-content:flex-end}
+.cbar{width:70%;border-radius:6px 6px 2px 2px;background:var(--dim)}.cbar.s0{background:var(--g)}.cbar.s1{background:var(--y)}.cbar.s2{background:var(--o)}.cbar.s3{background:var(--r)}
+.cdn{order:3;font-size:12px;color:var(--dim)}.cdl{order:0;font:700 12px "Barlow Condensed",sans-serif}.cd .cbar{order:1}
 .tsep{color:var(--dim);font-weight:500;margin:0 1px}
 .tstats{grid-template-columns:repeat(4,minmax(0,1fr));border:0;margin:0 0 6px;padding:0}.tstats b{font-size:26px}
 @media(max-width:600px){.tstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -415,6 +423,61 @@ function calc(r){
 function snowInt(v){if(v>=1)return['Heavy','s3'];if(v>=0.5)return['Moderate','s2'];if(v>=0.05)return['Light','s1'];return['None','']}
 function snowLevelText(r,fl){if(fl==null)return'–';const sl=Math.round((fl-1000)/100)*100;if(sl<=r.baseFt)return'Snow to the base';if(sl<r.topFt)return`Snow above ~${sl.toLocaleString()} ft, mix lower`;return'Too warm for snow'}
 
+
+/* ---------- crowd outlook ---------- */
+const CROWD_PROFILE={palisades:1.12,northstar:1.06,heavenly:1.06,mammoth:1.05,sugarbowl:1.0,sierra:0.95,kirkwood:0.85,june:0.7};
+const LVL=[['Low','s0'],['Moderate','s1'],['Busy','s2'],['Peak','s3']];
+const lvlOf=sc=>sc>=75?3:sc>=55?2:sc>=35?1:0;
+function nthDow(y,m,dow,n){const d=new Date(y,m,1,12);let c=0;while(true){if(d.getDay()===dow&&++c===n)return d;d.setDate(d.getDate()+1)}}
+const dkey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const shift=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function holidays(y){ // season holidays, keyed by date -> [floor score, label]
+ const H={};const put=(d,sc,l)=>{const k=dkey(d);if(!H[k]||H[k][0]<sc)H[k]=[sc,l]};
+ const tg=nthDow(y,10,4,4);for(let i=0;i<4;i++)put(shift(tg,i),i===0?70:85,'Thanksgiving weekend');
+ for(let d=new Date(y,11,20,12);d<=new Date(y+1,0,4,12);d=shift(d,1)){const k=d.getMonth()===11?d.getDate():31+d.getDate();put(d,k>=26&&k<=32?95:85,'Holiday week')}
+ const mlk=nthDow(y+1,0,1,3);[-2,-1,0].forEach(i=>put(shift(mlk,i),i===0?80:90,'MLK weekend'));
+ const pres=nthDow(y+1,1,1,3);[-2,-1,0].forEach(i=>put(shift(pres,i),95,'Presidents’ Day weekend'));for(let i=1;i<=5;i++)put(shift(pres,i),70,'Bay Area ski week');
+ for(let d=new Date(y+1,2,21,12);d<=new Date(y+1,3,12,12);d=shift(d,1))put(d,d.getDay()===0||d.getDay()===6?0:45,'Spring break');
+ return H;
+}
+const HOL={};function holOf(date){const y=+date.slice(0,4),m=+date.slice(5,7);const sy=m>=7?y:y-1;if(!HOL[sy])HOL[sy]=holidays(sy);return HOL[sy][date]}
+function crowdFor(r,date){
+ const w=S.wx&&S.wx[r.id];if(!w)return null;const t=w.top;const i=t.daily.time.indexOf(date);if(i<0)return null;
+ const why=[];const dow=new Date(date+'T12:00').getDay();
+ let sc=[45,20,20,20,22,35,70][dow];why.push(['',['Sunday','Weekday','Weekday','Weekday','Weekday','Friday','Saturday'][dow]+' crowds']);
+ if(dow===0)sc=55;
+ const h=holOf(date);if(h&&h[0]>sc){sc=h[0];why.unshift(['bad',h[1]])}
+ let over=0,lift=0,g=0;t.hourly.time.forEach((tm,k)=>{const dt=tm.slice(0,10),hh=+tm.slice(11,13);const v=t.hourly.snowfall[k]||0;if((dt===shiftD(date,-1)&&hh>=16)||(dt===date&&hh<8))over+=v;if(dt===date&&hh>=8&&hh<=16){lift+=v;g=Math.max(g,t.hourly.wind_gusts_10m[k]||0)}});
+ const busyDay=dow===0||dow===6||(h&&h[0]>=70);
+ if(over>=6){const b=busyDay?(over>=12?20:15):(over>=10?15:8);sc+=b;why.push(['bad',`${fmtIn(over)}" overnight pulls a powder crowd`])}
+ const prev=t.daily.snowfall_sum[i-1]||0,code=t.daily.weather_code[i];
+ if(code<=2&&prev>=4&&over<2){sc+=10;why.push(['bad','First sunny day after a storm'])}
+ if(lift>=4||g>=60){sc-=15;why.push(['good',lift>=4?'Stormy day keeps some people home':'High winds keep some people home'])}
+ if(g>=45)why.push(['warn','Wind holds can squeeze everyone onto fewer lifts']);
+ const T=t.current.time.slice(0,10);
+ if(date===T||date===shiftD(T,1)){const ch=S.chains[r.id]||[];const L=ch.length?Math.max(...ch.map(x=>lvl(x.status))):0;if(L>=2){sc-=10;why.push(['good',`R-${L} chain controls keep some drivers home`])}}
+ let live=null;
+ if(date===T&&S.mtn){const hr=+t.current.time.slice(11,13);const ms=liftParts(r).map(x=>x[1]).filter(Boolean);const L=ms.flatMap(m=>m.lifts||[]);const open=L.filter(l=>l.status==='open');
+  if(hr>=9&&hr<16&&L.length&&open.length<L.length*0.5){sc+=8;why.push(['warn',`Only ${open.length} of ${L.length} lifts open, so lines stack up`])}
+  const waits=open.map(l=>parseInt(String(l.wait||'').match(/\d+/)||'',10)).filter(n=>!isNaN(n));
+  if(waits.length>=3){const avg=Math.round(waits.reduce((a,b)=>a+b,0)/waits.length);live={avg,n:waits.length};sc=[15,45,65,85][avg<5?0:avg<12?1:avg<20?2:3];why.unshift(['',`Live: about ${avg} min average wait across ${waits.length} lifts`])}}
+ if(!live)sc=Math.round(sc*(CROWD_PROFILE[r.id]||1));
+ if(!live&&(CROWD_PROFILE[r.id]||1)<0.8)why.push(['good',`${r.name} usually runs lighter than the big Tahoe resorts`]);
+ if(!live&&(CROWD_PROFILE[r.id]||1)>1.05)why.push(['warn',`${r.name.split(' /')[0]} draws some of the biggest crowds`]);
+ sc=Math.max(0,Math.min(100,sc));const lv=lvlOf(sc);
+ return {sc,lv,label:LVL[lv][0],cls:LVL[lv][1],why,live,hol:h&&h[1]};
+}
+const shiftD=(s,n)=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return dkey(d)};
+function crowdCard(r,c){
+ const t=S.wx[r.id].top;const T=t.current.time.slice(0,10);const cr=crowdFor(r,T);if(!cr)return'';
+ const tips={0:'Roll in whenever. Parking and lines should be easy.',1:'Normal day. Arrive by opening for the best laps.',2:'Arrive 30 minutes before opening, ski the far side of the mountain at lunch, and carpool or take the shuttle.',3:'Expect full lots and long lines. Arrive 45+ minutes before opening, have a parking backup, and expect slow traffic home after 2 PM.'}[cr.lv];
+ const days=[];for(let k=0;k<7;k++){const d=shiftD(T,k);const x=crowdFor(r,d);if(x)days.push([d,x])}
+ return `<div class="card" id="crowd"><h3>Crowd outlook</h3>
+  <div class="cnow"><span class="cbadge ${cr.cls}">${cr.label}</span><div><b>${cr.live?'Right now':'Today'}${cr.hol?' · '+esc(cr.hol):''}</b><span>${esc(tips)}</span></div></div>
+  <ul class="chains cwhy">${cr.why.map(([k,tx])=>`<li class="${k==='bad'?'s3':k==='good'?'s0':k==='warn'?'s1':''}"><span class="dot${k?'':' dim'}"></span><div>${esc(tx)}</div></li>`).join('')}</ul>
+  <div class="cdays">${days.map(([d,x],k)=>`<div class="cd"><span class="cdn">${k===0?'Today':esc(dname(d))}</span><span class="cbar ${x.cls}" style="height:${Math.max(10,x.sc)}%"></span><span class="cdl">${x.label}</span></div>`).join('')}</div>
+  <p class="note" style="margin:10px 0 0">An estimate from the calendar, snow, weather, roads and lifts${cr.live?', plus live lift wait times':''}. Not measured crowd counts.</p></div>`;
+}
 const tcol=f=>f<=0?'#c9a7ff':f<=15?'#7fb5ff':f<=28?'#7fd8ff':f<=34?'#eef3f8':f<=45?'#ffd23f':'#ff8a3d';
 function tempCard(r,c){
  const t=S.wx[r.id].top,b=S.wx[r.id].base,i=t.di;
@@ -534,6 +597,7 @@ function renderBoard(){
    </div>
    <div class="flags">
     ${L!=null?`<span class="flag s${L}"><span class="dot"></span>${L?'Chains R-'+L:'No chains'}</span>`:''}
+    ${c?(()=>{const x=crowdFor(r,S.wx[r.id].top.current.time.slice(0,10));return x?`<span class="flag ${x.cls}"><span class="dot"></span>Crowds: ${x.label}</span>`:''})():''}
     ${c?`<span class="flag s${windRisk(c.liftMax)[1]}"><span class="dot"></span>Wind hold: ${windRisk(c.liftMax)[0]}</span>`:''}
     ${S.near&&S.near.id===r.id?`<span class="flag near-me">Closest to you · ${S.near.mi} mi</span>`:''}
     ${c&&c.rateNow>=0.05?`<span class="flag storm">Snowing ${c.rateNow.toFixed(1)}"/hr</span>`:''}
@@ -567,6 +631,7 @@ function renderDetail(){
    ${cu.wind_gusts_10m>=50?'<p class="err" style="margin:12px 0 0">Summit gusts over 50 mph, so upper lifts may go on wind hold.</p>':''}</div>
   ${snowCard(r,c)}
   ${tempCard(r,c)}
+  ${crowdCard(r,c)}
   <div class="card" id="wind"><h3>Wind report</h3><p class="note">Summit gusts during lift hours today (8 AM to 4 PM). Wind-hold risk is ${esc(windRisk(c.liftMax)[0].toLowerCase())}, with a peak of ${Math.round(c.liftMax)} mph${c.tmrw!=null?`. Tomorrow's peak gust is ${Math.round(c.tmrw)} mph`:''}.</p>
    ${c.lift.length?`<div class="wbars">${c.lift.map(x=>{const L=windRisk(x.g)[1];const lab=x.h===12?'12p':x.h>12?(x.h-12)+'p':x.h+'a';return `<div class="wb"><div class="wv">${Math.round(x.g)}</div><div class="wt"><div class="wf s${L}" style="height:${Math.min(100,Math.max(4,x.g/90*100))}%"></div></div><div class="wl">${lab}</div><div class="wbase">${Math.round(x.gb)}</div></div>`}).join('')}</div>
    <div class="legend"><span>Top number: summit gust (mph) · Bottom: base gust</span><span><i style="background:var(--g)"></i>under 30</span><span><i style="background:var(--y)"></i>30 to 44</span><span><i style="background:var(--o)"></i>45 to 59</span><span><i style="background:var(--r)"></i>60+ wind holds likely</span></div>`:'<p class="empty">Lift hours are over for today. See the 72-hour chart below.</p>'}</div>
@@ -586,12 +651,13 @@ function renderDetail(){
 }
 
 /* ---------- accordion for the detail view ---------- */
-const ACC=[['snow','Snow report'],['temp','Temperatures'],['wind','Wind report'],['lifts','Lifts and resort report'],['chains','Getting there · chain controls'],['now','Right now'],['d16','Snowfall, next 16 days'],['h72','Next 72 hours'],['days','Day by day'],['nws','NWS forecast'],['cams','Road cams']];
+const ACC=[['snow','Snow report'],['temp','Temperatures'],['wind','Wind report'],['crowd','Crowd outlook'],['lifts','Lifts and resort report'],['chains','Getting there · chain controls'],['now','Right now'],['d16','Snowfall, next 16 days'],['h72','Next 72 hours'],['days','Day by day'],['nws','NWS forecast'],['cams','Road cams']];
 function accSummary(k,r,c){
  const ch=S.chains[r.id]||[];const L=ch.length?Math.max(...ch.map(x=>lvl(x.status))):null;const W=windRisk(c.liftMax);
  const parts=liftParts(r);
  switch(k){
   case'snow':return c.rateNow>=0.05?[`Snowing ${c.rateNow.toFixed(1)}"/hr · ${fmtIn(c.n24)}" next 24 hrs`,'s1']:[`${fmtIn(c.n24)}" next 24 hrs · ${fmtIn(c.l12)}" last 12`,''];
+  case'crowd':{const x=crowdFor(r,S.wx[r.id].top.current.time.slice(0,10));return x?[`${x.label} today${x.hol?' · '+x.hol:''}`,x.cls]:['',''];}
   case'temp':return[`${Math.round(c.curB.temperature_2m)}° base · ${Math.round(c.cur.temperature_2m)}° summit`,''];
   case'wind':return[`Wind hold ${W[0].toLowerCase()} · gusts ${Math.round(c.liftMax)} mph`,'s'+W[1]];
   case'lifts':return parts.length?[parts.map(([lab,m])=>{const k=liftCount(m);return `${parts.length>1?lab+' ':''}${k.open}/${k.total} open`}).join(' · '),'']:['Resort link',''];
@@ -773,7 +839,7 @@ const cache=store.get('ssd_cache');
 if(cache&&cache.wx){Object.assign(S,{wx:cache.wx,chains:cache.chains||{},cams:cache.cams||{},alerts:cache.alerts||{},at:cache.at,stale:true})}
 S.hashPicked=!!(location.hash.slice(1)&&RESORTS.some(r=>r.id===location.hash.slice(1)));
 (async()=>{let ok=store.get('ssd_geo_ok')===1;try{if(!ok&&navigator.permissions){const p=await navigator.permissions.query({name:'geolocation'});ok=p.state==='granted'}}catch(e){}if(ok)locate(true)})();
-window.SSD={S,RESORTS,mineList,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
+window.SSD={crowdFor,S,RESORTS,mineList,calc,windRisk,snowInt,lvl,esc,fmtIn,glyph,wxText,liftParts,liftCount,dname,select};
 renderAll();stamp();refresh();
 }
 </script>
@@ -849,7 +915,7 @@ function dayData(id,date){const S=window.SSD.S;const w=S.wx&&S.wx[id];if(!w)retu
  const fl=lift.length?Math.max(...lift.map(x=>x.fl||0)):null;
  return {date,code:t.daily.weather_code[i],snow:t.daily.snowfall_sum[i]||0,snowB:b.daily.snowfall_sum[i]||0,overnight,prev:t.daily.snowfall_sum[i-1]||0,hi:b.daily.temperature_2m_max[i],lo:b.daily.temperature_2m_min[i],loTop:t.daily.temperature_2m_min[i],gust,fl,hrs,liftSnow:lift.reduce((a,x)=>a+x.s,0)}}
 function score(r,d,p,c){
- const W=window.SSD.windRisk(d.gust)[1];let s=0;
+ const W=window.SSD.windRisk(d.gust)[1];let s=0;const cr=window.SSD.crowdFor(r,d.date);if(cr)s-=cr.sc/(p==='powder'?30:15);
  if(p==='powder')s+=d.overnight*2.2+d.liftSnow*1.2+d.prev*0.6;
  else if(p==='groomers')s+=(d.code<=2?8:d.code<=3?4:0)-d.liftSnow*1.5+Math.min(d.overnight,6)*0.5;
  else s+=d.overnight*1.2+(d.code<=3?3:0)+d.liftSnow*0.4;
@@ -881,7 +947,7 @@ function build(){
  sub=`Expect ${pow}${D.overnight>=1?` (${SSD.fmtIn(D.overnight)}" overnight)`:''}, a high near ${Math.round(D.hi)}° at the base and ${W[0].toLowerCase()} wind-hold risk (gusts to ${Math.round(D.gust)} mph up top).`;
  if(W[1]>=3)sub+=' Upper lifts will probably be on hold, so build the day around lower-mountain terrain.';
  // day strip
- const strip=rows.filter(x=>x.r===R||multiR).sort((a,b)=>a.d.date<b.d.date?-1:a.d.date>b.d.date?1:b.sc-a.sc).slice(0,14).map(x=>{const w=SSD.windRisk(x.d.gust);const isB=x===best;return `<div class="dcard${isB?' best':''}">${isB?'<span class="tag">BEST BET</span>':''}${multiR?`<div class="rn">${E(x.r.name.split(' /')[0])}</div>`:''}<div class="dn">${E(dshort(x.d.date))}</div>${SSD.glyph(x.d.code)}<div class="sn">${SSD.fmtIn(x.d.overnight+x.d.liftSnow)}"</div><div class="sm">new by 4 PM · ${Math.round(x.d.hi)}°/${Math.round(x.d.lo)}°</div><span class="wr s${w[1]}">Wind ${E(w[0].toLowerCase())}</span></div>`}).join('');
+ const strip=rows.filter(x=>x.r===R||multiR).sort((a,b)=>a.d.date<b.d.date?-1:a.d.date>b.d.date?1:b.sc-a.sc).slice(0,14).map(x=>{const w=SSD.windRisk(x.d.gust);const isB=x===best;return `<div class="dcard${isB?' best':''}">${isB?'<span class="tag">BEST BET</span>':''}${multiR?`<div class="rn">${E(x.r.name.split(' /')[0])}</div>`:''}<div class="dn">${E(dshort(x.d.date))}</div>${SSD.glyph(x.d.code)}<div class="sn">${SSD.fmtIn(x.d.overnight+x.d.liftSnow)}"</div><div class="sm">new by 4 PM · ${Math.round(x.d.hi)}°/${Math.round(x.d.lo)}°</div><span class="wr s${w[1]}">Wind ${E(w[0].toLowerCase())}</span>${(()=>{const cx=SSD.crowdFor(x.r,x.d.date);return cx?`<span class="wr ${cx.cls}">Crowds ${E(cx.label.toLowerCase())}</span>`:''})()}</div>`}).join('');
  // drive
  const drv=[];const o=st.o;const dr=DRIVE[o]&&DRIVE[o][R.id];
  const travelDay=st.leaveNight?addD(from,-1):(o==='there'?null:from<=D.date?from:D.date);
@@ -914,6 +980,7 @@ function build(){
  if(st.c==='kids')mt.push([D.lo<15?'warn':'',`Kids: the base low is ${Math.round(D.lo)}°. ${D.lo<15?'Plan warm-up laps at the lodge and keep hand warmers in pockets.':'Comfortable temperatures for little ones.'} ${W[1]>=2?'Lower-mountain wind will still bite on the lifts, so pack face coverage.':''}`]);
  if(st.c==='beginner')mt.push(['',`Beginners: book lessons early on busy days. ${W[1]>=2?'Wind days are actually fine for the learning area, which is low and sheltered.':'The learning terrain will be in good shape.'}`]);
  const S=SSD.S;if(D.date===T&&S.mtn){const parts=SSD.liftParts(R);if(parts.length){const tx=parts.map(([lab,m])=>{const k=SSD.liftCount(m);return `${E(lab)} ${k.open}/${k.total} open`}).join(' · ');mt.push(['',`Lift status now: ${tx}.`])}}
+ const crB=SSD.crowdFor(R,D.date);if(crB)mt.push([crB.lv>=3?'bad':crB.lv>=2?'warn':'good',`Crowds: <b>${E(crB.label)}</b>${crB.hol?' ('+E(crB.hol)+')':''}. ${crB.lv>=3?'Arrive 45+ minutes before opening and have a parking backup.':crB.lv>=2?'Get there 30 minutes before opening.':'Lines should be easy.'}`]);
  const al=(S.alerts[R.id]||[]).map(a=>a.event).filter(Boolean);if(al.length)mt.unshift(['bad',`Active NWS alert: <b>${E([...new Set(al)].join(', '))}</b>.`]);
  // runner up
  let alt='';if(multiR){const ru=[...rows].sort((a,b)=>b.sc-a.sc).find(x=>x.r!==R);if(ru)alt=`<p style="margin-top:8px;font-size:14px;color:var(--dim)">Runner-up: ${E(ru.r.name)} on ${E(dshort(ru.d.date))} (${SSD.fmtIn(ru.d.overnight+ru.d.liftSnow)}" new, wind ${E(SSD.windRisk(ru.d.gust)[0].toLowerCase())}).</p>`}
