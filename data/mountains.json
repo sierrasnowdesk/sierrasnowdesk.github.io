@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T22:16:25.122Z",
+ "updated": "2026-12-23T22:56:08.394Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -285,7 +285,7 @@
     39
    ],
    "trails": [
-    143,
+    142,
     296
    ],
    "acres": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,7 +706,7 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-23T10:17:11-0800",
+   "updated": "2026-12-23T14:17:29-0800",
    "text": "Wednesday, December 23, 2026 10:15 AM – The storm has moved out, and now the sun gets its turn over a freshly covered mountain. It's clear skies and a light breeze, with a cold morning giving way to a comfortable afternoon. 24 lifts are spinning today, conditions permitting. The new snow is soft and fun, and the groomers are smooth. There are still plenty powder stashes to be found around the mountain. Give yourself extra time getting up the hill. If you don't want to drive, take the Village Gondola or one of the free public busses to the straight to the lifts.\n\nConditions and Visibility: Sunshine stays with us all day, with a light breeze from the north. It starts cold, so layer up and bring a neck gaiter, then temperatures turn mild by the afternoon. Visibility is excellent, so grab a bright-light lens. Another storm cycle is forecast to move into the area starting Christmas Day. Follow along on our Storm Tracker.\n\nLift Status: 24 lifts are operating today, conditions permitting.\n\nEvents: Sunset Snowshoe Tour: today, 3:15 to 5 PM. Snowshoe into the Mammoth Lakes Basin with a small guided group for an alpine sunset.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells a wide berth. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are still snowy and icy following the latest storm, so drive with caution. Check our Road Conditions page for the latest status.",
    "conditions": "Fresh Powder",
    "base": "30 - 44",
@@ -721,7 +721,7 @@
     181
    ],
    "acres": [
-    "3160",
+    "3348",
     "3500"
    ],
    "groomed": 67,
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1155,7 +1155,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "12 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T22:16:25.122Z",
+  "fetched": "2026-12-23T22:56:08.394Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
