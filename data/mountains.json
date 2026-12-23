@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T11:23:34.699Z",
+ "updated": "2026-12-23T12:05:02.985Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T11:23:34.699Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-23T12:05:02.985Z",
+  "liftsError": "HTTP 403"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T11:23:34.699Z",
+  "fetched": "2026-12-23T12:05:02.985Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
