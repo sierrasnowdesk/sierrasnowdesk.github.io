@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T14:43:49.064Z",
+ "updated": "2026-12-23T15:31:29.171Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,12 +274,12 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-22T06:44:38-0800",
-   "text": "December 22, 2026 | 6:33 AM\n\nAnother refresh overnight has brought 2\" of new snow to 8,000' and 7\" in the last 24 hours, bringing our season snowfall total at 8,000' to 105\".\n\nToday will be a cold one, with a high near 19°F, northerly winds around 10 mph, and gusts up to 15 mph.\n\n24 lifts are scheduled to operate today, serving 129 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Get out early enjoy those pow turns. The cold temps should preserve the new snow quality keeping it light and fluffy.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nEnjoy the pow day!\n\n- Dom",
+   "updated": "2026-12-23T07:12:12-0800",
+   "text": "December 23, 2026 | 6:54 AM\n\nToday will be mild, starting cold in the morning and warming up throughout the day. Mostly sunny day with a high near 33º and calm wind. Should be a beautiful bluebird day before the Christmas storm rolls in tomorrow evening.\n\n24 lifts are scheduled to operate today, serving 129 open trails across Palisades and Alpine.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The Holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nEnjoy the sunshine!\n\n- Atticus",
    "conditions": "Powder, Machine Groomed",
-   "base": "31 - 40",
+   "base": "32 - 40",
    "season": "105",
-   "storm": "17",
+   "storm": "0",
    "lifts": [
     24,
     39
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,14 +1228,14 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
     "area": "Lookout Mountain",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1254,8 +1254,8 @@
     "name": "Comstock Express",
     "area": "Mt. Pluto",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1264,8 +1264,8 @@
     "name": "Rendezvous Triple",
     "area": "Mt. Pluto",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:30"
@@ -1274,8 +1274,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1284,8 +1284,8 @@
     "name": "Arrow Express",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1294,8 +1294,8 @@
     "name": "Tahoe Zephyr Express",
     "area": "Northwest Territory",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1304,8 +1304,8 @@
     "name": "The Big Easy Quad",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:30"
@@ -1334,8 +1334,8 @@
     "name": "Jeffrey Pines Carpet",
     "area": "Northwest Territory",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1354,8 +1354,8 @@
     "name": "Sugar Pine Carpet",
     "area": "Northwest Territory",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1364,8 +1364,8 @@
     "name": "Vista Express",
     "area": "Terrain Parks",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1374,8 +1374,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1384,31 +1384,31 @@
     "name": "Promised Land Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
-    "hours": "12:30–15:00"
+    "hours": null
    },
    {
     "name": "Big Springs Express Gondola",
     "area": "Village at Northstar",
     "type": "gondola",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
-    "hours": "08:30–11:00"
+    "hours": null
    },
    {
     "name": "The Spruces Carpet",
@@ -1433,7 +1433,7 @@
     19
    ],
    "trails": [
-    76,
+    77,
     108
    ],
    "groomed": 31,
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1585,10 +1585,10 @@
     12
    ],
    "trails": [
-    110,
-    111
+    109,
+    110
    ],
-   "groomed": 31,
+   "groomed": 34,
    "alert": null,
    "greens": [
     11,
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T14:43:49.064Z",
+  "fetched": "2026-12-23T15:31:29.171Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
