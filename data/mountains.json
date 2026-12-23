@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T03:23:36.817Z",
+ "updated": "2026-12-23T04:19:39.598Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1274,8 +1274,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1408,7 +1408,7 @@
     "raw": "Closed",
     "updated": null,
     "wait": null,
-    "hours": null
+    "hours": "08:30–11:00"
    },
    {
     "name": "The Spruces Carpet",
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    1,
+    0,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T03:23:36.817Z",
+  "fetched": "2026-12-23T04:19:39.598Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
