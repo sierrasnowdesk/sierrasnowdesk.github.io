@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T20:15:32.341Z",
+ "updated": "2026-12-23T20:57:36.562Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -281,7 +281,7 @@
    "season": "105",
    "storm": "0",
    "lifts": [
-    25,
+    24,
     39
    ],
    "trails": [
@@ -298,15 +298,15 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
     "area": "Summit Peak",
     "type": "Double",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-23T10:53:30-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-23T13:15:41-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Mechanical Hold",
-    "updated": "2026-12-23T10:01:35-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-23T13:15:43-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1085,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1155,7 +1155,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1408,7 +1408,7 @@
     "raw": "Closed",
     "updated": null,
     "wait": null,
-    "hours": "08:30–11:45"
+    "hours": null
    },
    {
     "name": "The Spruces Carpet",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1469,7 +1469,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1479,7 +1479,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T20:15:32.341Z",
+  "fetched": "2026-12-23T20:57:36.562Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
