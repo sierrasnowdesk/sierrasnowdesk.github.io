@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T13:56:15.622Z",
+ "updated": "2026-12-23T14:43:49.064Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-22T10:06:33-0800",
-   "text": "Tuesday, December 22, 2026 10:00AM – After 7-12 inches in the last 24 hours and a storm total of 12-22 inches, a bluebird day and fresh tracks are on deck today. 20 lifts are currently spinning and our teams are working to assess conditions on the upper mountain. 24 lifts are on the schedule today, conditions permitting. Light, dry powder is waiting with cold temps today, so bundle up before heading out. Holiday week is here, give yourself extra time getting up the hill and drive safely on you way to the mountain. Consider taking the Village Gondola or one of the free public buses and skip the driving all together.\n\nConditions and Visibility: Clear skies and full sunshine all day, with cold temperatures, a light north breeze down low and a little breezy up top. Visibility is excellent, so grab a bright-light lens, and bundle up in warm layers and a neck gaiter for the chilly start. Another storm cycle is forecast to move into the area starting Thursday night. Follow along on our Storm Tracker.\n\nLift Status: 20 Lifts are currently spinning with 24 lifts on the docket today, conditions permitting.\n\nEvents: Full Moon Snowshoe Tour: tonight, 6:15 to 8 PM at Tamarack Cross-Country Ski Center.\n\nSunset Snowshoe Tours: Wednesday, Thursday and Saturday from 3:15 to 5 PM, and Sunday from 3:45 to 5:30 PM.\n\nSafety: Be aware of deep snow, avoid tree wells, and always ride with a buddy. Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells a wide berth. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-23T06:06:32-0800",
+   "text": "Wednesday, December 23, 2026 6:00 AM – The storm has moved out, and now the sun gets its turn over a freshly covered mountain. Expect clear skies and a light breeze, with a cold morning giving way to a comfortable afternoon. 24 lifts are set to run today, conditions permitting. The new snow is soft and fun, and the groomers are smooth. There are still plenty powder stashes to be found around the mountain. Arrive early and give yourself extra time getting up the hill. If you don't want to drive, take the Village Gondola or one of the free public busses to the straight to the lifts.\n\nConditions and Visibility: Sunshine stays with us all day, with a light breeze from the north. It starts cold, so layer up and bring a neck gaiter, then temperatures turn mild by the afternoon. Visibility is excellent, so grab a bright-light lens. Another storm cycle is forecast to move into the area starting Christmas Day. Follow along on our Storm Tracker.\n\nLift Status: 24 lifts are set to run today, conditions permitting.\n\nEvents: Sunset Snowshoe Tour: today, 3:15 to 5 PM. Snowshoe into the Mammoth Lakes Basin with a small guided group for an alpine sunset.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells a wide berth. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are still snowy and icy following the latest storm, so drive with caution. Check our Road Conditions page for the latest status.",
    "conditions": "Fresh Powder",
    "base": "30 - 44",
    "season": "81",
@@ -725,12 +725,12 @@
     "3500"
    ],
    "groomed": 67,
-   "alert": "<div>7-12\" in the last 24 hours.</div>"
+   "alert": null
   }
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "J1",
@@ -812,8 +812,8 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-22T07:27:14-0800",
-   "text": "Tuesday, December 22nd, 2026, 7:30AM\n\nWe have a brisk bluebird today after yesterday's weather cleared out. Bundel up with highs expected to be in the upper teens today and NWN winds around 5mph but gusts can be up to 20mph. We received an additional 2\" in the last 24 hours bringing this last storm total to 10\" at the Chalet with some more on top. There're still pockets of fresh snow stashed around the mountain, so grab a buddy and look out for some leftovers. If you are riding in the trees, be mindful that this fresh snow fell on top of some thin coverage so ride with caution. Fingers crossed for more storms to come later this week!\n\nSAFTY MESSAGE- Early season obstacles do exist on hill so stay on marked trails and respect posted signage.\n\nStay safe and do your snow dance!",
+   "updated": "2026-12-23T06:34:45-0800",
+   "text": "Wednesday, December 23rd, 2026, 6:30AM\n\nYet another bluebird day here at June Mountain. Expect a high of 30 degrees, sunny skies, and much calmer winds compared to the past few days, around 5mph. Today's specials include cold corduroy, packed powder, and sneaky stashes still of fresh snow!  So, grab a buddy and look out for some leftovers. All lifts are expected, wind and weather permitting. 28/38 trails are OPEN, with 19/38 groomed. Was fresh snow on your Christmas list? If so, keep those snow dances going and fingers crossed for more storms to come later this week!\n\nSAFTY MESSAGE- Early season obstacles do exist on hill so stay on marked trails and respect posted signage. If you are riding in the trees, be mindful that this fresh snow fell on top of some thin coverage so ride with caution.\n\nStay safe and do your snow dance!",
    "conditions": "Packed Powder",
    "base": "29",
    "season": "43",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1436,7 +1436,7 @@
     76,
     108
    ],
-   "groomed": 38,
+   "groomed": 31,
    "alert": null,
    "greens": [
     10,
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-23T13:56:15.622Z",
+  "fetched": "2026-12-23T14:43:49.064Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
