@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T23:14:14.356Z",
+ "updated": "2026-12-24T23:51:01.163Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -118,9 +118,9 @@
     "name": "Funitel",
     "area": "Emigrant Peak",
     "type": "Funitel",
-    "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-24T11:20:24-0700",
+    "status": "closed",
+    "raw": "Download Only",
+    "updated": "2026-12-24T16:19:06-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -229,8 +229,8 @@
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-24T09:39:23-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-24T16:19:25-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -281,7 +281,7 @@
    "season": "105",
    "storm": "0",
    "lifts": [
-    15,
+    14,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -490,9 +490,9 @@
     "name": "High 5 Express",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Mechanical Hold",
-    "updated": "2026-12-24T14:09:54-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-24T16:37:04-0700",
     "wait": null,
     "hours": null
    },
@@ -530,9 +530,9 @@
     "name": "Cloud Nine Express 9",
     "area": "Eagle Lodge",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-24T15:00:29-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-24T16:37:08-0700",
     "wait": null,
     "hours": null
    },
@@ -580,9 +580,9 @@
     "name": "Chair 14",
     "area": "Main Lodge",
     "type": "Double",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-24T09:55:24-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-24T16:36:59-0700",
     "wait": null,
     "hours": null
    },
@@ -651,8 +651,8 @@
     "area": "Main Lodge",
     "type": "Triple Chair",
     "status": "closed",
-    "raw": "Experts Only",
-    "updated": "2026-12-24T13:38:13-0700",
+    "raw": "Closed",
+    "updated": "2026-12-24T16:36:55-0700",
     "wait": null,
     "hours": null
    },
@@ -681,8 +681,8 @@
     "area": "Main Lodge",
     "type": "Gondola",
     "status": "closed",
-    "raw": "Experts Only",
-    "updated": "2026-12-24T13:38:11-0700",
+    "raw": "Closed",
+    "updated": "2026-12-24T16:36:57-0700",
     "wait": null,
     "hours": null
    },
@@ -713,7 +713,7 @@
    "season": "81",
    "storm": "0",
    "lifts": [
-    24,
+    19,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": "16 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1122,8 +1122,8 @@
     "name": "Mott",
     "area": "Nevada",
     "type": "double",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:00"
@@ -1207,11 +1207,11 @@
    "season": null,
    "storm": null,
    "lifts": [
-    15,
+    14,
     27
    ],
    "trails": [
-    87,
+    85,
     113
    ],
    "groomed": 27,
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1264,8 +1264,8 @@
     "name": "Rendezvous Triple",
     "area": "Mt. Pluto",
     "type": "triple",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:30"
@@ -1374,8 +1374,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    13,
+    11,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1466,18 +1466,18 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": null,
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1581,7 +1581,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    11,
+    9,
     12
    ],
    "trails": [
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-24T23:14:14.356Z",
+  "fetched": "2026-12-24T23:51:01.163Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1662,15 +1662,15 @@
    },
    {
     "name": "Gondola",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "hours": "8:00am - 3:00pm daily",
     "updated": null
    },
    {
     "name": "Crow's Peak",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "hours": "9:00am - 3:00pm daily",
     "updated": null
    }
