@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T01:00:34.841Z",
+ "updated": "2026-12-24T02:04:55.098Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-23T17:32:56-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-23T18:04:05-0700",
     "wait": null,
     "hours": null
    }
@@ -713,7 +713,7 @@
    "season": "81",
    "storm": "0",
    "lifts": [
-    1,
+    0,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-24T01:00:34.841Z",
+  "fetched": "2026-12-24T02:04:55.098Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
