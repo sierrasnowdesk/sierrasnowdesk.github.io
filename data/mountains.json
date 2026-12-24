@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T15:26:27.531Z",
+ "updated": "2026-12-24T16:15:42.820Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,14 +274,14 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-24T06:11:32-0800",
-   "text": "December 24, 2026 | 6:05 AM\n\nMerry Christmas!\n\nBreezy day, with partly sunny skies and a high near 33º. Southwest winds increasing throughout the day, 15-25 mph with gusts as high as 40 mph. Expect it to be chilly today.\n\nIf you asked for snow for Christmas, you may get your wish. Santa may be bringing a storm with him, as forecasts have snowfall beginning tonight.\n\n2 lifts are scheduled to operate today, serving 125 open trails across Palisades and Alpine. Headwall and Scott Chair are on the schedule today, though winds may impact operations across the mountain.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nHappy holidays!\n\n- Atticus",
+   "updated": "2026-12-24T07:52:00-0800",
+   "text": "December 24, 2026 | 6:05 AM\n\nMerry Christmas!\n\nBreezy day, with partly sunny skies and a high near 33º. Southwest winds increasing throughout the day, 15-25 mph with gusts as high as 40 mph. Expect it to be chilly today.\n\nIf you asked for snow for Christmas, you may get your wish. Santa may be bringing a storm with him, as forecasts have snowfall beginning tonight.\n\n2 lifts are scheduled to operate today, serving 125 open trails across Palisades and Alpine. Headwall and Kangaroo are on the schedule today, though winds may impact operations across the mountain.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nHappy holidays!\n\n- Atticus",
    "conditions": "Machine Groomed Packed Powder",
    "base": "31 - 40",
    "season": "105",
    "storm": "0",
    "lifts": [
-    21,
+    22,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -374,9 +374,9 @@
     "name": "Scott",
     "area": "Scott/Lakeview Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-23T17:39:19-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-24T08:50:59-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-23T18:04:05-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-24T08:46:36-0700",
     "wait": null,
     "hours": null
    }
@@ -713,7 +713,7 @@
    "season": "81",
    "storm": "0",
    "lifts": [
-    0,
+    1,
     25
    ],
    "trails": [
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-24T09:00:03-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-23T17:08:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-24T08:29:30-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -812,14 +812,14 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-24T06:22:47-0800",
-   "text": "Thursday, December 24th, 2026, 6:30AM\n\nMerry Christmas Eve everyone! Today will be partly cloudy with a high of 30 degrees. Winds will pick up gradually throughout the day, with gusts up to 25mph. Groomers are ready to be teared up and there's still plenty sneaky stashes of fresh snow out there! All lifts are expected, wind and weather permitting. Bucky's trail will be closed today. Was fresh snow on your Christmas list? If so, keep those snow dances going as a storm could be rolling in tonight!\n\nCanyon Trail is OPEN; Face Runs are still CLOSED.\n\nSAFTY MESSAGE- Early season obstacles do exist on hill so stay on marked trails and respect posted signage. If you are riding in the trees, be mindful that this fresh snow fell on top of some thin coverage so ride with caution.\n\nStay safe and do your snow dance!",
+   "updated": "2026-12-24T07:56:44-0800",
+   "text": "Thursday, December 24th, 2026, 6:30AM\n\nMerry Christmas Eve everyone! Today will be partly cloudy with a high of 30 degrees. Winds will pick up gradually throughout the day, with gusts up to 25mph. Groomers are ready to be teared up and there's still plenty sneaky stashes of fresh snow out there! All lifts are expected, wind and weather permitting. Was fresh snow on your Christmas list? If so, keep those snow dances going as a storm could be rolling in tonight!\n\nBucky's Playground will be CLOSED today for maintenance\n\nCanyon Trail is OPEN; Face Runs are still CLOSED\n\nSAFTY MESSAGE- Early season obstacles do exist on hill so stay on marked trails and respect posted signage. If you are riding in the trees, be mindful that this fresh snow fell on top of some thin coverage so ride with caution.\n\nStay safe and do your snow dance!",
    "conditions": "Machine Groomed",
    "base": "29",
    "season": "43",
    "storm": "0",
    "lifts": [
-    0,
+    1,
     7
    ],
    "trails": [
@@ -830,13 +830,13 @@
     "1200",
     "1500"
    ],
-   "groomed": 19,
+   "groomed": 23,
    "alert": null
   }
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1274,8 +1274,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "12 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    0,
+    1,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-24T15:26:27.531Z",
+  "fetched": "2026-12-24T16:15:42.820Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
