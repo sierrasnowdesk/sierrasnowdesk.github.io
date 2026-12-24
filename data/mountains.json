@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T19:18:26.514Z",
+ "updated": "2026-12-24T19:58:17.492Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -29,8 +29,8 @@
     "area": "High Camp",
     "type": "Triple Chair",
     "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-24T10:40:25-0700",
+    "raw": "Wind Hold",
+    "updated": "2026-12-24T12:27:07-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -129,8 +129,8 @@
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Windy Conditions",
-    "updated": "2026-12-24T11:06:11-0700",
+    "raw": "Wind Hold",
+    "updated": "2026-12-24T12:38:04-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -274,7 +274,7 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-24T10:47:23-0800",
+   "updated": "2026-12-24T11:23:18-0800",
    "text": "December 24, 2026 | 6:05 AM\n\nMerry Christmas!\n\nBreezy day, with partly sunny skies and a high near 33º. Southwest winds increasing throughout the day, 15-25 mph with gusts as high as 40 mph. Expect it to be chilly today.\n\nIf you asked for snow for Christmas, you may get your wish. Santa may be bringing a storm with him, as forecasts have snowfall beginning tonight.\n\n2 lifts are scheduled to operate today, serving 125 open trails across Palisades and Alpine. Headwall and Kangaroo are on the schedule today, though winds may impact operations across the mountain.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nHappy holidays!\n\n- Atticus",
    "conditions": "Machine Groomed Packed Powder",
    "base": "31 - 40",
@@ -285,7 +285,7 @@
     39
    ],
    "trails": [
-    107,
+    116,
     296
    ],
    "acres": [
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 33,
-   "alert": "<div>RESORT ALERT: Base To Base Gondola is wind hold. Lift operations are also being impacted by high winds.<br><br>Shuttles will be running between the base areas on the :20 and :50 of every hour starting at 10:20am.<br><br></div><div><br></div><div><strong>Palisades Tahoe Shuttle: </strong>( 8:50am -4:20pm )<br><br></div><div>Leaves Alpine at (X:20 and X:50) of every hour<br><br></div><div>Leaves Palisades at (X:20 and X:50) of every hour<br><br></div>"
+   "alert": "<div>RESORT ALERT: Base To Base Gondola is wind hold. Lift operations across both mountains are being impacted by high winds.<br><br>Shuttles will be running between the base areas on the :20 and :50 of every hour starting at 10:20am.<br><br></div><div><br></div><div><strong>Palisades Tahoe Shuttle: </strong>( 8:50am -4:20pm )<br><br></div><div>Leaves Alpine at (X:20 and X:50) of every hour<br><br></div><div>Leaves Palisades at (X:20 and X:50) of every hour<br><br></div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-23T13:15:43-0700",
+    "status": "hold",
+    "raw": "Windy Conditions",
+    "updated": "2026-12-24T12:51:44-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -530,9 +530,9 @@
     "name": "Cloud Nine Express 9",
     "area": "Eagle Lodge",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-24T09:31:10-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-24T12:37:30-0700",
     "wait": null,
     "hours": null
    },
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "10 min wait",
+    "wait": "14 min wait",
     "hours": null
    },
    {
@@ -965,17 +965,17 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
     "name": "Sky",
     "area": "California",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "12 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1207,7 +1207,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    17,
+    16,
     27
    ],
    "trails": [
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1404,8 +1404,8 @@
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "08:30–11:00"
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    13,
+    14,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "5 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-24T19:18:26.514Z",
+  "fetched": "2026-12-24T19:58:17.492Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
