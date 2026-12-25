@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T23:06:21.416Z",
+ "updated": "2026-12-25T23:38:41.361Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -28,8 +28,8 @@
     "name": "Bailey's Beach",
     "area": "High Camp",
     "type": "Triple Chair",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-24T17:02:46-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
@@ -48,8 +48,8 @@
     "name": "Belmont",
     "area": "High Camp",
     "type": "Double",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-24T17:02:39-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
@@ -138,8 +138,8 @@
     "name": "Granite Chief",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-25T12:45:10-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
@@ -158,8 +158,8 @@
     "name": "High Camp Carpet",
     "area": "High Camp",
     "type": "Magic Carpet",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-24T17:02:33-0700",
     "wait": null,
     "hours": "10:00 AM–3:30 PM"
@@ -218,8 +218,8 @@
     "name": "Shirley Lake Express",
     "area": "Granite Peak",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-25T11:44:20-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
@@ -248,8 +248,8 @@
     "name": "Solitude",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": "2026-12-25T11:44:26-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -480,9 +480,9 @@
     "name": "Roller Coaster Express 4",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Mechanical Hold",
-    "updated": "2026-12-25T12:51:27-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-25T16:23:42-0700",
     "wait": null,
     "hours": null
    },
@@ -680,9 +680,9 @@
     "name": "Panorama Upper",
     "area": "Main Lodge",
     "type": "Gondola",
-    "status": "hold",
-    "raw": "Weather Hold",
-    "updated": "2026-12-25T09:02:08-0700",
+    "status": "closed",
+    "raw": "Foot Passengers Only",
+    "updated": "2026-12-25T16:22:28-0700",
     "wait": null,
     "hours": null
    },
@@ -706,9 +706,9 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-25T10:41:01-0800",
-   "text": "Friday, December 25, 2026 10:40 AM – Snow is falling on Christmas morning, and there's no better place to unwrap a few laps with family and friends. Expect snow showers and a breeze up top this morning before skies clear to sunshine this afternoon, with crisp temperatures all day. 20 lifts are spinning, conditions permitting. Light snow is freshening up the groomers, and soft snow still hides out in protected terrain. Lower-mountain laps off Roller Coaster Express (4) are a great call while the snow and wind settle. It's a holiday weekend, so give yourself extra time getting up the hill.\n\nConditions and Visibility: Snow showers and a breeze up top this morning give way to clearing skies and sunshine by the afternoon. It's a crisp day, and the wind will make it feel colder on the upper mountain, so layer up and pack a neck gaiter. Flat light is likely under the morning snow, so start with a low-light lens and keep a brighter one handy for the afternoon. Another round of snow is forecast to move into the area tomorrow. Follow along on our Storm Tracker.\n\nLift Status: 20 lifts are spinning, conditions permitting.\n\nEvents: Sunset Snowshoe Tour: Saturday, December 26 (3:15 to 5 PM) and Sunday, December 27 (3:45 to 5:30 PM). Snowshoe into the Mammoth Lakes Basin with a small guided group for an alpine sunset.\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM to 4:30 PM. A friendly on-hill rail competition open to USASA members of all ages and abilities\n\nWoolly's After Hours: Tuesday, December 29, 4 to 6 PM. Two extra hours of unlimited Mountain Coaster rides at Woolly's Adventure Summit.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells a wide berth. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
-   "conditions": "Machine Groomed",
+   "updated": "2026-12-25T15:18:49-0800",
+   "text": "Friday, December 25, 2026 3:15 PM – The wind is still blowing this afternoon, but the snow has tapered off and the wind buff is skiing really nicely. There are good laps to be had all across the mountain, so get out and enjoy those soft turns! Looking ahead, lifts are scheduled to start spinning at 8:30 AM tomorrow, conditions permitting.\n\nConditions and Visibility: Windy conditions continue across the mountain this afternoon, but the snow has moved out and the wind buff is skiing really nicely. There are good laps to be had all across the mountain, with plenty of soft turns to enjoy. Keep those layers handy, especially up top, where the wind is making it feel colder. Another round of snow is in the forecast for tomorrow, so keep an eye on our Storm Tracker for the latest updates.\n\nLift Status: 20 lifts are spinning, conditions permitting. Roller Coaster Express (4) is on a maintenance hold. Lifts are scheduled to start spinning at 8:30 AM tomorrow, conditions permitting.\n\nEvents: Sunset Snowshoe Tour: Saturday, December 26 (3:15 to 5 PM) and Sunday, December 27 (3:45 to 5:30 PM). Snowshoe into the Mammoth Lakes Basin with a small guided group for an alpine sunset.\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM to 4:30 PM. A friendly on-hill rail competition open to USASA members of all ages and abilities\n\nWoolly's After Hours: Tuesday, December 29, 4 to 6 PM. Two extra hours of unlimited Mountain Coaster rides at Woolly's Adventure Summit.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells a wide berth. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "conditions": "Fresh Powder",
    "base": "30 - 44",
    "season": "81",
    "storm": "0",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "10 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -975,7 +975,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1122,8 +1122,8 @@
     "name": "Mott",
     "area": "Nevada",
     "type": "double",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:00"
@@ -1155,7 +1155,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "12 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1207,7 +1207,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    23,
+    22,
     27
    ],
    "trails": [
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1264,8 +1264,8 @@
     "name": "Rendezvous Triple",
     "area": "Mt. Pluto",
     "type": "triple",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:30"
@@ -1374,8 +1374,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    13,
+    11,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1466,20 +1466,20 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": null,
     "hours": null
    },
    {
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1581,14 +1581,14 @@
    "season": null,
    "storm": null,
    "lifts": [
-    12,
+    10,
     12
    ],
    "trails": [
     108,
     110
    ],
-   "groomed": 25,
+   "groomed": 29,
    "alert": null,
    "greens": [
     11,
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-25T23:06:21.416Z",
+  "fetched": "2026-12-25T23:38:41.361Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1662,15 +1662,15 @@
    },
    {
     "name": "Gondola",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "hours": "8:00am - 3:00pm daily",
     "updated": null
    },
    {
     "name": "Crow's Peak",
-    "status": "open",
-    "raw": "Open",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "hours": "9:00am - 3:00pm daily",
     "updated": null
    }
