@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T18:44:24.146Z",
+ "updated": "2026-12-25T19:29:22.923Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -148,9 +148,9 @@
     "name": "Headwall Express",
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-25T10:59:07-0700",
+    "status": "hold",
+    "raw": "Mechanical Hold",
+    "updated": "2026-12-25T12:13:38-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -248,9 +248,9 @@
     "name": "Solitude",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2026-12-25T10:33:02-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-25T11:44:26-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -274,18 +274,18 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-25T10:42:29-0800",
+   "updated": "2026-12-25T11:11:51-0800",
    "text": "December 25, 2026 | 6:35 AM\n\nMerry Christmas! Santa delivered fresh snow overnight, and we have a little Christmas miracle to go with it: KT-22 is scheduled to open today!\n\nCold air kept it on the lighter, drier side, so expect soft turns this morning. Snow showers wrap up this morning, giving way to mostly sunny skies. Ridgetop gusts topped 100 mph overnight, but winds are easing as the storm clears out. The high will be near 30°F around 7,400 feet. West winds of 15 to 20 mph, with gusts up to 40 mph, drop to 5 to 10 mph this afternoon. It will feel much colder up high, so bundle up.\n\nOperations: Across Palisades and Alpine, 26 lifts are on today's schedule, and we may see weather impacts. Lift delays are possible this morning while ski patrol completes avalanche mitigation, so check lift status before you head up.\n\nLooking Ahead: Today is the warm-up act. A Winter Storm Warning runs from 4 AM to 10 PM Saturday, with 12 to 21 inches of heavier, wetter snow possible on the upper mountain. Gusts up to 65 mph will likely bring wind holds. Plan for slow, snowy roads on Saturday.  Sunday brings a bluebird break between storms.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nHappy holidays! :)\n\n- Julietta",
    "conditions": "Machine Groomed Packed Powder",
    "base": "29 - 32",
    "season": "110",
    "storm": "5",
    "lifts": [
-    25,
+    27,
     39
    ],
    "trails": [
-    138,
+    143,
     296
    ],
    "acres": [
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 34,
-   "alert": "<div><br></div><div><br><br></div>"
+   "alert": "<div><strong>On Hold: </strong>Granite Chief and Headwall<br><br></div><div><br></div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "14 min wait",
+    "wait": "10 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1055,7 +1055,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1085,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1155,7 +1155,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1192,8 +1192,8 @@
     "name": "Red Fir",
     "area": "Top of Gondola",
     "type": "tow",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1207,14 +1207,14 @@
    "season": null,
    "storm": null,
    "lifts": [
-    22,
+    23,
     27
    ],
    "trails": [
     85,
     113
    ],
-   "groomed": 28,
+   "groomed": 29,
    "alert": null,
    "greens": [
     14,
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,15 +1397,15 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "3 min wait",
     "hours": "08:30–16:00"
    },
    {
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "08:30–11:00"
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    14,
+    13,
     19
    ],
    "trails": [
@@ -1450,14 +1450,14 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
     "area": "Backside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1466,8 +1466,8 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1476,8 +1476,8 @@
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1581,7 +1581,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    9,
+    12,
     12
    ],
    "trails": [
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-25T18:44:24.146Z",
+  "fetched": "2026-12-25T19:29:22.923Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
