@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T14:32:05.134Z",
+ "updated": "2026-12-25T15:22:02.237Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,12 +274,12 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-24T16:12:12-0800",
-   "text": "December 24, 2026 | 6:05 AM\n\nMerry Christmas!\n\nBreezy day, with partly sunny skies and a high near 33º. Southwest winds increasing throughout the day, 15-25 mph with gusts as high as 40 mph. Expect it to be chilly today.\n\nIf you asked for snow for Christmas, you may get your wish. Santa may be bringing a storm with him, as forecasts have snowfall beginning tonight.\n\n21 lifts are scheduled to operate today, serving 125 open trails across Palisades and Alpine. Headwall and Kangaroo are on the schedule today, though winds may impact operations across the mountain.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first. Daytime snowmaking is also in progress, so please stay alert around active snowmaking equipment.\n\nHappy holidays!\n\n- Atticus",
+   "updated": "2026-12-25T06:47:09-0800",
+   "text": "December 25, 2026 | 6:35 AM\n\nMerry Christmas! Santa delivered fresh snow overnight, and we have a little Christmas miracle to go with it: KT-22 is scheduled to open today!\n\nOpenSnow estimates 3 to 4 inches of new snow from base to summit in the 24 hours ending at 6 AM. Cold air kept it on the lighter, drier side, so expect soft turns this morning. Snow showers taper off through midday and could add another inch or two, with some clearing this afternoon. The wind has been steady with gusts near 100mph overnight. The winds are forecast to taper off throughout the morning as the storm clears out. The high will be near 30°F around 7,400 feet. West winds of 15 to 25 mph, with gusts up to 40 mph, ease this afternoon. It will feel much colder up high, so bundle up.\n\nOperations: Across Palisades and Alpine, 26 lifts are on today's schedule, and seven of them may see weather impacts. Headwall is on a wind closure. Lift delays are possible this morning while ski patrol completes avalanche mitigation, so check lift status before you head up.\n\nLooking Ahead: Today is the warm-up act. A Winter Storm Warning runs from 4 AM to 10 PM Saturday, with 12 to 21 inches of heavier, wetter snow possible on the upper mountain. Gusts up to 65 mph will likely bring wind holds. Plan for slow, snowy roads on Saturday. Sunday brings a sunny break.\n\nToday’s Mountain Tip: Carpool, take public transit, and plan your travel. Get here early and leave early or get here late and leave later. Sitting down for dinner in The Village is always a great option. The holidays are in full swing, so leaving with the crowd when the mountain closes could mean significant wait times.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nHappy holidays! :)\n\n- Julietta",
    "conditions": "Machine Groomed Packed Powder",
-   "base": "31 - 40",
-   "season": "105",
-   "storm": "0",
+   "base": "29 - 32",
+   "season": "111",
+   "storm": "6",
    "lifts": [
     19,
     39
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 33,
-   "alert": "<div>The Christmas Eve storm is expected to bring fresh snow overnight, with a few lingering snow showers Friday morning before skies are expected to clear in the afternoon. And a little Christmas miracle: KT-22 is scheduled to open!<br><br>Lift delays are possible Christmas morning while ski patrol completes avalanche mitigation. With fresh snow, please keep Deep Snow Safety in mind: ski with a partner, keep them in sight, avoid tree wells, and if you fall, aim feet first.<br><br></div>"
+   "alert": null
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,14 +926,14 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "The Tram",
     "area": "California",
     "type": "tram",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -942,8 +942,8 @@
     "name": "Canyon",
     "area": "California",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -952,8 +952,8 @@
     "name": "Gunbarrel",
     "area": "California",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -962,8 +962,8 @@
     "name": "Powderbowl",
     "area": "California",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -972,8 +972,8 @@
     "name": "Sky",
     "area": "California",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -982,8 +982,8 @@
     "name": "First Ride",
     "area": "California",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -992,8 +992,8 @@
     "name": "Groove",
     "area": "California",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1002,8 +1002,8 @@
     "name": "Patsy's",
     "area": "California",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1022,8 +1022,8 @@
     "name": "Enchanted Forest",
     "area": "California",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1032,8 +1032,8 @@
     "name": "The Meadow Carpet",
     "area": "California",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1052,8 +1052,8 @@
     "name": "Comet",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1062,8 +1062,8 @@
     "name": "Dipper",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1072,8 +1072,8 @@
     "name": "North Bowl",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1082,8 +1082,8 @@
     "name": "Olympic",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1092,8 +1092,8 @@
     "name": "Stagecoach",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1102,8 +1102,8 @@
     "name": "Boulder",
     "area": "Nevada",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1122,8 +1122,8 @@
     "name": "Mott",
     "area": "Nevada",
     "type": "double",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:00"
@@ -1142,8 +1142,8 @@
     "name": "Gondola",
     "area": "Top of Gondola",
     "type": "gondola",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1152,8 +1152,8 @@
     "name": "Tamarack",
     "area": "Top of Gondola",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1162,8 +1162,8 @@
     "name": "Big Easy",
     "area": "Top of Gondola",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1172,8 +1172,8 @@
     "name": "Bear Cave",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1182,8 +1182,8 @@
     "name": "Tube Lift",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1192,8 +1192,8 @@
     "name": "Red Fir",
     "area": "Top of Gondola",
     "type": "tow",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "13 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1436,7 +1436,7 @@
     78,
     107
    ],
-   "groomed": 31,
+   "groomed": 36,
    "alert": null,
    "greens": [
     11,
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-25T14:32:05.134Z",
+  "fetched": "2026-12-25T15:22:02.237Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
