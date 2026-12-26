@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T07:36:53.889Z",
+ "updated": "2026-12-26T08:20:15.858Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -42,7 +42,7 @@
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-25T17:01:58-0700",
     "wait": null,
-    "hours": "8:45 AM–4:00 PM"
+    "hours": "8:30 AM–4:00 PM"
    },
    {
     "name": "Belmont",
@@ -102,7 +102,7 @@
     "raw": "Closed",
     "updated": "2026-12-24T17:01:39-0700",
     "wait": null,
-    "hours": "9:00 AM–4:00 PM"
+    "hours": "9:00 AM–4:00 AM"
    },
    {
     "name": "First Venture",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -318,7 +318,7 @@
     "raw": "Anticipated Weather Impact",
     "updated": "2026-12-25T17:08:26-0700",
     "wait": null,
-    "hours": "8:45 AM–4:00 PM"
+    "hours": "8:30 AM–4:00 PM"
    },
    {
     "name": "Big Carpet",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-26T07:36:53.889Z",
+  "fetched": "2026-12-26T08:20:15.858Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
