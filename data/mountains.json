@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T15:11:44.990Z",
+ "updated": "2026-12-26T15:50:18.273Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -148,9 +148,9 @@
     "name": "Headwall Express",
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:00:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-26T08:47:16-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -258,9 +258,9 @@
     "name": "Wa She Shu",
     "area": "Palisades Peak",
     "type": "High-Speed Quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-24T17:03:42-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-26T08:47:19-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -281,7 +281,7 @@
    "season": "110",
    "storm": "5",
    "lifts": [
-    16,
+    15,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -374,9 +374,9 @@
     "name": "Scott",
     "area": "Scott/Lakeview Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:08:38-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T08:21:26-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -424,9 +424,9 @@
     "name": "Yellow",
     "area": "Summit Peak",
     "type": "Double",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:08:35-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T08:19:07-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-25T18:06:07-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-26T08:48:40-0700",
     "wait": null,
     "hours": null
    }
@@ -713,7 +713,7 @@
    "season": "87",
    "storm": "6",
    "lifts": [
-    0,
+    1,
     25
    ],
    "trails": [
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:05-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-25T17:02:09-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-26T08:30:06-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -830,13 +830,13 @@
     "1200",
     "1500"
    ],
-   "groomed": 23,
+   "groomed": 21,
    "alert": null
   }
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -882,8 +882,8 @@
    },
    {
     "name": "Nob Hill",
-    "status": "open",
-    "raw": "open",
+    "status": "hold",
+    "raw": "on-hold",
     "updated": null
    },
    {
@@ -907,7 +907,7 @@
    {
     "name": "Short Stuff",
     "status": "hold",
-    "raw": "standby",
+    "raw": "on-hold",
     "updated": null
    },
    {
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1274,8 +1274,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    0,
+    1,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1486,8 +1486,8 @@
     "name": "#6 Cornice Express",
     "area": "Frontside",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1506,8 +1506,8 @@
     "name": "#5 Solitude",
     "area": "Frontside",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1516,8 +1516,8 @@
     "name": "#10 The Wall",
     "area": "Frontside",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-26T15:11:44.990Z",
+  "fetched": "2026-12-26T15:50:18.273Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
