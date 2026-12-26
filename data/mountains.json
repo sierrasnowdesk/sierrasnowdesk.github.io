@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T15:50:18.273Z",
+ "updated": "2026-12-26T16:18:50.887Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Aerial Tram",
     "area": "High Camp",
     "type": "Tram",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:28-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:44-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -28,9 +28,9 @@
     "name": "Bailey's Beach",
     "area": "High Camp",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:31-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:46-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -48,9 +48,9 @@
     "name": "Belmont",
     "area": "High Camp",
     "type": "Double",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:34-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:48-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -58,9 +58,9 @@
     "name": "Big Blue Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-25T11:44:06-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:23-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -88,9 +88,9 @@
     "name": "Exhibition",
     "area": "KT Peak",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-24T17:01:34-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-26T09:18:06-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -128,9 +128,9 @@
     "name": "Gold Coast Express",
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-24T17:03:06-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:40-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -138,9 +138,9 @@
     "name": "Granite Chief",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:45-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:55-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -158,9 +158,9 @@
     "name": "High Camp Carpet",
     "area": "High Camp",
     "type": "Magic Carpet",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-24T17:02:33-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:50-0700",
     "wait": null,
     "hours": "10:00 AM–3:30 PM"
    },
@@ -178,9 +178,9 @@
     "name": "Mountain Meadow",
     "area": "High Camp",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:40-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:52-0700",
     "wait": null,
     "hours": "9:00 AM–3:45 PM"
    },
@@ -218,9 +218,9 @@
     "name": "Shirley Lake Express",
     "area": "Granite Peak",
     "type": "High-Speed 6 Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-25T11:44:20-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:57-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -228,9 +228,9 @@
     "name": "Siberia Express",
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-24T17:04:13-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-26T09:17:19-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -248,9 +248,9 @@
     "name": "Solitude",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-25T17:01:51-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-26T09:09:26-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -281,7 +281,7 @@
    "season": "110",
    "storm": "5",
    "lifts": [
-    15,
+    10,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-26T08:30:05-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-26T09:00:07-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -819,7 +819,7 @@
    "season": "43",
    "storm": "0",
    "lifts": [
-    0,
+    1,
     7
    ],
    "trails": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -965,15 +965,15 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
     "name": "Sky",
     "area": "California",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1005,7 +1005,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "14 min wait",
     "hours": null
    },
    {
@@ -1052,8 +1052,8 @@
     "name": "Comet",
     "area": "Nevada",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1062,8 +1062,8 @@
     "name": "Dipper",
     "area": "Nevada",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1142,8 +1142,8 @@
     "name": "Gondola",
     "area": "Top of Gondola",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1152,8 +1152,8 @@
     "name": "Tamarack",
     "area": "Top of Gondola",
     "type": "six",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1162,8 +1162,8 @@
     "name": "Big Easy",
     "area": "Top of Gondola",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1172,8 +1172,8 @@
     "name": "Bear Cave",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1182,8 +1182,8 @@
     "name": "Tube Lift",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1192,8 +1192,8 @@
     "name": "Red Fir",
     "area": "Top of Gondola",
     "type": "tow",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "10 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1526,8 +1526,8 @@
     "name": "#11 The Reut",
     "area": "Frontside",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-26T15:50:18.273Z",
+  "fetched": "2026-12-26T16:18:50.887Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1662,8 +1662,8 @@
    },
    {
     "name": "Gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "hours": "8:00am - 3:00pm daily",
     "updated": null
    },
