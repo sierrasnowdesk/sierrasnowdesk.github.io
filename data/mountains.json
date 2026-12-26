@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T21:24:38.078Z",
+ "updated": "2026-12-26T21:58:21.824Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,7 +274,7 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-26T12:13:18-0800",
+   "updated": "2026-12-26T13:45:57-0800",
    "text": "December 26, 2026 | 6:40 AM\n\nToday's storm is forecast to bring 10 to 16 inches of new snow by this evening, with another 1 to 3 inches possible tonight.\n\nToday's Outlook: Snow picks up this morning and turns heavy at times, with the most intense stretch from late morning through late afternoon. This will be heavier, wetter snow than yesterday. The high will be near 34°F around 7,400 feet. South winds of 25 to 35 mph could gust up to 70 mph, with much stronger gusts possible on the highest ridges. Expect lower visibility and layer up.\n\nOperations: Across Palisades and Alpine, 30 lifts are on today's schedule. Expect modified operations and changing lift availability.  Several lifts, including Shirley Lake, Gold Coast, Siberia, Summit, Scott, the Aerial Tram, and the Base-to-Base Gondola, may see wind holds or closures, so check lift status before you head up and between laps.\n\nTravel & Parking: A Winter Storm Warning is in effect until 10 PM. Expect slow, snowy roads and allow plenty of extra time. Parking reservations are required at both Palisades and Alpine through January 3.\n\nToday's Mountain Tip: Wear your low-light goggle lenses and a waterproof outer layer, and pack an extra dry buff. Starting today, if you have an avalanche beacon, wear it and make sure it's turned on.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nLooking Ahead: Sunday brings sunshine, lighter winds, and fresh snow to enjoy. Expect potential delayed openings for most lifts across both locations while teams complete avalanche mitigation. The next storm moves in Monday, with more snow through the week.\n\nStay safe and see you out there!\n\n- Julietta",
    "conditions": "Machine Groomed Packed Powder",
    "base": "33 - 40",
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 28,
-   "alert": "<div>RESORT ALERT: High winds and avalanche mitigation will impact resort operations today.&nbsp;<br><br><strong>Palisades Tahoe Shuttle: </strong>( 8:50am -4:20pm )<br><br></div><div>Leaves Alpine at (X:20 and X:50) of every hour</div><div>Leaves Palisades at (X:20 and X:50) of every hour</div>"
+   "alert": null
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -894,8 +894,8 @@
    },
    {
     "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "open",
-    "raw": "open",
+    "status": "closed",
+    "raw": "closed",
     "updated": null
    },
    {
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": null,
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1294,8 +1294,8 @@
     "name": "Tahoe Zephyr Express",
     "area": "Northwest Territory",
     "type": "six",
-    "status": "open",
-    "raw": "Open",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": "3 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    12,
+    11,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": null,
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-26T21:24:38.078Z",
+  "fetched": "2026-12-26T21:58:21.824Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
