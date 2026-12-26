@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T22:28:59.584Z",
+ "updated": "2026-12-26T22:59:37.469Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -660,9 +660,9 @@
     "name": "Chair 25",
     "area": "Eagle Lodge",
     "type": "Quad Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-26T09:42:37-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-26T15:38:46-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-26T14:12:54-0800",
-   "text": "Saturday, December 26, 2026 2:15 PM – We picked up 6 to 11 inches of new snow in the last 24 hours, and another round is on the way later this afternoon. Expect crisp and windy conditions with clouds building before snow moves in after lunch. 23 lifts are open, weather and conditions permitting. Wind holds are possible throughout the day. Groomers are smooth and fast, and soft snow is tucked into protected terrain. It's a busy holiday weekend, so be aware and give everyone plenty of space.\n\nConditions and Visibility: Clouds are hanging around with mild winds and strong gusts. Snow is forecasted to move in this afternoon, so pack a low-light lens and an extra layer. Temperatures stay crisp all day. Snow continues tonight, with more storms lining up for next week. Follow along on our Storm Tracker.\n\nLift Status: 23 lifts are open, weather and conditions permitting.\n\nEvents:\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM to 4:30 PM. A friendly on-hill rail competition open to all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4 to 6 PM at Woolly's Adventure Summit. Two extra hours of Mountain Coaster rides.\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM in The Village.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells plenty of space. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, and on US-395 near Crestview and the June Lake junction. Chains or snow tires are required, so drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-26T14:47:29-0800",
+   "text": "Saturday, December 26, 2026 2:45 PM – We picked up 6 to 11 inches of new snow in the last 24 hours, and another round is on the way later this afternoon. With further snowfall on the horizon, lifts are not expected to spin prior to 9:00 AM on Sunday, December 27th with further delays on upper-mountain lifts likely.\n\nConditions and Visibility: Clouds are hanging around with mild winds and strong gusts. Snow is forecasted to move in this afternoon, so pack a low-light lens and an extra layer. Temperatures stay crisp all day. Snow continues tonight, with more storms lining up for next week. Follow along on our Storm Tracker.\n\nLift Status: 19 lifts are currently spinning. Upper-mountain lifts have started to close for the remainder of today as this next storm cycle begins to roll in.\n\nEvents:\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM to 4:30 PM. A friendly on-hill rail competition open to all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4 to 6 PM at Woolly's Adventure Summit. Two extra hours of Mountain Coaster rides.\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM in The Village.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. Ride with a partner, keep them in sight and give tree wells plenty of space. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, and on US-395 near Crestview and the June Lake junction. Chains or snow tires are required, so drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
    "conditions": "Powder, Machine Groomed",
    "base": "38 - 50",
    "season": "87",
    "storm": "6",
    "lifts": [
-    23,
+    19,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": null,
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1228,14 +1228,14 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
     "area": "Lookout Mountain",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    11,
+    10,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-26T22:28:59.584Z",
+  "fetched": "2026-12-26T22:59:37.469Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1655,8 +1655,8 @@
    },
    {
     "name": "Gondola",
-    "status": "hold",
-    "raw": "Hold - Maintenance",
+    "status": "open",
+    "raw": "Open",
     "hours": "8:00am - 3:00pm daily",
     "updated": null
    }
