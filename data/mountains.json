@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T14:51:32.576Z",
+ "updated": "2026-12-27T15:24:56.777Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -68,9 +68,9 @@
     "name": "Broken Arrow",
     "area": "High Camp",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-26T17:03:30-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-27T08:04:27-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -88,9 +88,9 @@
     "name": "Exhibition",
     "area": "KT Peak",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-27T07:09:35-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-27T08:04:36-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -281,7 +281,7 @@
    "season": "127",
    "storm": "39",
    "lifts": [
-    22,
+    25,
     39
    ],
    "trails": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -364,9 +364,9 @@
     "name": "Roundhouse",
     "area": "Summit Peak",
     "type": "High-Speed Quad",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-26T17:32:21-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-27T08:08:12-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -374,9 +374,9 @@
     "name": "Scott",
     "area": "Scott/Lakeview Peak",
     "type": "Triple Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-26T17:33:10-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-27T08:08:18-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-26T17:32:18-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-27T08:08:14-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1095,7 +1095,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "9 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-27T14:51:32.576Z",
+  "fetched": "2026-12-27T15:24:56.777Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
