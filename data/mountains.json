@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T19:36:40.666Z",
+ "updated": "2026-12-27T20:08:17.816Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -285,7 +285,7 @@
     39
    ],
    "trails": [
-    201,
+    198,
     296
    ],
    "acres": [
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -530,9 +530,9 @@
     "name": "Cloud Nine Express 9",
     "area": "Eagle Lodge",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2026-12-27T10:27:15-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-27T12:52:42-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-27T10:01:51-0800",
-   "text": "Sunday, December 27, 2026 9:25 AM – We picked up 8–14 inches of new snow in the last 24 hours, and now the sun is out to show it off! Expect bluebird skies, a light breeze and mild afternoon temperatures. 18 lifts are currently open, conditions permitting. Fresh snow covers the mountain from top to bottom, with smooth, fast groomers and plenty of powder to find. It's a busy holiday week, so skip the parking hassle and take the free bus or Village Gondola straight to the lifts.\n\nConditions and Visibility: Clear skies are here to stay today, with sunshine from morning through afternoon. Expect a light breeze, with slightly stronger winds along the summit early in the day. Temperatures will start cold and warm up to mild by the afternoon. Bright sunshine reflecting off the fresh snow calls for a dark lens and plenty of sunscreen. Another storm cycle is forecast to move into the area starting Monday night. Follow the latest updates on our Storm Tracker.\n\nLift Status: 18 lifts are currently open, conditions permitting. Teams are working to expand terrain as conditions allow.\n\nEvents:\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM–4:30 PM. A rail competition open to all USASA members of all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4–6 PM at Woolly's Adventure Summit. Enjoy two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM–4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30–9:30 PM.\n\nSafety: Fresh snow can cover early-season obstacles, so stay alert, take it easy and ride with caution. Always ride with a partner, keep them in sight and give tree wells plenty of space. Please remember that uphill skiing and skinning access are not permitted anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is 760.934.0611.\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, as well as on US-395 from Benton Crossing Road north to the June Lake junction. Chains or snow tires are required. Drive with caution, leave plenty of space between vehicles and allow extra time for travel. Check our Road Conditions page for the latest updates.",
+   "updated": "2026-12-27T11:36:42-0800",
+   "text": "Sunday, December 27, 2026 11:25 AM – We picked up 8–14 inches of new snow in the last 24 hours, and now the sun is out to show it off! Expect bluebird skies, a light breeze and mild afternoon temperatures. 23 lifts are currently open, conditions permitting. Fresh snow covers the mountain from top to bottom, with smooth, fast groomers and plenty of powder to find. It's a busy holiday week, so skip the parking hassle and take the free bus or Village Gondola straight to the lifts.\n\nConditions and Visibility: Clear skies are here to stay today, with sunshine from morning through afternoon. Expect a light breeze, with slightly stronger winds along the summit early in the day. Temperatures will start cold and warm up to mild by the afternoon. Bright sunshine reflecting off the fresh snow calls for a dark lens and plenty of sunscreen. Another storm cycle is forecast to move into the area starting Monday night. Follow the latest updates on our Storm Tracker.\n\nLift Status: 23 lifts are currently open, conditions permitting.\n\nEvents:\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM–4:30 PM. A rail competition open to all USASA members of all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4–6 PM at Woolly's Adventure Summit. Enjoy two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM–4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30–9:30 PM.\n\nSafety: Fresh snow can cover early-season obstacles, so stay alert, take it easy and ride with caution. Always ride with a partner, keep them in sight and give tree wells plenty of space. Please remember that uphill skiing and skinning access are not permitted anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is 760.934.0611.\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, as well as on US-395 from Benton Crossing Road north to the June Lake junction. Chains or snow tires are required. Drive with caution, leave plenty of space between vehicles and allow extra time for travel. Check our Road Conditions page for the latest updates.",
    "conditions": "Powder, Machine Groomed",
    "base": "46 - 62",
    "season": "95",
    "storm": "8",
    "lifts": [
-    23,
+    24,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "10 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": "10 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1155,7 +1155,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1404,8 +1404,8 @@
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    14,
+    13,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1469,7 +1469,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1479,7 +1479,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "11 min wait",
     "hours": null
    },
    {
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-27T19:36:40.666Z",
+  "fetched": "2026-12-27T20:08:17.816Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
