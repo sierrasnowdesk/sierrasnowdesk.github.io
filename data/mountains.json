@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T15:24:56.777Z",
+ "updated": "2026-12-27T15:58:48.104Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:11-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:14-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:17-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:19-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:22-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-27T08:27:26-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-26T16:56:04-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-27T08:27:31-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-27T15:24:56.777Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-27T15:58:48.104Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +870,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1010,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1228,14 +1143,14 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
     "area": "Lookout Mountain",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1254,8 +1169,8 @@
     "name": "Comstock Express",
     "area": "Mt. Pluto",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1264,8 +1179,8 @@
     "name": "Rendezvous Triple",
     "area": "Mt. Pluto",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:30"
@@ -1284,8 +1199,8 @@
     "name": "Arrow Express",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1294,8 +1209,8 @@
     "name": "Tahoe Zephyr Express",
     "area": "Northwest Territory",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1304,8 +1219,8 @@
     "name": "The Big Easy Quad",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:30"
@@ -1334,8 +1249,8 @@
     "name": "Jeffrey Pines Carpet",
     "area": "Northwest Territory",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1344,8 +1259,8 @@
     "name": "Juniper Carpet",
     "area": "Northwest Territory",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1354,8 +1269,8 @@
     "name": "Sugar Pine Carpet",
     "area": "Northwest Territory",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1364,8 +1279,8 @@
     "name": "Vista Express",
     "area": "Terrain Parks",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1374,8 +1289,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1450,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1549,7 +1464,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1585,24 +1500,24 @@
     12
    ],
    "trails": [
-    70,
+    107,
     110
    ],
-   "groomed": 23,
+   "groomed": 25,
    "alert": null,
    "greens": [
-    9,
+    11,
     11
    ],
    "blues": [
-    28,
+    42,
     42
    ]
   }
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-27T15:24:56.777Z",
+  "fetched": "2026-12-27T15:58:48.104Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
