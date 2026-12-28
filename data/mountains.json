@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T20:07:06.698Z",
+ "updated": "2026-12-28T20:46:05.467Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,7 +274,7 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-28T09:48:09-0800",
+   "updated": "2026-12-28T12:24:39-0800",
    "text": "December 28, 2026 | 7:08 AM\n\nExpect a mix of sun and clouds today with a high near 35°F. Winds will increase as our next storm system approaches, with sustained winds around 25 mph and gusts up to 50 mph by midday. Keep an eye on the Mountain Report for any weather-related impacts to mountain operations.\n\n31 lifts are scheduled to operate today, serving 195 open trails across Palisades and Alpine. With our recent terrain expansion, there's over 4,800 acres of skiing and riding terrain open for the season, weather and conditions permitting.\n\nToday's Mountain Tip: Go exploring! There's still some great chalky snow and packed powder to be found across the mountain. Coverage has improved considerably with our recent storms, but if you're exploring lower mountain zones like Snow King or KT-22, keep an eye out for those lurking sharks.\n\nSafety Reminder: Early-season hazards still exist, including marked and unmarked obstacles. Ski and ride with a partner, keep each other in sight, avoid tree wells, and respect all closures, ropes, and signage.\n\nSee you out there!\n\n- Dom",
    "conditions": "Machine Groomed Packed Powder",
    "base": "40 - 50",
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 40,
-   "alert": "<div>High winds are impacting lift operations today, with several lifts, including the Base to Base Gondola, on wind hold.&nbsp; Upper Mountain access at Palisades is currently unavailable. The Funitel is downloading guests at reduced speed and will continue to do so as long as conditions allow.&nbsp;</div><div><br>Complimentary shuttle service is running between the Palisades and Alpine base areas from 8:50 AM to 4:20 PM, departing both locations at :20 and :50 past each hour.</div>"
+   "alert": "<div>High winds are impacting lift operations today, with several lifts, including the Base to Base Gondola, on wind hold.&nbsp; Upper Mountain access at Palisades is currently unavailable.</div><div><br>Complimentary shuttle service is running between the Palisades and Alpine base areas from 8:50 AM to 4:20 PM, departing both locations at :20 and :50 past each hour.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -640,9 +640,9 @@
     "name": "Chair 22",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T08:49:22-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-28T13:16:23-0700",
     "wait": null,
     "hours": null
    },
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "9 min wait",
     "hours": null
    },
    {
@@ -965,15 +965,15 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
     "name": "Sky",
     "area": "California",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "11 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -1052,8 +1052,8 @@
     "name": "Comet",
     "area": "Nevada",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1062,8 +1062,8 @@
     "name": "Dipper",
     "area": "Nevada",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1082,8 +1082,8 @@
     "name": "Olympic",
     "area": "Nevada",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1142,8 +1142,8 @@
     "name": "Gondola",
     "area": "Top of Gondola",
     "type": "gondola",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1152,8 +1152,8 @@
     "name": "Tamarack",
     "area": "Top of Gondola",
     "type": "six",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1162,8 +1162,8 @@
     "name": "Big Easy",
     "area": "Top of Gondola",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1172,8 +1172,8 @@
     "name": "Bear Cave",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1182,8 +1182,8 @@
     "name": "Tube Lift",
     "area": "Top of Gondola",
     "type": "conveyor",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1192,8 +1192,8 @@
     "name": "Red Fir",
     "area": "Top of Gondola",
     "type": "tow",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1469,7 +1469,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "3 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-28T20:07:06.698Z",
+  "fetched": "2026-12-28T20:46:05.467Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
