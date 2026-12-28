@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T19:22:00.412Z",
+ "updated": "2026-12-28T20:07:06.698Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Aerial Tram",
     "area": "High Camp",
     "type": "Tram",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:39:57-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:41-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -29,8 +29,8 @@
     "area": "High Camp",
     "type": "Triple Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:39:54-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:43-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -39,8 +39,8 @@
     "area": "KT Peak",
     "type": "Gondola",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:03-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:56-0700",
     "wait": null,
     "hours": "8:45 AM–4:00 PM"
    },
@@ -59,8 +59,8 @@
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:21-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:34-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -119,8 +119,8 @@
     "area": "Emigrant Peak",
     "type": "Funitel",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:39:27-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:37-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -129,8 +129,8 @@
     "area": "Emigrant Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:31:32-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:38-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -139,8 +139,8 @@
     "area": "Granite Peak",
     "type": "Triple Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:11-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:50-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -149,8 +149,8 @@
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:29-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:28-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -179,8 +179,8 @@
     "area": "High Camp",
     "type": "Triple Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:14-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:47-0700",
     "wait": null,
     "hours": "9:00 AM–3:45 PM"
    },
@@ -219,8 +219,8 @@
     "area": "Granite Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:39:34-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:52-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -229,8 +229,8 @@
     "area": "Palisades Peak",
     "type": "High-Speed 6 Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:26-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:30-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -249,8 +249,8 @@
     "area": "Granite Peak",
     "type": "Triple Chair",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T09:59:09-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:53-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -259,8 +259,8 @@
     "area": "Palisades Peak",
     "type": "High-Speed Quad",
     "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T10:46:15-0700",
+    "raw": "Wind Closure",
+    "updated": "2026-12-28T12:47:32-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -281,24 +281,24 @@
    "season": "127",
    "storm": "29",
    "lifts": [
-    26,
+    11,
     39
    ],
    "trails": [
-    124,
+    108,
     296
    ],
    "acres": [
     "4860",
     "6000"
    ],
-   "groomed": 46,
+   "groomed": 40,
    "alert": "<div>High winds are impacting lift operations today, with several lifts, including the Base to Base Gondola, on wind hold.&nbsp; Upper Mountain access at Palisades is currently unavailable. The Funitel is downloading guests at reduced speed and will continue to do so as long as conditions allow.&nbsp;</div><div><br>Complimentary shuttle service is running between the Palisades and Alpine base areas from 8:50 AM to 4:20 PM, departing both locations at :20 and :50 past each hour.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -334,9 +334,9 @@
     "name": "Kangaroo",
     "area": "Summit Peak",
     "type": "Double",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-26T17:33:18-0700",
+    "status": "hold",
+    "raw": "Windy Conditions",
+    "updated": "2026-12-28T12:49:18-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -364,9 +364,9 @@
     "name": "Roundhouse",
     "area": "Summit Peak",
     "type": "High-Speed Quad",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T11:24:40-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-28T12:40:51-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -424,9 +424,9 @@
     "name": "Yellow",
     "area": "Summit Peak",
     "type": "Double",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-28T12:04:00-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-28T12:40:39-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "11 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "7 min wait",
     "hours": null
    },
    {
@@ -1075,7 +1075,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1085,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "15 min wait",
+    "wait": "3 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1469,7 +1469,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1499,7 +1499,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1529,7 +1529,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "5 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1549,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-28T19:22:00.412Z",
+  "fetched": "2026-12-28T20:07:06.698Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
