@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T14:26:38.356Z",
+ "updated": "2026-12-28T15:15:49.422Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -80,7 +80,7 @@
     "type": "Triple Chair",
     "status": "scheduled",
     "raw": "Scheduled",
-    "updated": "2026-12-27T16:24:33-0700",
+    "updated": "2026-12-28T08:09:41-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -140,7 +140,7 @@
     "type": "Triple Chair",
     "status": "scheduled",
     "raw": "Scheduled",
-    "updated": "2026-12-27T16:24:46-0700",
+    "updated": "2026-12-28T08:09:45-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -220,7 +220,7 @@
     "type": "High-Speed 6 Chair",
     "status": "scheduled",
     "raw": "Scheduled",
-    "updated": "2026-12-27T16:24:40-0700",
+    "updated": "2026-12-28T08:09:47-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -260,7 +260,7 @@
     "type": "High-Speed Quad",
     "status": "scheduled",
     "raw": "Scheduled",
-    "updated": "2026-12-27T14:02:30-0700",
+    "updated": "2026-12-28T08:09:36-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    }
@@ -274,12 +274,12 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-27T09:28:27-0800",
-   "text": "December 27, 2026 | 5:55 AM\n\nWe've received 7\" overnight, 17\" in the last 24 hours, and 39\" over the past seven days at 8,000', bringing our season snowfall total to 127\".\n\nExpect mostly cloudy skies with occasional breaks of sunshine today, a high near 38°F, and breezy conditions throughout the day with gusts up to 20 mph.\n\n28 lifts are scheduled to operate today, serving 196 open trails across Palisades and Alpine.\n\nToday's Mountain Tip: Take advantage of the new snow and enjoy some pow turns. With significant snowfall over the past week and a break between storms today, it's a great opportunity to explore the mountain and enjoy some fresh turns before the next round of weather moves in.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nSee you out there!\n\n- Dom",
-   "conditions": "Powder, Machine Groomed",
-   "base": "42 - 52",
+   "updated": "2026-12-28T07:09:39-0800",
+   "text": "December 28, 2026 | 7:08 AM\n\nExpect a mix of sun and clouds today with a high near 35°F. Winds will increase as our next storm system approaches, with sustained winds around 25 mph and gusts up to 50 mph by midday. Keep an eye on the Mountain Report for any weather-related impacts to mountain operations.\n\n31 lifts are scheduled to operate today, serving 195 open trails across Palisades and Alpine. With our recent terrain expansion, there's over 4,800 acres of skiing and riding terrain open for the season, weather and conditions permitting.\n\nToday's Mountain Tip: Go exploring! There's still some great chalky snow and packed powder to be found across the mountain. Coverage has improved considerably with our recent storms, but if you're exploring lower mountain zones like Snow King or KT-22, keep an eye out for those lurking sharks.\n\nSafety Reminder: Early-season hazards still exist, including marked and unmarked obstacles. Ski and ride with a partner, keep each other in sight, avoid tree wells, and respect all closures, ropes, and signage.\n\nSee you out there!\n\n- Dom",
+   "conditions": "Machine Groomed Packed Powder",
+   "base": "40 - 50",
    "season": "127",
-   "storm": "39",
+   "storm": "29",
    "lifts": [
     31,
     39
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,12 +706,12 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-27T14:24:05-0800",
-   "text": "Sunday, December 27, 2026 2:25 PM – We picked up 8–14 inches of new snow in the last 24 hours, and now the sun is out to show it off! Expect bluebird skies, a light breeze and mild afternoon temperatures. 23 lifts are currently open, conditions permitting. Fresh snow covers the mountain from top to bottom, with smooth, fast groomers and plenty of powder to find. Snow is riding so great with plenty of pow slashes. Check out the backside for some secret stashes in the trees off Chair 12. It's a busy holiday week, so skip the parking hassle and take the free bus or Village Gondola straight to the lifts.\n\nConditions and Visibility: Clear skies are here to stay today, with sunshine and warm temps. Bright sunshine reflecting off the fresh snow calls for a dark lens and plenty of sunscreen. Another storm cycle is forecast to move into the area starting Monday night. Follow the latest updates on our Storm Tracker.\n\nLift Status: 23 lifts are currently open, conditions permitting.\n\nEvents:\n\nUnbound Series Rail Jam 2: Monday, December 28, 8:30 AM–4:30 PM. A rail competition open to all USASA members of all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4–6 PM at Woolly's Adventure Summit. Enjoy two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM–4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30–9:30 PM.\n\nSafety: Fresh snow can cover early-season obstacles, so stay alert, take it easy and ride with caution. Always ride with a partner, keep them in sight and give tree wells plenty of space. Please remember that uphill skiing and skinning access are not permitted anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is 760.934.0611.\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, as well as on US-395 from Benton Crossing Road north to the June Lake junction. Chains or snow tires are required. Drive with caution, leave plenty of space between vehicles and allow extra time for travel. Check our Road Conditions page for the latest updates.",
-   "conditions": "Powder, Machine Groomed",
+   "updated": "2026-12-28T06:44:34-0800",
+   "text": "Monday, December 28, 2026 6:25 AM – Sunshine greets the first chairs of the week, with a little breeze building up top ahead of another storm cycle arriving tonight. Expect mild temperatures and clouds drifting in this afternoon. 24 lifts are expected to spin today, conditions permitting, with wind holds possible on the upper mountain. Groomers are smooth and fast, and soft snow from the weekend storm is still tucked into the trees and protected terrain. It's a busy holiday week, so take the free bus or the Village Gondola straight to the lifts.\n\nConditions and Visibility: Skies start out sunny before clouds drift in this afternoon. Expect a light breeze this morning that turns a little breezy up top through the afternoon, so pack a neck gaiter and an extra layer for the upper mountain. Temperatures stay mild all day. Bring a sunny-day lens for the morning and keep a low-light lens handy for later. Another storm cycle is forecast to move into the area starting tonight. Follow along on our Storm Tracker.\n\nLift Status: 24 lifts are expected to spin today, conditions permitting, with wind holds possible on the upper mountain.\n\nEvents:\n\nUnbound Series Rail Jam 2: Today, December 28, 8:30 AM–4:30 PM. A rail competition open to all USASA members of all ages and abilities.\n\nWoolly's After Hours: Tuesday, December 29, 4–6 PM at Woolly's Adventure Summit. Enjoy two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM–4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30–9:30 PM.\n\nSafety: Fresh snow can cover early-season obstacles, so stay alert, take it easy and ride with caution. Always ride with a partner, keep them in sight and give tree wells plenty of space. Please remember that uphill skiing and skinning access are not permitted anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is 760.934.0611.\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, as well as on US-395 from Benton Crossing Road north to the June Lake junction. Chains or snow tires are required. Drive with caution, leave plenty of space between vehicles and allow extra time for travel. Check our Road Conditions page for the latest updates.",
+   "conditions": "Machine Groomed",
    "base": "46 - 62",
    "season": "95",
-   "storm": "8",
+   "storm": "0",
    "lifts": [
     0,
     25
@@ -725,12 +725,12 @@
     "3500"
    ],
    "groomed": 68,
-   "alert": "<div>8-14\" of new snow in the last 24 hours.</div>"
+   "alert": null
   }
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,12 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1010,7 +1010,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1143,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1348,7 +1348,7 @@
     19
    ],
    "trails": [
-    85,
+    90,
     105
    ],
    "groomed": 43,
@@ -1365,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1517,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-28T14:26:38.356Z",
+  "fetched": "2026-12-28T15:15:49.422Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
