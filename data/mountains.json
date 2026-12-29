@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T19:47:43.139Z",
+ "updated": "2026-12-29T20:29:13.262Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -590,9 +590,9 @@
     "name": "Eagle Express 15",
     "area": "Eagle Lodge",
     "type": "High-Speed 6 Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-29T11:12:24-0700",
+    "status": "hold",
+    "raw": "Mechanical Hold",
+    "updated": "2026-12-29T13:23:03-0700",
     "wait": null,
     "hours": null
    },
@@ -620,9 +620,9 @@
     "name": "Chair 20",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-28T17:10:44-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T13:00:28-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-29T10:49:35-0800",
-   "text": "Tuesday, December 29, 2026 10:45 AM – The storm has started to roll in, bringing with it strong winds on the upper mountain. 10 Lifts are currently spinning with 9 lifts on weather hold. In the last 24 hours, we have received 6-10 inches of new snow with multiple feet forecasted in the coming days. Wind is projected to continue to increase throughout the day, causing further operational impacts and decreasing visibility. Stay tuned for real-time updates as we see what this storm cycle does.\n\nConditions: Fresh snow has softened the whole mountain, with smooth turns on the groomers and deeper snow in the trees. Significant wind up top will keep moving snow around, so look for the softest turns in protected terrain. Temperatures stay crisp all day.\n\nVisibility: Expect flat light as clouds hang around and snow returns this afternoon, so pack a low-light lens and an extra layer. Snow and wind are forecast to ramp up this afternoon and continue through midweek. Follow along on our Storm Tracker.\n\nStorm Forecast: A powerful winter storm moves in this afternoon, bringing heavy snow through Friday night and high winds through Thursday, with the strongest stretch on Wednesday. Significant operational impacts are likely, including lift delays, wind holds and closures, and travel to and around Mammoth will be very difficult at times. We don't yet know how aggressive this storm will be when it arrives so plan to stay flexible. Stay tuned for real-time updates here and on our social channels and follow along with our Storm Tracker.\n\nLift Status: 19 lifts are on the schedule today, conditions permitting, with delays likely. 10 Lifts are currently spinning with 9 upper-mountain lifts currently on wind hold. As the winds continue to increase, it is likely more lifts will go on hold.\n\nEvents:\n\nWoolly's After Hours: Today, December 29, 4 to 6 PM at Woolly's Adventure Summit. Two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM to 4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM, with the ball drop at 9 PM.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main Lodge, and on US-395 from just nort",
+   "updated": "2026-12-29T12:28:57-0800",
+   "text": "Tuesday, December 29, 2026 10:45 AM – The storm has started to roll in, bringing with it strong winds on the upper mountain. 10 Lifts are currently spinning with 9 lifts on weather hold. In the last 24 hours, we have received 6-10 inches of new snow with multiple feet forecasted in the coming days. Wind is projected to continue to increase throughout the day, causing further operational impacts and decreasing visibility. Stay tuned for real-time updates as we see what this storm cycle does.\n\nConditions: Fresh snow has softened the whole mountain, with smooth turns on the groomers and deeper snow in the trees. Significant wind up top will keep moving snow around, so look for the softest turns in protected terrain. Temperatures stay crisp all day.\n\nVisibility: Expect flat light as clouds hang around and snow returns this afternoon, so pack a low-light lens and an extra layer. Snow and wind are forecast to ramp up this afternoon and continue through midweek. Follow along on our Storm Tracker.\n\nStorm Forecast: A powerful winter storm moves in this afternoon, bringing heavy snow through Friday night and high winds through Thursday, with the strongest stretch on Wednesday. Significant operational impacts are likely, including lift delays, wind holds and closures, and travel to and around Mammoth will be very difficult at times. We don't yet know how aggressive this storm will be when it arrives so plan to stay flexible. Stay tuned for real-time updates here and on our social channels and follow along with our Storm Tracker.\n\nLift Status: 19 lifts are on the schedule today, conditions permitting, with delays likely. 10 Lifts are currently spinning with 9 upper-mountain lifts currently on wind hold. As the winds continue to increase, it is likely more lifts will go on hold.\n\nEvents:\n\n(CANCELLED DUE TO INCOMING WEATHER) Woolly's After Hours: Today, December 29, 4 to 6 PM at Woolly's Adventure Summit. Two extra hours of Mountain Coaster rides.\n\nUnbound Series Rail Jam 3: Wednesday, December 30, 8:30 AM to 4:30 PM.\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM, with the ball drop at 9 PM.\n\nSafety: Fresh snow can hide early season obstacles, so keep your eyes open, take it slow and ride with caution. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. Our on-mountain emergency hotline is: 760.934.0611\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and up to Main",
    "conditions": "Fresh Powder",
    "base": "46 - 62",
    "season": "101",
    "storm": "0",
    "lifts": [
-    16,
+    17,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "J1",
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-29T12:31:19-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T13:28:41-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-29T19:47:43.139Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "hold",
-    "raw": "on-hold",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "open",
-    "raw": "open",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "hold",
-    "raw": "standby",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-29T20:29:13.262Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +860,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -955,7 +870,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -975,7 +890,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -985,7 +900,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -995,7 +910,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "2 min wait",
     "hours": null
    },
    {
@@ -1005,7 +920,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1055,7 +970,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1065,7 +980,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1000,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1010,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1020,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1374,8 +1289,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1429,7 +1344,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    12,
+    11,
     19
    ],
    "trails": [
@@ -1450,14 +1365,14 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
     "area": "Backside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1529,7 +1444,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "2 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1549,7 +1464,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1585,7 +1500,7 @@
     12
    ],
    "trails": [
-    78,
+    75,
     110
    ],
    "groomed": 30,
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-29T19:47:43.139Z",
+  "fetched": "2026-12-29T20:29:13.262Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
