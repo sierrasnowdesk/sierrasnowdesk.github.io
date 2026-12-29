@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T15:52:25.802Z",
+ "updated": "2026-12-29T16:39:32.284Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -281,32 +281,32 @@
    "season": "131",
    "storm": "26",
    "lifts": [
-    13,
+    14,
     39
    ],
    "trails": [
-    152,
+    111,
     296
    ],
    "acres": [
     "4860",
     "6000"
    ],
-   "groomed": 48,
+   "groomed": 26,
    "alert": null
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
     "area": "Summit Peak",
     "type": "Double",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-28T17:10:37-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-29T09:36:03-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-28T17:11:03-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-29T09:36:15-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -470,9 +470,9 @@
     "name": "Face Lift Express 3",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-29T09:35:20-0700",
     "wait": null,
     "hours": null
    },
@@ -510,9 +510,9 @@
     "name": "Chair 7",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T09:35:09-0700",
     "wait": null,
     "hours": null
    },
@@ -520,9 +520,9 @@
     "name": "Chair 8",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T09:35:11-0700",
     "wait": null,
     "hours": null
    },
@@ -610,9 +610,9 @@
     "name": "Schoolyard Express 17",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T09:35:16-0700",
     "wait": null,
     "hours": null
    },
@@ -640,9 +640,9 @@
     "name": "Chair 22",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-29T09:07:36-0700",
     "wait": null,
     "hours": null
    },
@@ -670,9 +670,9 @@
     "name": "Panorama Lower",
     "area": "Main Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-29T09:22:41-0700",
     "wait": null,
     "hours": null
    },
@@ -680,9 +680,9 @@
     "name": "Panorama Upper",
     "area": "Main Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-28T17:10:38-0700",
+    "status": "hold",
+    "raw": "Weather Hold",
+    "updated": "2026-12-29T09:07:21-0700",
     "wait": null,
     "hours": null
    },
@@ -713,7 +713,7 @@
    "season": "101",
    "storm": "0",
    "lifts": [
-    7,
+    14,
     25
    ],
    "trails": [
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-28T17:00:10-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-29T08:59:58-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -819,7 +819,7 @@
    "season": "49",
    "storm": "6",
    "lifts": [
-    0,
+    1,
     7
    ],
    "trails": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -859,7 +859,7 @@
    {
     "name": "Tahoe King",
     "status": "hold",
-    "raw": "on-hold",
+    "raw": "standby",
     "updated": null
    },
    {
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "15 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "26 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1065,7 +1065,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "12 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1274,8 +1274,8 @@
     "name": "Highlands Gondola",
     "area": "Northwest Territory",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "07:45–20:00"
@@ -1394,18 +1394,18 @@
     "name": "Big Springs Express Gondola",
     "area": "Village at Northstar",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "15 min wait",
     "hours": "08:30–16:00"
    },
    {
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "08:30–11:00"
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    0,
+    3,
     19
    ],
    "trails": [
@@ -1450,14 +1450,14 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
     "area": "Backside",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1466,8 +1466,8 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1476,8 +1476,8 @@
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1529,7 +1529,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": null,
     "hours": "09:00–16:00"
    },
    {
@@ -1585,24 +1585,24 @@
     12
    ],
    "trails": [
-    109,
+    81,
     110
    ],
-   "groomed": 27,
+   "groomed": 25,
    "alert": null,
    "greens": [
     11,
     11
    ],
    "blues": [
-    42,
+    34,
     42
    ]
   }
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-29T15:52:25.802Z",
+  "fetched": "2026-12-29T16:39:32.284Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
