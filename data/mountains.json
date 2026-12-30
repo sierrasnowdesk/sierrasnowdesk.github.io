@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T23:03:52.518Z",
+ "updated": "2026-12-30T23:40:08.432Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-30T11:55:07-0800",
-   "text": "Wednesday, December 30, 2026 12:00 PM - Due to high winds and severe storm conditions, all operations at Mammoth Mountain are suspended for the remainder of the day. Our teams will continue to assess conditions throughout the storm cycle, and we’ll share updates on what we anticipate operating tomorrow as soon as more information is available. Deep, soft snow is piling up on the lower mountain, so take your time and be safe out there. It's a busy holiday week, so take the free bus or the Village Gondola straight to the lifts.\n\nConditions: Heavy snow and strong wind continue through the day, with crisp temperatures at the base and fresh powder across the lower mountain. Snow and wind stick around through Friday. Follow the storm on our Storm Tracker.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: All lifts will be closed for the remainder of the day.\n\nActivities: Snowmobile Adventures, Woolly's Adventure Summit and Tamarack Cross Country Ski Center are closed today.\n\nEvents:\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM.\n\nWeekend Après Party: Friday, January 1, 2 to 5 PM at Canyon Lodge.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with this storm. Stay away from the base of trees, keep your partner in sight, and communicate constantly. If you get stuck, take a breath. If your partner goes down, do not leave. Call for help at 760.934.0611 and clear their airway immediately. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. As a reminder our on-mountain emergency hotline is: 760.934.0611 (save this number in your phone)\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and on US-395 between the Mammoth Lakes junction and the June Lake junction, with chains or snow tires required. Roads are slick with snow and ice this morning, so carry chains, drive with caution and allow extra space. Check our Road Conditions page for the latest status.",
+   "updated": "2026-12-30T15:24:24-0800",
+   "text": "Wednesday, December 30, 2026 3:30 PM -Extreme storm conditions continue across the mountain, with heavy snowfall and strong winds expected to persist through Friday. While all operational plans remain dependent on weather and mountain conditions, here’s an overview of our operational goals for Thursday, December 31:\n\n• Lifts will not begin spinning before 9AM, and further delays are likely.\n\n• Our initial focus will be on lower-mountain lifts out of Canyon and Eagle Lodges. If you're looking to catch first tracks, we recommend starting your day at one of these locations.\n\n• Once lower lifts out of Canyon and Eagle Lodges are up and running, teams will begin shifting their focus to Main Lodge. Expect significant delays for all lifts out of Main Lodge. We'll share updates as more information becomes available.\n\n• Below is the full list of lifts and terrain our teams will be working toward opening. Please keep in mind that these are operational goals, not guarantees.\n\nThank you for your patience and understanding as our teams work through these challenging conditions.\n\nConditions: Heavy snow and strong wind continue through the day, with crisp temperatures at the base and fresh powder across the lower mountain. Snow and wind stick around through Friday. Follow the storm on our Storm Tracker.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: Our teams goal is to have 11 lifts spinning tomorrow, December 31.\n\nThe first priority will be the Village Gondola, Chair 4, Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17) and Chair 21\n\nOnce completed, the next round of lifts will include Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11).\n\nActivities: Snowmobile Adventures and Tamarack Cross Country Ski Center will remain closed Thursday, December 31. Woolly's Adventure Summit will assess conditions in the morning to determine if they are able to operate.\n\nEvents:\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM.\n\nWeekend Après Party: Friday, January 1, 2 to 5 PM at Canyon Lodge.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with this storm. Stay away from the base of trees, keep your partner in sight, and communicate constantly. If you get stuck, take a breath. If your partner goes down, do not leave. Call for help at 760.934.0611 and clear their airway immediately. There is no up",
    "conditions": "Fresh Powder",
    "base": "46 - 62",
    "season": "115",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-30T23:03:52.518Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-30T23:40:08.432Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1466,8 +1381,8 @@
     "name": "#3 Iron Horse",
     "area": "Backside",
     "type": "double",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1476,8 +1391,8 @@
     "name": "#4 Sunrise",
     "area": "Backside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-30T23:03:52.518Z",
+  "fetched": "2026-12-30T23:40:08.432Z",
   "lifts": [],
   "liftsError": "page layout changed"
  }
