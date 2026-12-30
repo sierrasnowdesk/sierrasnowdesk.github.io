@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T15:33:02.163Z",
+ "updated": "2026-12-30T16:25:43.906Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -520,9 +520,9 @@
     "name": "Chair 8",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "hold",
-    "raw": "Wind Hold",
-    "updated": "2026-12-30T08:31:50-0700",
+    "status": "scheduled",
+    "raw": "Expected",
+    "updated": "2026-12-30T08:52:03-0700",
     "wait": null,
     "hours": null
    },
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-29T18:05:58-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-30T09:20:07-0700",
     "wait": null,
     "hours": null
    }
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-30T09:19:26-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-30T09:24:18-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-30T09:24:18-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-30T09:25:37-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Scheduled",
+    "updated": "2026-12-30T09:25:40-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-30T09:24:18-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "closed",
-    "raw": "Closed",
-    "updated": "2026-12-29T17:26:00-0700",
+    "status": "scheduled",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-30T09:24:18-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -812,14 +812,14 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-30T07:13:11-0800",
-   "text": "Wednesday, December 30th, 2026, 7:00AM\n\n❗Expect Delays❗\n\n10\" of heavy snow fell overnight with substantially more forecasted to fall throughout the day. Winds are strong out of the SW and expected to remain as such.\n\nWe have delayed operations until 9:30AM while patrol performs avalanche mitigation work and assesses the mountain.\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2026-12-30T07:47:15-0800",
+   "text": "Wednesday, December 30th, 2026, 7:00AM\n\n❗Expect Delays❗\n\n10\" of heavy snow fell overnight with substantially more forecasted to fall throughout the day. Winds are strong out of the SW and expected to remain as such.\n\nWe have delayed operations until at least 9:30AM while patrol performs avalanche mitigation work and assesses the mountain.\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
    "base": "35",
    "season": "59",
    "storm": "10",
    "lifts": [
-    0,
+    2,
     7
    ],
    "trails": [
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-30T15:33:02.163Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-30T16:25:43.906Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-30T15:33:02.163Z",
+  "fetched": "2026-12-30T16:25:43.906Z",
   "lifts": [],
   "liftsError": "page layout changed"
  }
