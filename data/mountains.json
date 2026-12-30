@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T17:56:51.620Z",
+ "updated": "2026-12-30T18:40:29.074Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -610,9 +610,9 @@
     "name": "Schoolyard Express 17",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-30T10:50:36-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-30T11:02:28-0700",
     "wait": null,
     "hours": null
    },
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-30T09:20:07-0700",
+    "status": "hold",
+    "raw": "Wind Hold",
+    "updated": "2026-12-30T10:58:23-0700",
     "wait": null,
     "hours": null
    }
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-30T09:53:29-0800",
-   "text": "Wednesday, December 30, 2026 9:50 AM – The Village Gondola, Chair 7, Eagle Express (15) and Schoolyard Express (17) are currently spinning with our teams working towards opening more lifts at both Canyon and Eagle Lodge. There will be no skiing or riding out of Main Lodge today.  We picked up 14 to 22 inches of new snow in the last 24 hours, bringing the storm total to 20 to 32 inches so far. Snow keeps falling all day with strong wind, low visibility and crisp temperatures. 8 lifts are set to run today, conditions permitting: Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), Chair 20, Chair 21 and the Village Gondola. Deep, soft snow is piling up on the lower mountain, so take your time and be safe out there. It's a busy holiday week, so take the free bus or the Village Gondola straight to the lifts.\n\nConditions: Heavy snow and strong wind continue through the day, with crisp temperatures at the base and fresh powder across the lower mountain. Snow and wind stick around through Friday. Follow the storm on our Storm Tracker.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: No lifts will run out of Main Lodge today. 8 lifts are set to run today, conditions permitting: Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), Chair 20, Chair 21 and the Village Gondola.\n\nActivities: Snowmobile Adventures, Woolly's Adventure Summit and Tamarack Cross Country Ski Center are closed today.\n\nEvents:\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM.\n\nWeekend Après Party: Friday, January 1, 2 to 5 PM at Canyon Lodge.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with this storm. Stay away from the base of trees, keep your partner in sight, and communicate constantly. If you get stuck, take a breath. If your partner goes down, do not leave. Call for help at 760.934.0611 and clear their airway immediately. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. As a reminder our on-mountain emergency hotline is: 760.934.0611 (save this number in your phone)\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and on US-395 between the Mammoth Lakes junction and the June Lake junction, with chains or snow tires required. Roads are slick with snow and ice this morning, so carry chains",
+   "updated": "2026-12-30T10:28:56-0800",
+   "text": "Wednesday, December 30, 2026 10:30 AM - Chair 7 is the only lift currently spinning with severe wind impacting expected lift operations.  Roller Coaster Express (4), Chair 8, The Village Gondola, Eagle Express (15) and Schoolyard Express (17) are all on wind hold. We appreciate your patience as our teams work towards opening more lifts at both Canyon and Eagle Lodge. There will be no skiing or riding out of Main Lodge today.  We picked up 14 to 22 inches of new snow in the last 24 hours, bringing the storm total to 20 to 32 inches so far. Snow keeps falling all day with strong wind, low visibility and crisp temperatures. 8 lifts are set to run today, conditions permitting: Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), Chair 20, Chair 21 and the Village Gondola. Deep, soft snow is piling up on the lower mountain, so take your time and be safe out there. It's a busy holiday week, so take the free bus or the Village Gondola straight to the lifts.\n\nConditions: Heavy snow and strong wind continue through the day, with crisp temperatures at the base and fresh powder across the lower mountain. Snow and wind stick around through Friday. Follow the storm on our Storm Tracker.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: No lifts will run out of Main Lodge today. 8 lifts are set to run today, conditions permitting: Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), Chair 20, Chair 21 and the Village Gondola.\n\nActivities: Snowmobile Adventures, Woolly's Adventure Summit and Tamarack Cross Country Ski Center are closed today.\n\nEvents:\n\nNew Year's Celebration: Thursday, December 31, 6:30 to 9:30 PM.\n\nWeekend Après Party: Friday, January 1, 2 to 5 PM at Canyon Lodge.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with this storm. Stay away from the base of trees, keep your partner in sight, and communicate constantly. If you get stuck, take a breath. If your partner goes down, do not leave. Call for help at 760.934.0611 and clear their airway immediately. There is no uphill skiing or skinning access anywhere on the resort at this time. Visit our Safety page for more tips. As a reminder our on-mountain emergency hotline is: 760.934.0611 (save this number in your phone)\n\nRoad Conditions: Chain controls are in effect on SR-203 through town and on US-395 between the M",
    "conditions": "Fresh Powder",
    "base": "46 - 62",
    "season": "115",
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "hold",
-    "raw": "Weather Hold",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Weather Hold",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-30T09:26:13-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-30T11:39:36-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -812,14 +812,14 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-30T07:47:15-0800",
-   "text": "Wednesday, December 30th, 2026, 7:00AM\n\n❗Expect Delays❗\n\n10\" of heavy snow fell overnight with substantially more forecasted to fall throughout the day. Winds are strong out of the SW and expected to remain as such.\n\nWe have delayed operations until at least 9:30AM while patrol performs avalanche mitigation work and assesses the mountain.\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2026-12-30T10:35:40-0800",
+   "text": "❗Operations Update❗\n\n10AM\n\nDue to extreme winds and winter storm conditions, June Mountain will be closed today. Our team will work to prepare the mountain for reopening in the coming days as conditions allow.\n\n-------------------------------------------------------------------\n\nWednesday, December 30th, 2026, 7:00AM\n\n10\" of heavy snow fell overnight with substantially more forecasted to fall throughout the day. Winds are strong out of the SW and expected to remain as such.\n\nWe have delayed operations until at least 9:30AM while patrol performs avalanche mitigation work and assesses the mountain.\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
    "base": "35",
    "season": "59",
    "storm": "10",
    "lifts": [
-    2,
+    0,
     7
    ],
    "trails": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-30T17:56:51.620Z",
+  "fetched": "2026-12-30T18:40:29.074Z",
   "lifts": [],
   "liftsError": "page layout changed"
  }
