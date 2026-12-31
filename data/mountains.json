@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T16:16:45.344Z",
+ "updated": "2026-12-31T17:06:28.495Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,14 +274,14 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-31T06:49:47-0800",
+   "updated": "2026-12-31T08:59:02-0800",
    "text": "December 31, 2026 | 6:40 AM\n\nThe storm has delivered as promised, with powerful winds and heavy snowfall. Sustained upper mountain winds exceeded 100 mph yesterday, with a recorded gust of 184 mph at Ward Peak. As of this morning, we had received 29 inches of snow in 24 hours on our upper mountain, for a 7 day total of around 6 feet. Heavy snowfall and strong winds are expected to continue throughout the day today.\n\nThursday, December 31 Operating Plan\n\nAlpine: Our intention is to open Treeline Cirque to the mid-station only, weather and conditions permitting. Significant opening delays are expected if conditions allow us to operate.\n\nPalisades: All lift and trail operations will remain closed Thursday, December 31.\n\nThe Village at Palisades Tahoe will remain open with limited services, including lodging and select restaurants and shops.\n\nFor more information regarding the storm, tomorrow's operating plan, parking, existing reservations, and New Year's Eve celebrations, please read our latest Operations Blog.\n\nStay safe,\n\n-Atticus",
    "conditions": "Fresh Powder",
    "base": "65 - 78",
    "season": "176",
    "storm": "71",
    "lifts": [
-    3,
+    2,
     39
    ],
    "trails": [
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 0,
-   "alert": "<div>Due to severe winter weather, all lift and trail operations at Palisades and Alpine are closed Thursday, December 31.</div>"
+   "alert": "<div>Limited operations at Alpine are delayed.<br><br>Due to severe winter weather, all lift and trail operations at Palisades are closed Thursday, December 31.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -324,8 +324,8 @@
     "name": "Big Carpet",
     "area": "Summit Peak",
     "type": "Magic Carpet",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": "2026-12-30T17:31:00-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
@@ -354,8 +354,8 @@
     "name": "Meadow",
     "area": "Scott/Lakeview Peak",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": "2026-12-30T17:31:04-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
@@ -394,9 +394,9 @@
     "name": "Subway",
     "area": "Scott/Lakeview Peak",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-30T17:31:06-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-31T09:52:19-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -414,9 +414,9 @@
     "name": "Treeline Cirque",
     "area": "Scott/Lakeview Peak",
     "type": "High-Speed Quad",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-30T17:31:12-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2026-12-31T09:52:16-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-31T08:05:15-0800",
-   "text": "Thursday, December 31, 2026 6:00 AM - We picked up 8–14 inches of new snow in the last 24 hours, with more on the way. Extreme storm conditions continue across the mountain, and heavy snowfall and strong winds are expected to persist through Friday. All operational plans remain subject to weather and mountain conditions, but here’s an overview of our operational goals for today, December 31:\n\n• Lifts will not begin spinning before 9AM, and further delays are likely.\n\n• Our initial focus will be on lower-mountain lifts out of Canyon and Eagle Lodges. If you're looking to catch first tracks, we recommend starting your day at one of these locations.\n\n• Once lower lifts out of Canyon and Eagle Lodges are up and running, teams will begin shifting their focus to Main Lodge. Expect significant delays for all lifts out of Main Lodge. We'll share updates as more information becomes available.\n\n• Below is the full list of lifts and terrain our teams will be working toward opening. Please keep in mind that these are operational goals, not guarantees.\n\nThank you for your patience and understanding as our teams work through these challenging conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues all day, heavy at times, with strong winds and even stronger gusts up top and crisp temperatures. The wind is forecasted to ease this evening, and snow keeps falling into Friday. Another storm cycle is forecast to move into the area starting Sunday. Follow along on our Storm Tracker.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: Our teams goal is to have 11 lifts spinning today.\n\nThe first priority will be the Village Gondola, Chair 4, Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17) and Chair 21\n\nOnce completed, the next round of lifts will include Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11).\n\nActivities: Snowmobile Adventures and Tamarack Cross Country Ski Center will remain closed today. Woolly's Adventure Summit will assess conditions in this morning to determine if they are able to operate.\n\nEvents:\n\nNew Year's Celebration: Today, December 31, 6:30 to 9:30 PM.\n\nWeekend Après Party: Friday, January 1, 2 to 5 PM at ",
+   "updated": "2026-12-31T09:05:16-0800",
+   "text": "Thursday, December 31, 2026 9:05 AM - We've picked up 8-14 inches of new snow overnight, with more on the way. With this new snow has come significant wind, with gusts ranging from 30 to 80+ mph depending on elevation. Chairs 7, 8, Eagle Express (15), Schoolyard Express (17) and Chair 20 are all clear of maintenance and not on wind hold. Avalanche mitigation is underway and our teams are working towards having the lifts listed above spinning prior to 10 AM. Extreme storm conditions continue across the mountain, with heavy snowfall and strong winds expected to persist through Friday. All operational plans remain subject to weather and mountain conditions, but here's an overview of our operational goals for today:\n\n• Lifts will not begin spinning before 9 AM, and further delays are likely.\n\n• Our initial focus will be on lower-mountain lifts out of Canyon and Eagle Lodge, including chairs 4, 7, 8, 15, 17, 20 and 2.\n\n• Once Canyon and Eagle operations are established, teams will shift their focus to Main Lodge, targeting chairs 1, 2, 6 and 11, along with Panorama Gondola 1. Expect extended delays for all lifts out of Main Lodge, with no projected opening times available at this time.\n\n• Below is the full list of lifts and terrain our teams will be working toward opening. Please keep in mind that these are operational goals, not guarantees.\n\nThank you for your patience and understanding as our teams work through these extreme storm conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues throughout the day, with heavy snowfall, consistently strong winds and gusts exceeding 80+ mph at times, especially across the upper mountain. Temperatures remain cold, and windy conditions are expected to persist before gradually easing this evening. Snowfall is forecast to continue into Friday, with another storm cycle expected to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: Our teams goal is to have 11 lifts spinning today.\n\nThe Village Gondola is currently open with the next priorities being Chair 4, Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17) and Chair 21\n\nOnc",
    "conditions": "Fresh Powder",
    "base": "52 - 73",
    "season": "123",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "J1",
@@ -738,7 +738,7 @@
     "type": "Double",
     "status": "scheduled",
     "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-31T09:12:59-0700",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -747,8 +747,8 @@
     "area": "June Mountain",
     "type": "Double",
     "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "raw": "Pending Avalanche Mitigation",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -756,9 +756,9 @@
     "name": "J3",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -766,9 +766,9 @@
     "name": "J4",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -776,9 +776,9 @@
     "name": "J6",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -786,9 +786,9 @@
     "name": "J7",
     "area": "June Mountain",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -796,9 +796,9 @@
     "name": "Public Carpet",
     "area": "June Mountain",
     "type": "Magic Carpet",
-    "status": "scheduled",
-    "raw": "Scheduled",
-    "updated": "2026-12-31T09:12:59-0700",
+    "status": "closed",
+    "raw": "Closed",
+    "updated": "2026-12-31T10:02:41-0700",
     "wait": null,
     "hours": "10:00 AM–2:00 PM"
    }
@@ -819,7 +819,7 @@
    "season": "67",
    "storm": "24",
    "lifts": [
-    6,
+    0,
     7
    ],
    "trails": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,14 +926,14 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "The Tram",
     "area": "California",
     "type": "tram",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -955,7 +955,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "23 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1284,8 +1284,8 @@
     "name": "Arrow Express",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1394,10 +1394,10 @@
     "name": "Big Springs Express Gondola",
     "area": "Village at Northstar",
     "type": "gondola",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
-    "wait": "14 min wait",
+    "wait": "15 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,28 +1429,28 @@
    "season": null,
    "storm": null,
    "lifts": [
-    0,
+    2,
     19
    ],
    "trails": [
-    57,
+    51,
     105
    ],
-   "groomed": 32,
+   "groomed": 28,
    "alert": null,
    "greens": [
     11,
     12
    ],
    "blues": [
-    37,
+    33,
     55
    ]
   }
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1496,8 +1496,8 @@
     "name": "#1 Snowkirk",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1516,8 +1516,8 @@
     "name": "#10 The Wall",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1526,8 +1526,8 @@
     "name": "#11 The Reut",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1546,8 +1546,8 @@
     "name": "#9 Bunny",
     "area": "Timber Creek",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1566,8 +1566,8 @@
     "name": "#13 Public Magic Carpet",
     "area": "Timber Creek",
     "type": "conveyor",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-31T16:16:45.344Z",
+  "fetched": "2026-12-31T17:06:28.495Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
