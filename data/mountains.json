@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T20:33:03.080Z",
+ "updated": "2026-12-31T21:15:19.543Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -460,9 +460,9 @@
     "name": "Stump Alley Express 2",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2026-12-31T11:30:41-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2026-12-31T14:10:52-0700",
     "wait": null,
     "hours": null
    },
@@ -500,9 +500,9 @@
     "name": "Unbound Express 6",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2026-12-31T11:30:44-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2026-12-31T14:10:57-0700",
     "wait": null,
     "hours": null
    },
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-31T20:33:03.080Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-31T21:15:19.543Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +870,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "13 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -965,7 +880,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -985,7 +900,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1010,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1211,7 +1126,7 @@
     27
    ],
    "trails": [
-    98,
+    99,
     113
    ],
    "groomed": 14,
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1304,8 +1219,8 @@
     "name": "The Big Easy Quad",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:30"
@@ -1397,7 +1312,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "12 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,7 +1344,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    4,
+    5,
     19
    ],
    "trails": [
@@ -1450,7 +1365,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1486,8 +1401,8 @@
     "name": "#6 Cornice Express",
     "area": "Frontside",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1506,8 +1421,8 @@
     "name": "#5 Solitude",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1581,7 +1496,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    0,
+    2,
     12
    ],
    "trails": [
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-31T20:33:03.080Z",
+  "fetched": "2026-12-31T21:15:19.543Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1613,15 +1528,15 @@
    },
    {
     "name": "Mt. Judah Express",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
    {
     "name": "Flume Carpet",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
