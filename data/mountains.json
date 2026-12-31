@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T23:40:08.432Z",
+ "updated": "2026-12-31T00:13:50.590Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,12 +836,97 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-30T23:40:08.432Z",
-  "liftsError": "fetch failed"
+  "fetched": "2026-12-31T00:13:50.590Z",
+  "lifts": [
+   {
+    "name": "Easy Rider Express",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Grandview Express",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Rock Garden",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Tahoe King",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Blizzard Mountain Tubing",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Fuego Carpet",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Nob Hill",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Slider Carpet",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "El Dorado",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Short Stuff",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "West Bowl Express",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Puma",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   }
+  ]
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1143,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1365,14 +1450,14 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
     "area": "Backside",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1401,8 +1486,8 @@
     "name": "#6 Cornice Express",
     "area": "Frontside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1411,8 +1496,8 @@
     "name": "#1 Snowkirk",
     "area": "Frontside",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1421,8 +1506,8 @@
     "name": "#5 Solitude",
     "area": "Frontside",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1431,8 +1516,8 @@
     "name": "#10 The Wall",
     "area": "Frontside",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1441,8 +1526,8 @@
     "name": "#11 The Reut",
     "area": "Frontside",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1451,8 +1536,8 @@
     "name": "#7 TC Express",
     "area": "Timber Creek",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1461,8 +1546,8 @@
     "name": "#9 Bunny",
     "area": "Timber Creek",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1471,8 +1556,8 @@
     "name": "#12 Ski School Magic Carpet",
     "area": "Timber Creek",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:30–16:00"
@@ -1481,8 +1566,8 @@
     "name": "#13 Public Magic Carpet",
     "area": "Timber Creek",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1517,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-30T23:40:08.432Z",
+  "fetched": "2026-12-31T00:13:50.590Z",
   "lifts": [],
   "liftsError": "page layout changed"
  }
