@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T19:57:44.966Z",
+ "updated": "2026-12-31T20:33:03.080Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -620,9 +620,9 @@
     "name": "Chair 20",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "open",
-    "raw": "Open",
-    "updated": "2026-12-31T11:46:06-0700",
+    "status": "hold",
+    "raw": "Mechanical Hold",
+    "updated": "2026-12-31T12:58:56-0700",
     "wait": null,
     "hours": null
    },
@@ -706,8 +706,8 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2026-12-31T11:29:11-0800",
-   "text": "Thursday, December 31, 2026 11:25 AM - We've picked up 8-14 inches of new snow overnight, with more on the way. With this new snow has come significant wind, with gusts ranging from 30 to 80+ mph depending on elevation. 8 lifts are currently spinning, conditions and weather permitting. Extreme storm conditions continue across the mountain, with heavy snowfall and strong winds expected to persist through Friday. All operational plans remain subject to weather and mountain conditions, but here's an overview of our operational goals for today:\n\n•  Teams have several lifts spinning and are continuing to assess conditions and work toward opening additional lifts and expanding terrain as conditions allow. Further delays are likely.\n\n• Our initial focus will be on lower-mountain lifts out of Canyon and Eagle Lodge, including Stump Alley Express (2).\n\n• Once Canyon and Eagle operations are established, teams will shift their focus to Main Lodge, targeting chairs 1, 2, 6 and 11. Expect extended delays for all lifts out of Main Lodge. Our Teams are aiming to open lifts out of Main Lodge around 12:30pm.\n\n• Below is the full list of lifts and terrain our teams will be working toward opening. Please keep in mind that these are operational goals, not guarantees.\n\nThank you for your patience and understanding as our teams work through these extreme storm conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues throughout the day, with heavy snowfall, consistently strong winds and gusts exceeding 80+ mph at times, especially across the upper mountain. Temperatures remain cold, and windy conditions are expected to persist before gradually easing this evening. Snowfall is forecast to continue into Friday, with another storm cycle expected to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: Currently, the Village Gondola, Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), Chair 20, and Chair 21 are spinning, conditions permitting.\n\nThe next round of lifts include Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Ex",
+   "updated": "2026-12-31T12:24:53-0800",
+   "text": "Thursday, December 31, 2026 11:25 AM - We've picked up 8-14 inches of new snow overnight, with more on the way. With this new snow has come significant wind, with gusts ranging from 30 to 80+ mph depending on elevation. 8 lifts are currently spinning, conditions and weather permitting. Extreme storm conditions continue across the mountain, with heavy snowfall and strong winds expected to persist through Friday. All operational plans remain subject to weather and mountain conditions, but here's an overview of our operational goals for today:\n\n•  Teams have several lifts spinning and are continuing to assess conditions and work toward opening additional lifts and expanding terrain as conditions allow. Further delays are likely.\n\n• Our initial focus will be on lower-mountain lifts out of Canyon and Eagle Lodge, including Stump Alley Express (2).\n\n• Once Canyon and Eagle operations are established, teams will shift their focus to Main Lodge, targeting chairs 1, 2, 6 and 11. Expect extended delays for all lifts out of Main Lodge. Our Teams are aiming to open lifts out of Main Lodge around 12:30pm.\n\n• Below is the full list of lifts and terrain our teams will be working toward opening. Please keep in mind that these are operational goals, not guarantees.\n\nThank you for your patience and understanding as our teams work through these extreme storm conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues throughout the day, with heavy snowfall, consistently strong winds and gusts exceeding 80+ mph at times, especially across the upper mountain. Temperatures remain cold, and windy conditions are expected to persist before gradually easing this evening. Snowfall is forecast to continue into Friday, with another storm cycle expected to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility: Expect low visibility in heavy and blowing snow, so bring a low-light lens.\n\nLift Status: Currently, the Village Gondola, Roller Coaster Express (4), Chair 7, Chair 8, Eagle Express (15), Schoolyard Express (17), and Chair 21 are spinning, conditions permitting. Chair 20 is on a maintenance hold.\n\nThe next round of lifts include Broadway Express (1), Stump Alley Express (2), Unbound Exp",
    "conditions": "Fresh Powder",
    "base": "52 - 73",
    "season": "123",
@@ -730,15 +730,15 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-31T10:02:41-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-31T13:16:35-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
    },
@@ -746,9 +746,9 @@
     "name": "J2",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Pending Avalanche Mitigation",
-    "updated": "2026-12-31T10:02:41-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2026-12-31T13:16:39-0700",
     "wait": null,
     "hours": "8:30 AM–4:00 PM"
    },
@@ -819,7 +819,7 @@
    "season": "67",
    "storm": "24",
    "lifts": [
-    0,
+    2,
     7
    ],
    "trails": [
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "7 min wait",
+    "wait": "13 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1005,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1304,8 +1304,8 @@
     "name": "The Big Easy Quad",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:30"
@@ -1397,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "12 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1536,8 +1536,8 @@
     "name": "#7 TC Express",
     "area": "Timber Creek",
     "type": "quad",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1556,8 +1556,8 @@
     "name": "#12 Ski School Magic Carpet",
     "area": "Timber Creek",
     "type": "conveyor",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:30–16:00"
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-31T19:57:44.966Z",
+  "fetched": "2026-12-31T20:33:03.080Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1613,15 +1613,15 @@
    },
    {
     "name": "Mt. Judah Express",
-    "status": "open",
-    "raw": "Open",
+    "status": "hold",
+    "raw": "Hold - Weather",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
    {
     "name": "Flume Carpet",
-    "status": "open",
-    "raw": "Open",
+    "status": "hold",
+    "raw": "Hold - Weather",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
