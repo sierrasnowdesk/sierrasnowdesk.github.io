@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T14:36:04.329Z",
+ "updated": "2026-12-31T15:27:01.886Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,12 +274,12 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2026-12-30T07:14:16-0800",
-   "text": "December 30, 2026 | 6:40 AM\n\nMOUNTAIN CLOSED FOR SKIING AND RIDING\n\nDue to the magnitude of this week's winter storm, Palisades Tahoe will be closed for skiing and riding on Wednesday, December 30, including all lift and trail operations at both Palisades and Alpine.\n\nOur Mountain Operations teams will be working as conditions allow throughout the storm. Additional operational impacts are possible later this week, and we will share an update on Thursday's operations on today by 3pm.\n\nThe Village at Palisades Tahoe will remain open with limited services, including lodging and select restaurants and shops.\n\nFor more information regarding the mountain closure, incoming storm, existing reservations, and New Year's Eve festivities, please read our latest Operations Blog.\n\nStay safe!\n\n- Atticus",
-   "conditions": "Powder, Machine Groomed",
-   "base": "58 - 61",
-   "season": "150",
-   "storm": "45",
+   "updated": "2026-12-31T06:49:47-0800",
+   "text": "December 31, 2026 | 6:40 AM\n\nThe storm has delivered as promised, with powerful winds and heavy snowfall. Sustained upper mountain winds exceeded 100 mph yesterday, with a recorded gust of 184 mph at Ward Peak. As of this morning, we had received 29 inches of snow in 24 hours on our upper mountain, for a 7 day total of around 6 feet. Heavy snowfall and strong winds are expected to continue throughout the day today.\n\nThursday, December 31 Operating Plan\n\nAlpine: Our intention is to open Treeline Cirque to the mid-station only, weather and conditions permitting. Significant opening delays are expected if conditions allow us to operate.\n\nPalisades: All lift and trail operations will remain closed Thursday, December 31.\n\nThe Village at Palisades Tahoe will remain open with limited services, including lodging and select restaurants and shops.\n\nFor more information regarding the storm, tomorrow's operating plan, parking, existing reservations, and New Year's Eve celebrations, please read our latest Operations Blog.\n\nStay safe,\n\n-Atticus",
+   "conditions": "Fresh Powder",
+   "base": "65 - 78",
+   "season": "176",
+   "storm": "71",
    "lifts": [
     3,
     39
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 0,
-   "alert": "<div>Due to severe winter weather, all lift and trail operations at Palisades and Alpine are closed Wednesday, December 30.</div>"
+   "alert": "<div>Due to severe winter weather, all lift and trail operations at Palisades and Alpine are closed Thursday, December 31.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "J1",
@@ -812,12 +812,12 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2026-12-30T10:35:40-0800",
-   "text": "❗Operations Update❗\n\n10AM\n\nDue to extreme winds and winter storm conditions, June Mountain will be closed today. Our team will work to prepare the mountain for reopening in the coming days as conditions allow.\n\n-------------------------------------------------------------------\n\nWednesday, December 30th, 2026, 7:00AM\n\n10\" of heavy snow fell overnight with substantially more forecasted to fall throughout the day. Winds are strong out of the SW and expected to remain as such.\n\nWe have delayed operations until at least 9:30AM while patrol performs avalanche mitigation work and assesses the mountain.\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2026-12-31T07:25:23-0800",
+   "text": "Thursday December 31, 2026\n\n7AM\n\nWe have received 8\" of snow over the last 24 hours along with extreme winds out of the SW. Expect deep snow in spots, and not so much in others.\n\nOur team is vigilantly working their way around the lower mountain with the goal of opening chairs J1, and J2 this AM. We will add J4 and J6 as weather and conditions allow.\n\nSnow continues throughout the day and we're expecting winds to diminish, fingers crossed.\n\nExpect delays, ski/ride safe, and enjoy the fresh snow!\n\nSAFTY MESSAGE- Ski/ride with a friends and keep eyes on each other, the snow is deep and will be getting deeper.\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
-   "base": "35",
-   "season": "59",
-   "storm": "10",
+   "base": "42",
+   "season": "67",
+   "storm": "24",
    "lifts": [
     0,
     7
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2026-12-31T14:36:04.329Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   }
-  ]
+  "fetched": "2026-12-31T15:27:01.886Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -952,18 +867,18 @@
     "name": "Gunbarrel",
     "area": "California",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
     "name": "Powderbowl",
     "area": "California",
     "type": "six",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -982,8 +897,8 @@
     "name": "First Ride",
     "area": "California",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1002,8 +917,8 @@
     "name": "Patsy's",
     "area": "California",
     "type": "triple",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1022,8 +937,8 @@
     "name": "Enchanted Forest",
     "area": "California",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1032,8 +947,8 @@
     "name": "The Meadow Carpet",
     "area": "California",
     "type": "conveyor",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1092,8 +1007,8 @@
     "name": "Stagecoach",
     "area": "Nevada",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1264,8 +1179,8 @@
     "name": "Rendezvous Triple",
     "area": "Mt. Pluto",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "10:00–15:30"
@@ -1304,8 +1219,8 @@
     "name": "The Big Easy Quad",
     "area": "Northwest Territory",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:30"
@@ -1397,7 +1312,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1433,24 +1348,24 @@
     19
    ],
    "trails": [
-    0,
+    53,
     105
    ],
-   "groomed": 0,
+   "groomed": 29,
    "alert": null,
    "greens": [
-    0,
+    8,
     12
    ],
    "blues": [
-    0,
+    36,
     55
    ]
   }
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2026-12-31T14:36:04.329Z",
+  "fetched": "2026-12-31T15:27:01.886Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
