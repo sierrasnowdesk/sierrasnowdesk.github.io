@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T15:27:25.363Z",
+ "updated": "2027-01-01T16:15:08.728Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "weather",
-    "raw": "Anticipated Weather Impact",
-    "updated": "2026-12-31T19:23:14-0700",
+    "status": "hold",
+    "raw": "Delayed",
+    "updated": "2027-01-01T09:13:40-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -690,9 +690,9 @@
     "name": "Village Gondola",
     "area": "Canyon Lodge",
     "type": "Gondola",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2026-12-31T17:57:10-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-01T08:45:56-0700",
     "wait": null,
     "hours": null
    }
@@ -713,7 +713,7 @@
    "season": "141",
    "storm": "0",
    "lifts": [
-    0,
+    1,
     25
    ],
    "trails": [
@@ -730,14 +730,14 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "J1",
     "area": "June Mountain",
     "type": "Double",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": "2026-12-31T13:16:35-0700",
     "wait": null,
     "hours": "8:00 AM–4:00 PM"
@@ -812,8 +812,8 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2027-01-01T07:23:24-0800",
-   "text": "Friday, January 1, 2027\n\n7:15AM\n\nWe received 30\" of snow in the last 24 hours with more expected throughout the day. This phase of the storm has had significantly less wind, which is nice, but its going to take significant time before we can safely open the mountain. We don not expect to open until NOON. Once patrol performs avalanche mitigation work, cat crew does their thing, and the rest of our crew digs out our lifts we plan on opening J1, J2, and the public carpet.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2027-01-01T07:36:31-0800",
+   "text": "Friday, January 1, 2027\n\n7:15AM\n\nWe received 30\" of snow in the last 24 hours with more expected throughout the day. This phase of the storm has had significantly less wind, which is nice, but its going to take some time before we can safely open the mountain. We do not expect to open until NOON. Once patrol performs avalanche mitigation work, cat crew does their thing, and the rest of our crew digs out our lifts, we plan on opening J1, J2, and the public carpet.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
    "base": "42",
    "season": "97",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -965,7 +965,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1052,8 +1052,8 @@
     "name": "Comet",
     "area": "Nevada",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1062,8 +1062,8 @@
     "name": "Dipper",
     "area": "Nevada",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1082,8 +1082,8 @@
     "name": "Olympic",
     "area": "Nevada",
     "type": "quad",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "hold",
+    "raw": "Hold",
     "updated": null,
     "wait": null,
     "hours": null
@@ -1214,7 +1214,7 @@
     105,
     113
    ],
-   "groomed": 14,
+   "groomed": 16,
    "alert": null,
    "greens": [
     16,
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "17 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1436,7 +1436,7 @@
     56,
     105
    ],
-   "groomed": 30,
+   "groomed": 29,
    "alert": null,
    "greens": [
     12,
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-01T15:27:25.363Z",
+  "fetched": "2027-01-01T16:15:08.728Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
