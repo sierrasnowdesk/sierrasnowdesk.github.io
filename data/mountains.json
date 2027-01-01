@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T19:37:11.439Z",
+ "updated": "2027-01-01T20:17:26.776Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2027-01-01T10:58:40-0800",
-   "text": "Friday, January 1, 2027 11:00 AM - Due to severe storm conditions, Main Lodge will not operate today. 4 Lifts are currently spinning. We picked up 18-28\" of new snowfall in the last 24 hours. Snow continues to fall across the mountain under stormy skies, with a breeze up top. Heavy snowfall and extreme winter conditions are expected to persist throughout the day, so expect additional delays as teams work to expand terrain. All operational plans remain subject to weather and mountain conditions. Here's the latest operational update:\n\nTeams are continuing mitigation efforts and working toward opening Chairs 4, 20 and 21 out of Canyon and Eagle Lodge.\n\nPlease keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future.\n\nThank you for your patience and understanding as our teams continue working through these extreme storm conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues through the day and into tonight, with crisp temperatures and a breeze up top. Expect deep, soft powder wherever lifts are running. Another storm cycle is forecast to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility:  Falling snow will keep visibility low, so bring a low-light lens and stay close to tree-lined runs..\n\nLift Status: Goal for today with delays expected:\n\nRound 1: Chair 7 and Schoolyard Express (17)\n\nRound 2: Chair 4, 8, Eagle Express (15), Chair 20, Chair 21\n\nIf or when our teams have all the above lifts open, they will begin to assess conditions on further terrain expansion.\n\nActivities: Tamarack Cross Country Ski Center and Snowmobile Adventures will remain closed. Woolly's Adventure Summit will assess conditions in the morning to determine if they are able to operate. We will provide updates as they become available.\n\nEvents:\n\nWeekend Après Party: CANCELLED for Friday, January 1, but projected to resume tomorrow, January 2nd, weather permitting.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with",
+   "updated": "2027-01-01T11:59:42-0800",
+   "text": "Friday, January 1, 2027 11:55 AM - Due to severe storm conditions, Main Lodge will not operate today. 6 Lifts are currently spinning. We picked up 18-28\" of new snowfall in the last 24 hours. Snow continues to fall across the mountain under stormy skies, with a breeze up top. Heavy snowfall and extreme winter conditions are expected to persist throughout the day, so expect additional delays as teams work to expand terrain. All operational plans remain subject to weather and mountain conditions. Here's the latest operational update:\n\nTeams are continuing mitigation efforts and working toward opening Chairs 20.\n\nPlease keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future.\n\nThank you for your patience and understanding as our teams continue working through these extreme storm conditions.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues through the day and into tonight, with crisp temperatures and a breeze up top. Expect deep, soft powder wherever lifts are running. Another storm cycle is forecast to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility:  Falling snow will keep visibility low, so bring a low-light lens and stay close to tree-lined runs..\n\nLift Status: Goal for today with delays expected:\n\nRound 1: Chair 7 and Schoolyard Express (17)\n\nRound 2: Chair 8, Eagle Express (15), Chair 20\n\nIf or when our teams have all the above lifts open, they will begin to assess conditions on further terrain expansion.\n\nActivities: Tamarack Cross Country Ski Center and Snowmobile Adventures will remain closed. Woolly's Adventure Summit will assess conditions in the morning to determine if they are able to operate. We will provide updates as they become available.\n\nEvents:\n\nWeekend Après Party: CANCELLED for Friday, January 1, but projected to resume tomorrow, January 2nd, weather permitting.\n\nSafety: Tree wells and Snow Immersion Suffocation (SIS) are real, life threatening hazards and a serious concern with this storm. Stay away from the base of trees, keep y",
    "conditions": "Fresh Powder",
    "base": "70 - 100",
    "season": "141",
    "storm": "0",
    "lifts": [
-    6,
+    7,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "J1",
@@ -812,8 +812,8 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2027-01-01T07:36:31-0800",
-   "text": "Friday, January 1, 2027\n\n7:15AM\n\nWe received 30\" of snow in the last 24 hours with more expected throughout the day. This phase of the storm has had significantly less wind, which is nice, but its going to take some time before we can safely open the mountain. We do not expect to open until NOON. Once patrol performs avalanche mitigation work, cat crew does their thing, and the rest of our crew digs out our lifts, we plan on opening J1, J2, and the public carpet.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2027-01-01T11:39:16-0800",
+   "text": "Friday, January 1, 2027\n\n11:35AM\n\nDue to extreme avalanche conditions we are suspending operations today, January 1, 2027. We will be actively working to provide a safe ski/ride experience tomorrow.\n\n7:15AM\n\nWe received 30\" of snow in the last 24 hours with more expected throughout the day. This phase of the storm has had significantly less wind, which is nice, but its going to take some time before we can safely open the mountain. We do not expect to open until NOON. Once patrol performs avalanche mitigation work, cat crew does their thing, and the rest of our crew digs out our lifts, we plan on opening J1, J2, and the public carpet.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
    "base": "42",
    "season": "97",
@@ -831,12 +831,12 @@
     "1500"
    ],
    "groomed": 25,
-   "alert": null
+   "alert": "<div>Due to extreme avalanche conditions, we are suspending operations today, January 1, 2027. We will be actively working to provide a safe ski/ride experience tomorrow.</div>"
   }
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -945,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -955,7 +955,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -965,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -985,7 +985,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -995,7 +995,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": "1 min wait",
     "hours": null
    },
    {
@@ -1085,7 +1085,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": "2 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1095,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "5 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,15 +1397,15 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "15 min wait",
+    "wait": "3 min wait",
     "hours": "08:30–16:00"
    },
    {
     "name": "Village Express",
     "area": "Village at Northstar",
     "type": "quad",
-    "status": "open",
-    "raw": "Open",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "08:30–11:00"
@@ -1429,7 +1429,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    7,
+    6,
     19
    ],
    "trails": [
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1529,7 +1529,7 @@
     "status": "hold",
     "raw": "Hold",
     "updated": null,
-    "wait": null,
+    "wait": "11 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1585,7 +1585,7 @@
     12
    ],
    "trails": [
-    19,
+    27,
     110
    ],
    "groomed": 0,
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-01T19:37:11.439Z",
+  "fetched": "2027-01-01T20:17:26.776Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
