@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T20:17:26.776Z",
+ "updated": "2027-01-01T20:57:45.231Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -274,7 +274,7 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2027-01-01T11:12:53-0800",
+   "updated": "2027-01-01T12:28:58-0800",
    "text": "January 1, 2027 | 6:44 AM\n\nHappy New Year! We're starting 2027 with snowbanks that look more like mid-March than January 1. Overnight snowfall was light, with 1 inch since lifts closed, on top of a huge storm week.\n\nToday's Outlook: Expect cloudy skies and snow throughout the day. Temperatures stay in the 20s on the mountain, with east winds of 10 to 15 mph and gusts up to 30 mph.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nFor more information regarding the storm, the weekend operating plan, parking, and events, please read our latest Operations Blog.\n\nSee you out there,\n\n- Julietta",
    "conditions": "Packed Powder",
    "base": "58 - 85",
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 14,
-   "alert": "<div>RESORT ALERT:&nbsp;<br><br></div><div><strong>Alpine: </strong>Summit and Big Carpet are on hold. &nbsp;</div><div><br>Updates will be given every 15 minutes.</div>"
+   "alert": "<div>RESORT ALERT:&nbsp;<br><br></div><div><strong>Alpine: </strong>Summit is on hold. &nbsp;</div><div><br>Updates will be given every 15 minutes.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,97 +836,12 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-01T20:17:26.776Z",
-  "lifts": [
-   {
-    "name": "Easy Rider Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Grandview Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Rock Garden",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Tahoe King",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Blizzard Mountain Tubing",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Fuego Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Nob Hill",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Slider Carpet",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "El Dorado",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Short Stuff",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "West Bowl Express",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   },
-   {
-    "name": "Puma",
-    "status": "closed",
-    "raw": "closed",
-    "updated": null
-   }
-  ]
+  "fetched": "2027-01-01T20:57:45.231Z",
+  "liftsError": "fetch failed"
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -955,7 +870,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "6 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -965,7 +880,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -985,7 +900,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
@@ -1005,7 +920,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -1095,7 +1010,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "4 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1105,7 +1020,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1165,7 +1080,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1228,7 +1143,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1374,8 +1289,8 @@
     "name": "Backside Express",
     "area": "The Backside",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–15:30"
@@ -1397,7 +1312,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "3 min wait",
+    "wait": "7 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1429,11 +1344,11 @@
    "season": null,
    "storm": null,
    "lifts": [
-    6,
+    7,
     19
    ],
    "trails": [
-    59,
+    58,
     105
    ],
    "groomed": 30,
@@ -1443,14 +1358,14 @@
     12
    ],
    "blues": [
-    38,
+    37,
     55
    ]
   }
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1516,8 +1431,8 @@
     "name": "#10 The Wall",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1526,10 +1441,10 @@
     "name": "#11 The Reut",
     "area": "Frontside",
     "type": "triple",
-    "status": "hold",
-    "raw": "Hold",
+    "status": "closed",
+    "raw": "Closed",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": null,
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1517,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-01T20:17:26.776Z",
+  "fetched": "2027-01-01T20:57:45.231Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
