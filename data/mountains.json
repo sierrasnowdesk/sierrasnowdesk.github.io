@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T13:56:39.830Z",
+ "updated": "2027-01-02T14:28:32.140Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -706,12 +706,12 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2027-01-01T15:49:56-0800",
-   "text": "Friday, January 1, 2027 3:30 PM - This storm will not let up! We have measured 4-6+ FEET of accumulation and it's still coming down. Snowfall is expected to continue through this evening with a possible break tomorrow before the next storm cycle rolls in Sunday. Our teams got 7 lifts spinning today and will be back at it tomorrow.  See below for a full breakdown of anticipated operations for Saturday, January 2nd. Please keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\n• No Lifts are expected to spin prior to 9AM, with further delays possible.\n\n• Crews will focus their efforts on lower lifts out of Canyon and Eagle Lodges first.\n\n• Once those lifts are spinning, teams will migrate over to the Main Lodge side to perform mitigation work and assess conditions.\n\n• The Top is not anticipated to open\n\n• Chair 9 will not spin tomorrow\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future.\n\nThank you for your patience and understanding as our teams continue digging out.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: Snow continues through the day and into tonight, with crisp temperatures and a breeze up top. Expect deep, soft powder wherever lifts are running. Another storm cycle is forecast to move into the area starting Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nVisibility:  Falling snow will keep visibility low, so bring a low-light lens and stay close to tree-lined runs..\n\nLift Status: Goal for Saturday, January 2 with delays expected:\n\nRound 1: Roller Coaster Express  (4), Chair 7, Chair 8, Eagle Express (15) Schoolyard Express (17) and Chair 21.\n\nLifts 22 and 25 will be assessed in the morning, with opening status still TBD.\n\nRound 2: Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11)\n\nWhen our teams have all the above lifts open, they will begin to assess conditions on further terrain expansion.\n\nActivities: All activities are expected to operate on Saturday, January 2nd - conditions permitting.\n\nEvents:\n\nWeekend Après Party: Projected to resume tomorrow, January 2nd, weather permitting.\n\nSafety: T",
+   "updated": "2027-01-02T06:11:15-0800",
+   "text": "Saturday, January 2, 2027 6:00 AM - Chairs will not spin prior to 9AM this morning, with further delays likely. We picked up 14-20 inches of new snow in the last 24 hours bringing the storm total to 60-94 inches. The snow has stopped for now, leaving crisp temperatures, clouds giving way to some afternoon sun and a breezy feel up top. Expect deep, soft snow off every lift that turns. It's the holiday weekend, so take the free bus or the Village Gondola straight to the lifts. See below for a full breakdown of anticipated operations for today. Please keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\n• No Lifts are expected to spin prior to 9AM, with further delays possible.\n\n• Crews will focus their efforts on lower lifts out of Canyon and Eagle Lodges first.\n\n• Once those lifts are spinning, teams will migrate over to the Main Lodge side to perform mitigation work and assess conditions.\n\n• The Top is not anticipated to open\n\n• Chair 9 will not spin tomorrow\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future.\n\nThank you for your patience and understanding as our teams continue digging out.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: : Crisp and mostly cloudy this morning, with partly sunny skies this afternoon and a breeze up top. The new snow is deep and soft, with plenty of fresh turns wherever lifts are running. Flat light is likely early, so bring a low-light lens. Another storm cycle is forecast to move into the area tonight into Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nLift Status: Goal for today with delays expected:\n\nRound 1: Roller Coaster Express  (4), Chair 7, Chair 8, Eagle Express (15) Schoolyard Express (17) and Chair 21.\n\nLifts 22 and 25 will be assessed in the morning, with opening status still TBD.\n\nRound 2: Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11)\n\nWhen our teams have all the above lifts open, they will begin to assess conditions on further terrain expansion.\n\nEvents:\n\nWeekend Après Party: Today, January 2nd, weather permitting.\n\nSafety: Tree wells and Snow Immersi",
    "conditions": "Fresh Powder",
-   "base": "70 - 100",
-   "season": "141",
-   "storm": "0",
+   "base": "78 - 90",
+   "season": "155",
+   "storm": "60",
    "lifts": [
     0,
     25
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1549,7 +1549,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "1 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-02T13:56:39.830Z",
+  "fetched": "2027-01-02T14:28:32.140Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
@@ -1669,8 +1669,8 @@
    },
    {
     "name": "Crow's Peak",
-    "status": "hold",
-    "raw": "Hold - Avalanche",
+    "status": "scheduled",
+    "raw": "Scheduled",
     "hours": "9:00am - 3:00pm daily",
     "updated": null
    }
