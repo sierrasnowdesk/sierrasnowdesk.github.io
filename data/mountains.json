@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T15:02:56.908Z",
+ "updated": "2027-01-02T15:37:31.644Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -298,7 +298,7 @@
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "J1",
@@ -812,12 +812,12 @@
   ],
   "snowSource": "/feed?resortId=59",
   "report": {
-   "updated": "2027-01-01T11:39:16-0800",
-   "text": "Friday, January 1, 2027\n\n11:35AM\n\nDue to extreme avalanche conditions we are suspending operations today, January 1, 2027. We will be actively working to provide a safe ski/ride experience tomorrow.\n\n7:15AM\n\nWe received 30\" of snow in the last 24 hours with more expected throughout the day. This phase of the storm has had significantly less wind, which is nice, but its going to take some time before we can safely open the mountain. We do not expect to open until NOON. Once patrol performs avalanche mitigation work, cat crew does their thing, and the rest of our crew digs out our lifts, we plan on opening J1, J2, and the public carpet.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
+   "updated": "2027-01-02T07:15:23-0800",
+   "text": "❗Expect Delays❗\n\nSaturday, January 2, 2027\n\n7AM - We received another 8\" of snow yesterday bringing our 4-day storm total to 62\". This is an incredible amount of load on our mountain so expect delays while our team digs out our infrastructure, patrol performs avalanche mitigation work, and we do all that needs to be done so everyone can enjoy the mountain safely.\n\nWe do not anticipate opening any lifts before 10AM, our plans are to get J1, J2, and the Public Carpet open. Given how much snow our team is dealing with we do not expect to expand operations beyond the above.\n\nAll of this is very fluid, please be patient.\n\nCurrent temperature is 15 degrees under clear skies. Winds are calm but could pick up this afternoon before another storm affects our area on Sunday.\n\nSAFTY MESSAGE- Snow Immersion Suffocation is a real concern - Ski/ride with a partner, keep eyes on each other, and avoid tree wells\n\nROAD CONDITIONS- Check Caltrans for road conditions. Currently chains or snow tires are required driving from US 395 into June Lake. TIP- Carry snow chains and a shovel in your vehicle at all times.",
    "conditions": "Powder",
    "base": "42",
-   "season": "97",
-   "storm": "54",
+   "season": "105",
+   "storm": "62",
    "lifts": [
     0,
     7
@@ -836,7 +836,7 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Easy Rider Express",
@@ -926,7 +926,7 @@
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -1228,7 +1228,7 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
@@ -1397,7 +1397,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "27 min wait",
+    "wait": "2 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1433,7 +1433,7 @@
     19
    ],
    "trails": [
-    81,
+    82,
     105
    ],
    "groomed": 51,
@@ -1450,7 +1450,7 @@
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1585,13 +1585,13 @@
     12
    ],
    "trails": [
-    10,
+    9,
     110
    ],
-   "groomed": 0,
+   "groomed": 4,
    "alert": null,
    "greens": [
-    2,
+    1,
     11
    ],
    "blues": [
@@ -1602,7 +1602,7 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-02T15:02:56.908Z",
+  "fetched": "2027-01-02T15:37:31.644Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
