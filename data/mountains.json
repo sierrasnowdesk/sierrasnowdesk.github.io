@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T17:23:25.086Z",
+ "updated": "2027-01-02T17:55:53.942Z",
  "palisades": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "Aerial Tram",
@@ -138,9 +138,9 @@
     "name": "Granite Chief",
     "area": "Granite Peak",
     "type": "Triple Chair",
-    "status": "hold",
-    "raw": "Patrol Hold",
-    "updated": "2027-01-02T10:17:07-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:30:35-0700",
     "wait": null,
     "hours": "9:00 AM–3:30 PM"
    },
@@ -274,18 +274,18 @@
   ],
   "snowSource": "/feed?resortId=61",
   "report": {
-   "updated": "2027-01-02T09:06:51-0800",
+   "updated": "2027-01-02T09:30:23-0800",
    "text": "January 2, 2027 | 6:44 AM\n\nGood morning! The upper mountain picked up 7 inches in the last 24 hours at 8,000', bringing us to 200 inches of snowfall for the season!\n\nToday's Outlook: Expect partly sunny skies, with a high near 23°F around 7,400'. Southwest winds of 5 to 15 mph could gust up to 30 mph. There's a slight chance of a snow shower this morning and again between 1 and 4 PM, and areas of freezing fog are possible after 3 PM. The next storm arrives late tonight!\n\nOperations: Across Palisades and Alpine, 33 lifts are on today's schedule. Headwall, Siberia, Emigrant, Granite Chief, and Sherwood may see weather impacts. Openings will be dynamic this morning and some lifts will likely be delayed as patrollers work to safely open terrain after this week's storms, so please check lift status before you head up.\n\nDeep Snow Safety: Ski and ride with a partner, keep each other in sight, and give tree wells and the bases of trees plenty of space. If you fall in deep snow, try to do so feet first.\n\nFor more information regarding the storm, the weekend operating plan, parking, and events, please read our latest Operations Blog.\n\nSee you out there,\n\n- Julietta",
    "conditions": "Packed Powder",
    "base": "85 - 89",
    "season": "200",
    "storm": "90",
    "lifts": [
-    30,
+    32,
     39
    ],
    "trails": [
-    197,
+    207,
     296
    ],
    "acres": [
@@ -293,12 +293,12 @@
     "6000"
    ],
    "groomed": 18,
-   "alert": "<div>RESORT ALERT: <br><strong>Palisades: </strong>All upper mountain lifts will be delayed this morning. Estimated opening time 9:15. Granite Chief ETO 9:30. Headwall is delayed.&nbsp;</div>"
+   "alert": "<div>RESORT ALERT: <br><strong>Palisades:&nbsp;</strong>Headwall is delayed ETO 1PM.</div>"
   }
  },
  "alpine": {
   "source": "mtnpowder.com/feed/61",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "Alpine Bowl Chair",
@@ -384,9 +384,9 @@
     "name": "Sherwood Express",
     "area": "Sherwood Bowl",
     "type": "High-Speed Quad",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2027-01-02T09:47:31-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:48:43-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -404,9 +404,9 @@
     "name": "Summit Express",
     "area": "Summit Peak",
     "type": "High-Speed 6 Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2027-01-02T09:47:26-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:48:37-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -414,9 +414,9 @@
     "name": "Treeline Cirque",
     "area": "Scott/Lakeview Peak",
     "type": "High-Speed Quad",
-    "status": "closed",
-    "raw": "Open to Mid-Station Only",
-    "updated": "2026-12-31T11:49:35-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:48:40-0700",
     "wait": null,
     "hours": "9:00 AM–4:00 PM"
    },
@@ -444,7 +444,7 @@
  },
  "mammoth": {
   "source": "mtnpowder.com/feed/60",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "Broadway Express 1",
@@ -460,9 +460,9 @@
     "name": "Stump Alley Express 2",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2027-01-01T17:30:36-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2027-01-02T10:51:04-0700",
     "wait": null,
     "hours": null
    },
@@ -480,9 +480,9 @@
     "name": "Roller Coaster Express 4",
     "area": "Canyon Lodge",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2027-01-01T17:28:42-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:48:30-0700",
     "wait": null,
     "hours": null
    },
@@ -500,9 +500,9 @@
     "name": "Unbound Express 6",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2027-01-01T17:30:43-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2027-01-02T10:51:07-0700",
     "wait": null,
     "hours": null
    },
@@ -540,9 +540,9 @@
     "name": "Gold Rush Express 10",
     "area": "Main Lodge",
     "type": "Quad Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2027-01-01T17:28:45-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2027-01-02T10:51:09-0700",
     "wait": null,
     "hours": null
    },
@@ -630,9 +630,9 @@
     "name": "Chair 21",
     "area": "Canyon Lodge",
     "type": "Triple Chair",
-    "status": "scheduled",
-    "raw": "Expected",
-    "updated": "2027-01-01T17:27:50-0700",
+    "status": "open",
+    "raw": "Open",
+    "updated": "2027-01-02T10:40:57-0700",
     "wait": null,
     "hours": null
    },
@@ -670,9 +670,9 @@
     "name": "Panorama Lower",
     "area": "Main Lodge",
     "type": "Gondola",
-    "status": "hold",
-    "raw": "Delayed",
-    "updated": "2027-01-01T17:30:49-0700",
+    "status": "closed",
+    "raw": "30 Minutes or Less",
+    "updated": "2027-01-02T10:51:19-0700",
     "wait": null,
     "hours": null
    },
@@ -706,14 +706,14 @@
   ],
   "snowSource": "/feed?resortId=60",
   "report": {
-   "updated": "2027-01-02T09:09:14-0800",
-   "text": "Saturday, January 2, 2027 9:00 AM - We picked up 14-20 inches of new snow in the last 24 hours bringing the storm total to 60-94 inches. Chairs 7, 8, Eagle Express (15), and Schoolyard Express (17) are currently spining, conditions permitting.  The snow has stopped for now, leaving crisp temperatures, clouds giving way to some afternoon sun and a breezy feel up top. Expect deep, soft snow off every lift that turns. It's the holiday weekend, so take the free bus or the Village Gondola straight to the lifts. See below for a full breakdown of anticipated operations for today. Please keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\n• Crews will focus their efforts on lower lifts out of Canyon and Eagle Lodges first.\n\n• Once those lifts are spinning, teams will migrate over to the Main Lodge side to perform mitigation work and assess conditions.\n\n• The Top is not anticipated to open\n\n• Chair 9 will not spin today\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future. For tips on how to navigate the mountain, check out this blog.\n\nThank you for your patience and understanding as our teams continue digging out.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: : Crisp and mostly cloudy this morning, with partly sunny skies this afternoon and a breeze up top. The new snow is deep and soft, with plenty of fresh turns wherever lifts are running. Flat light is likely early, so bring a low-light lens. Another storm cycle is forecast to move into the area tonight into Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nLift Status: Chairs 7, 8, Eagle Express (15), and Schoolyard Express (17) are currently spining, conditions permitting.\n\nGoal for today with delays expected:\n\nRound 1: 4 lifts are spinning and teams are working to get Roller Coaster Express (4) and Chair 21 open soon.\n\nLifts 22 and 25 will be assessed this morning, with opening status still TBD.\n\nRound 2: Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11)\n\nWhen our teams have all the above lifts open, they will begin to assess conditions on further terrain ",
+   "updated": "2027-01-02T09:48:59-0800",
+   "text": "Saturday, January 2, 2027 9:45 AM - We picked up 14-20 inches of new snow in the last 24 hours bringing the storm total to 60-94 inches. Chairs 7, 8, Eagle Express (15), Schoolyard Express (17), Chair 20, and Chair 21 are currently spinning, conditions permitting.  The snow has stopped for now, leaving crisp temperatures, clouds giving way to some afternoon sun and a breezy feel up top. Expect deep, soft snow off every lift that turns. It's the holiday weekend, so take the free bus or the Village Gondola straight to the lifts. See below for a full breakdown of anticipated operations for today. Please keep in mind that these are operational goals, not guarantees. Opening times and terrain expansion remain dependent on weather and mountain conditions.\n\n• Crews will focus their efforts on lower lifts out of Canyon and Eagle Lodges first.\n\n• Once those lifts are spinning, teams will migrate over to the Main Lodge side to perform mitigation work and assess conditions.\n\n• The Top is not anticipated to open\n\n• Chair 9 will not spin today\n\nCanyon Express (16) was impacted by multiple downed trees and will remain non-operational for the foreseeable future. For tips on how to navigate the mountain, check out this blog.\n\nThank you for your patience and understanding as our teams continue digging out.\n\nRemember: Tree wells and Snow Immersion Suffocation (SIS) are serious, life-threatening hazards, especially during this storm. Avoid areas around the base of trees, always keep your partner in sight, and stay in constant communication while skiing and riding.\n\nConditions: : Crisp and mostly cloudy this morning, with partly sunny skies this afternoon and a breeze up top. The new snow is deep and soft, with plenty of fresh turns wherever lifts are running. Flat light is likely early, so bring a low-light lens. Another storm cycle is forecast to move into the area tonight into Sunday. Follow along on our Storm Tracker to see what's coming our way.\n\nLift Status: Chairs 7, 8, Eagle Express (15), Schoolyard Express (17), Chair 20, and Chari 21 are currently spinning, conditions permitting.\n\nGoal for today with delays expected:\n\nRound 1: 4 lifts are spinning and teams are working to get Roller Coaster Express (4) and Chair 21 open soon.\n\nLifts 22 and 25 will be assessed this morning, with opening status still TBD.\n\nRound 2: Broadway Express (1), Stump Alley Express (2), Unbound Express (6) and Discovery Express (11)\n\nWhen our teams have all the above lifts open, they will begi",
    "conditions": "Fresh Powder",
    "base": "78 - 90",
    "season": "155",
    "storm": "60",
    "lifts": [
-    6,
+    8,
     25
    ],
    "trails": [
@@ -730,7 +730,7 @@
  },
  "june": {
   "source": "mtnpowder.com/feed/59",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "J1",
@@ -836,12 +836,97 @@
  },
  "sierra": {
   "source": "sierraattahoe.com/lifts-trails-grooming",
-  "fetched": "2027-01-02T17:23:25.086Z",
-  "liftsError": "fetch failed"
+  "fetched": "2027-01-02T17:55:53.942Z",
+  "lifts": [
+   {
+    "name": "Easy Rider Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Grandview Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Rock Garden",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Tahoe King",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Thunder Gulch Carpet (Ski/Ride School Only)",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Blizzard Mountain Tubing",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Fuego Carpet",
+    "status": "hold",
+    "raw": "on-hold",
+    "updated": null
+   },
+   {
+    "name": "Nob Hill",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Slider Carpet",
+    "status": "hold",
+    "raw": "on-hold",
+    "updated": null
+   },
+   {
+    "name": "Wild Mountain Carpet (Ski/Ride School Only)",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "El Dorado",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "Short Stuff",
+    "status": "closed",
+    "raw": "closed",
+    "updated": null
+   },
+   {
+    "name": "West Bowl Express",
+    "status": "open",
+    "raw": "open",
+    "updated": null
+   },
+   {
+    "name": "Puma",
+    "status": "hold",
+    "raw": "standby",
+    "updated": null
+   }
+  ]
  },
  "heavenly": {
   "source": "skiheavenly.com",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "The Tram",
@@ -860,7 +945,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "6 min wait",
     "hours": null
    },
    {
@@ -880,7 +965,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -890,7 +975,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -900,15 +985,15 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "3 min wait",
     "hours": null
    },
    {
     "name": "Groove",
     "area": "California",
     "type": "triple",
-    "status": "scheduled",
-    "raw": "Scheduled",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": null
@@ -920,7 +1005,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -980,7 +1065,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": "31 min wait",
+    "wait": null,
     "hours": null
    },
    {
@@ -1000,7 +1085,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "1 min wait",
+    "wait": "5 min wait",
     "hours": null
    },
    {
@@ -1010,7 +1095,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "8 min wait",
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1020,7 +1105,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "9 min wait",
+    "wait": "8 min wait",
     "hours": null
    },
    {
@@ -1070,7 +1155,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "31 min wait",
     "hours": null
    },
    {
@@ -1080,7 +1165,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": null,
+    "wait": "4 min wait",
     "hours": null
    },
    {
@@ -1122,7 +1207,7 @@
    "season": null,
    "storm": null,
    "lifts": [
-    14,
+    15,
     27
    ],
    "trails": [
@@ -1143,14 +1228,14 @@
  },
  "northstar": {
   "source": "northstarcalifornia.com",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "Martis Camp Express",
     "area": "Lookout Mountain",
     "type": "quad",
-    "status": "closed",
-    "raw": "Closed",
+    "status": "open",
+    "raw": "Open",
     "updated": null,
     "wait": null,
     "hours": "09:00–16:00"
@@ -1312,7 +1397,7 @@
     "status": "open",
     "raw": "Open",
     "updated": null,
-    "wait": "11 min wait",
+    "wait": "10 min wait",
     "hours": "08:30–16:00"
    },
    {
@@ -1344,28 +1429,28 @@
    "season": null,
    "storm": null,
    "lifts": [
-    12,
+    13,
     19
    ],
    "trails": [
-    77,
+    91,
     105
    ],
-   "groomed": 48,
+   "groomed": 57,
    "alert": null,
    "greens": [
     12,
     12
    ],
    "blues": [
-    43,
+    48,
     55
    ]
   }
  },
  "kirkwood": {
   "source": "kirkwood.com",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "#2 Caples Crest",
@@ -1444,7 +1529,7 @@
     "status": "scheduled",
     "raw": "Scheduled",
     "updated": null,
-    "wait": null,
+    "wait": "8 min wait",
     "hours": "09:00–16:00"
    },
    {
@@ -1517,12 +1602,12 @@
  },
  "sugarbowl": {
   "source": "sugarbowl.com/conditions",
-  "fetched": "2027-01-02T17:23:25.086Z",
+  "fetched": "2027-01-02T17:55:53.942Z",
   "lifts": [
    {
     "name": "Jerome Hill Express",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
@@ -1542,8 +1627,8 @@
    },
    {
     "name": "White Pine",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
@@ -1563,8 +1648,8 @@
    },
    {
     "name": "Christmas Tree Express",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 4:00pm daily",
     "updated": null
    },
@@ -1584,15 +1669,15 @@
    },
    {
     "name": "Gondola",
-    "status": "hold",
-    "raw": "Hold - Weather",
+    "status": "open",
+    "raw": "Open",
     "hours": "8:00am - 3:00pm daily",
     "updated": null
    },
    {
     "name": "Crow's Peak",
-    "status": "hold",
-    "raw": "Hold - Avalanche",
+    "status": "open",
+    "raw": "Open",
     "hours": "9:00am - 3:00pm daily",
     "updated": null
    }
